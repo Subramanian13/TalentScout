@@ -1,0 +1,22 @@
+{
+  "development": {
+    "rows": 740,
+    "pairs": 100,
+    "checks": {
+      "Reported years conflict with summary": 16,
+      "status_changes": 31,
+      "Contradictory employment dates prevent reliable confirmation of reported tenure": 10,
+      "Work arrangement does not establish physical location": 5
+    }
+  },
+  "held_out": {
+    "rows": 370,
+    "pairs": 50,
+    "checks": {
+      "Reported years conflict with summary": 7,
+      "status_changes": 12,
+      "Work arrangement does not establish physical location": 1,
+      "Contradictory employment dates prevent reliable confirmation of reported tenure": 4
+    }
+  }
+}

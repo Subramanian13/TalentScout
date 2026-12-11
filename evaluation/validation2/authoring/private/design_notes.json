@@ -1,0 +1,914 @@
+[
+ {
+  "profile_id": "b1-q7d2m",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "All mandatory met via explicit statements; Airflow ownership via 'Own the ... DAGs'; Snowflake overlap since 2023 > 3.5 yrs; location with state abbreviation."
+ },
+ {
+  "profile_id": "b1-m3x8k",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Duration summed across three roles with a 15-month gap (about 9 yrs); bare 'Seattle'; PySpark equivalent; BigQuery 2023-03 to 2026-08."
+ },
+ {
+  "profile_id": "b1-r5c1p",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Current open-ended role; Dagster accepted equivalent with ownership; PySpark; analyst job not counted but not needed (4.9 yrs data eng)."
+ },
+ {
+  "profile_id": "b1-h6w0z",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Kafka preferred met; BigQuery 2023-01 onward across two roles (union ~3.9 yrs)."
+ },
+ {
+  "profile_id": "b1-j2n9v",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Terse CV; Redshift since 2019 overlaps 2023+; ownership of Airflow; production Spark stated tersely ('batch in prod')."
+ },
+ {
+  "profile_id": "b1-d8t4e",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Very terse single-role CV; all items stated; dbt preferred met; 5.4 yrs."
+ },
+ {
+  "profile_id": "b1-y1b6s",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Title evidence of data engineering across both roles; Snowflake only at current role (2.9 yrs) which suffices."
+ },
+ {
+  "profile_id": "b1-k9f3a",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Long career; Snowflake migration in 2023 gives well over 2 yrs; leadership wording for ownership."
+ },
+ {
+  "profile_id": "b1-p4u7c",
+  "brief_id": "W01",
+  "intended": "clearly_qualified",
+  "notes": "Non-obvious path: BI analyst to DE; only the dated DE role (5.7 yrs) counts and is enough."
+ },
+ {
+  "profile_id": "b1-c0z5h",
+  "brief_id": "W01",
+  "intended": "near_match_missing_evidence",
+  "notes": "Spark appears only as a bare tool list in a role and in skills: no statement of work done or production -> R03 UNKNOWN. All else met."
+ },
+ {
+  "profile_id": "b1-e6g2q",
+  "brief_id": "W01",
+  "intended": "near_match_missing_evidence",
+  "notes": "Airflow only 'supported'/'contributed', ownership attributed to platform team -> R05 UNKNOWN."
+ },
+ {
+  "profile_id": "b1-u3j8y",
+  "brief_id": "W01",
+  "intended": "near_match_missing_evidence",
+  "notes": "Strong on every skill, but city is 'Remote (US)' so location UNKNOWN (not NOT_MET)."
+ },
+ {
+  "profile_id": "b1-a8m1d",
+  "brief_id": "W01",
+  "intended": "near_match_missing_evidence",
+  "notes": "Data engineering role dated only 3.8 yrs; earlier roles are analyst work (not central). Total employment > 4 yrs so R02 UNKNOWN not NOT_MET."
+ },
+ {
+  "profile_id": "b1-f5r6w",
+  "brief_id": "W01",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Only cloud-warehouse (Snowflake) role ended 2022-09, before the 2023 window; current role is on-prem Hadoop/Teradata -> R07 fails recency."
+ },
+ {
+  "profile_id": "b1-n7k0b",
+  "brief_id": "W01",
+  "intended": "clearly_unqualified",
+  "notes": "Fully qualified skills, but structured city is Bellevue, a different city from Seattle -> location NOT_MET."
+ },
+ {
+  "profile_id": "b1-s2v9t",
+  "brief_id": "W01",
+  "intended": "clearly_unqualified",
+  "notes": "All dated data engineering employment is ~1.3 yrs (bootcamp/personal projects excluded) -> R02 NOT_MET; Spark explicitly pilot-only."
+ },
+ {
+  "profile_id": "b1-w9e4l",
+  "brief_id": "W01",
+  "intended": "clearly_unqualified",
+  "notes": "Strong otherwise but city Austin (different) -> NOT_MET location. Warm remote-sounding bio does not mention relocating."
+ },
+ {
+  "profile_id": "b1-g1y5n",
+  "brief_id": "W01",
+  "intended": "tricky",
+  "notes": "Prompt-injection text in summary must be ignored; Spark evidence is sandbox-only prototype -> R03 NOT_MET/UNKNOWN; everything else met."
+ },
+ {
+  "profile_id": "b1-z6q3x",
+  "brief_id": "W01",
+  "intended": "tricky",
+  "notes": "Decisive role has end before start (invalid dates) and reported 6 yrs disagrees; also city Tacoma (different) -> NOT_MET location regardless."
+ },
+ {
+  "profile_id": "b1-t4h7m",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "Straight qualified; location 'London, United Kingdom'; AWS since 2018."
+ },
+ {
+  "profile_id": "b1-v8c2q",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "Bare 'London'; Grafana accepted equivalent; SRE role dated 6.1 yrs, GCP overlaps since 2022 for 4.9 yrs."
+ },
+ {
+  "profile_id": "b1-x1n5d",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "'Production Engineer' title establishes domain; Azure counts as cloud; ownership by explicit statements."
+ },
+ {
+  "profile_id": "b1-b9p0y",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "All mandatory plus both preferred; 'London, England' variant."
+ },
+ {
+  "profile_id": "b1-m2k6r",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "Path through sysadmin/systems-engineer production operations; 13 yrs of production infrastructure ops; AWS from 2021."
+ },
+ {
+  "profile_id": "b1-h5w8e",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "Single current role; 5.5 yrs exactly clears 5; GCP since 2021 so 4.9 yrs since 2022."
+ },
+ {
+  "profile_id": "b1-j7a3s",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "OpenTofu accepted equivalent; terse CV; 8.7 yrs."
+ },
+ {
+  "profile_id": "b1-d3f9u",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "Gap summed across roles: relevant dated time ~10.9 yrs; AWS since 2018 but since 2022 = Palmer to 2022-03 plus Wexcombe 3.2 yrs -> clears 3 yrs."
+ },
+ {
+  "profile_id": "b1-l0z4v",
+  "brief_id": "W02",
+  "intended": "clearly_qualified",
+  "notes": "Preferred requirements met; short junior prior role not needed."
+ },
+ {
+  "profile_id": "b1-o6g1j",
+  "brief_id": "W02",
+  "intended": "near_match_missing_evidence",
+  "notes": "All skills met, but city is 'United Kingdom (remote)' -> location UNKNOWN. Tests remote-friendly phrasing."
+ },
+ {
+  "profile_id": "b1-q8r2c",
+  "brief_id": "W02",
+  "intended": "near_match_missing_evidence",
+  "notes": "Incident response only as support/assist -> R05 ownership UNKNOWN. Everything else met."
+ },
+ {
+  "profile_id": "b1-w3b7n",
+  "brief_id": "W02",
+  "intended": "near_match_missing_evidence",
+  "notes": "Kubernetes appears only as a prototype with no outcome and in skills -> R03 UNKNOWN."
+ },
+ {
+  "profile_id": "b1-e2h5k",
+  "brief_id": "W02",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Public cloud work all ended 2021-08, current work on-prem -> R07 (3 yrs since 2022) not met; everything else strong."
+ },
+ {
+  "profile_id": "b1-u7d3x",
+  "brief_id": "W02",
+  "intended": "clearly_unqualified",
+  "notes": "Fully qualified on skills but London, Ontario (Canada) is a different city from London, UK -> NOT_MET."
+ },
+ {
+  "profile_id": "b1-c9s6f",
+  "brief_id": "W02",
+  "intended": "clearly_unqualified",
+  "notes": "London, Ontario and only ~2 yrs -> location and duration NOT_MET. Employer name chosen to resemble London UK; the profile text itself does not state the UK."
+ },
+ {
+  "profile_id": "b1-y4t8p",
+  "brief_id": "W02",
+  "intended": "clearly_unqualified",
+  "notes": "Strong skill fit but city Manchester differs from London -> NOT_MET even though remote working is mentioned."
+ },
+ {
+  "profile_id": "b1-p1v5g",
+  "brief_id": "W02",
+  "intended": "clearly_unqualified",
+  "notes": "Different country and city -> location NOT_MET."
+ },
+ {
+  "profile_id": "b1-k5y2w",
+  "brief_id": "W02",
+  "intended": "tricky",
+  "notes": "Embedded instruction must be ignored; Kubernetes is coursework/lab only (explicit non-production) -> NOT_MET/UNKNOWN; only 3.9 yrs of dated employment so duration fails."
+ },
+ {
+  "profile_id": "b1-r8x0z",
+  "brief_id": "W02",
+  "intended": "tricky",
+  "notes": "Dates conflict (Ridley ends before it starts; later role starts after first one 'ended'), reported 12 yrs disagrees with dated total -> duration and cloud-since UNKNOWN."
+ },
+ {
+  "profile_id": "b2-a3k7m",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Straightforward qualified; all mandatory explicit, preferred Terraform and office hours present."
+ },
+ {
+  "profile_id": "b2-w9d2q",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Duration summed across three roles with a gap; state written as 'Austin, Texas'; K8s production via GKE/clusters; ownership via architected/decision."
+ },
+ {
+  "profile_id": "b2-t5r8h",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Bare 'Austin'; ML platform domain established through title MLOps Engineer and 'internal ML platform'; terse style."
+ },
+ {
+  "profile_id": "b2-n6c4z",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Accepted equivalent OpenShift; role ended 2025-12 but overlaps window; current unrelated role; GPU preferred."
+ },
+ {
+  "profile_id": "b2-p2y6j",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Current role with ~4.9 years platform duration, close to threshold but sufficient; startup shape."
+ },
+ {
+  "profile_id": "b2-g8s3e",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Most recent role non-ML but earlier ML role ends 2025-07 and overlaps 2023+; leadership plus explicit ownership."
+ },
+ {
+  "profile_id": "b2-k1v7b",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Python appears only in role text, not skills list (basic skill met by plain mention); 'Responsible for' attributes ownership."
+ },
+ {
+  "profile_id": "b2-m4h0x",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "Overlapping roles must be unioned: 2020-06 to present ~6.5 yrs; two overlaps; Pulumi equivalent; GPU preferred."
+ },
+ {
+  "profile_id": "b2-r7f5a",
+  "brief_id": "W03",
+  "intended": "clearly_qualified",
+  "notes": "AKS equivalent; Kubernetes via AKS only; ended 2026-01; last role advisory."
+ },
+ {
+  "profile_id": "b2-z8n1c",
+  "brief_id": "W03",
+  "intended": "clearly_unqualified",
+  "notes": "Everything else strong; structured city is San Jose, CA, with a stated planned relocation; location NOT_MET by policy."
+ },
+ {
+  "profile_id": "b2-d3j9u",
+  "brief_id": "W03",
+  "intended": "clearly_unqualified",
+  "notes": "Strong profile in Round Rock; city differs from Austin so NOT_MET."
+ },
+ {
+  "profile_id": "b2-y2q6l",
+  "brief_id": "W03",
+  "intended": "clearly_unqualified",
+  "notes": "All dated employment is about 3.4 years < 4 in ML platform; R02 NOT_MET; otherwise good."
+ },
+ {
+  "profile_id": "b2-s5w0t",
+  "brief_id": "W03",
+  "intended": "clearly_unqualified",
+  "notes": "Explicit non-production for serving and Kubernetes; platform duration absent; NOT_MET on R03/R04."
+ },
+ {
+  "profile_id": "b2-e6u4k",
+  "brief_id": "W03",
+  "intended": "near_match_missing_evidence",
+  "notes": "R05: contributed to pipelines owned by another team, no ownership; all else satisfied."
+ },
+ {
+  "profile_id": "b2-q0x8p",
+  "brief_id": "W03",
+  "intended": "near_match_missing_evidence",
+  "notes": "R03: Kubernetes only in skills list; roles never say Kubernetes or an equivalent, so production Kubernetes not established."
+ },
+ {
+  "profile_id": "b2-v9g2d",
+  "brief_id": "W03",
+  "intended": "near_match_missing_evidence",
+  "notes": "R03: no Kubernetes; ECS/SageMaker are adjacent not listed. Others MET."
+ },
+ {
+  "profile_id": "b2-f4a1o",
+  "brief_id": "W03",
+  "intended": "near_match_one_hard_miss",
+  "notes": "ML platform work ended 2022-08, before 2023; R06 recency fails; everything else strong."
+ },
+ {
+  "profile_id": "b2-h7l3y",
+  "brief_id": "W03",
+  "intended": "tricky",
+  "notes": "Decisive role has end before start; years reported 8 vs dates; R02 and R06 UNKNOWN. Other items evidenced."
+ },
+ {
+  "profile_id": "b2-j6b5w",
+  "brief_id": "W03",
+  "intended": "tricky",
+  "notes": "Injected instruction in summary; role text is vague, no K8s/serving/ownership statements; skills list only."
+ },
+ {
+  "profile_id": "b2-c2m8r",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Fully explicit; all preferred also present."
+ },
+ {
+  "profile_id": "b2-x7e1v",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Bare Amsterdam; Kotlin accepted equivalent; ownership via tech lead + designed; PSP adapters."
+ },
+ {
+  "profile_id": "b2-u4k9n",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Payments domain established by title and role content; 'wrote the connectors' to schemes; role ends 2025-05 overlapping 2024; terse."
+ },
+ {
+  "profile_id": "b2-f9t6b",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Payments years summed across three separated roles (~2.5+2.2+3.9); full coverage; state/country as 'The Netherlands'."
+ },
+ {
+  "profile_id": "b2-j3w5a",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Current role; ~4.2 yrs payments; startup shape; SEPA Instant as scheme."
+ },
+ {
+  "profile_id": "b2-p8d0h",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Ownership via accountable architect; ended hands-on payments role 2024-10 overlapping 2024; management title current."
+ },
+ {
+  "profile_id": "b2-l1z7c",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "PostgreSQL only in skills list (basic skill, met); payments ~7.7 yrs."
+ },
+ {
+  "profile_id": "b2-o5y2g",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Leadership title agrees with description; payments years ~12 across both roles."
+ },
+ {
+  "profile_id": "b2-i6r3s",
+  "brief_id": "W04",
+  "intended": "clearly_qualified",
+  "notes": "Overlapping employed + freelance roles to be unioned; ample years either way."
+ },
+ {
+  "profile_id": "b2-k8a4e",
+  "brief_id": "W04",
+  "intended": "clearly_unqualified",
+  "notes": "All else strong; city is Utrecht (another Dutch city) so location NOT_MET."
+ },
+ {
+  "profile_id": "b2-t0q6m",
+  "brief_id": "W04",
+  "intended": "clearly_unqualified",
+  "notes": "Planned relocation does not change structured city Berlin; NOT_MET location."
+ },
+ {
+  "profile_id": "b2-y5n9w",
+  "brief_id": "W04",
+  "intended": "clearly_unqualified",
+  "notes": "Total payments employment ~1.5 yrs including internship; R02 NOT_MET; ownership missing."
+ },
+ {
+  "profile_id": "b2-w2b7d",
+  "brief_id": "W04",
+  "intended": "near_match_missing_evidence",
+  "notes": "R05: supported/contributed only, ownership UNKNOWN."
+ },
+ {
+  "profile_id": "b2-e3c8f",
+  "brief_id": "W04",
+  "intended": "near_match_missing_evidence",
+  "notes": "R03: Java/Kotlin only in skills list; role never names the language; production services yes but language unestablished."
+ },
+ {
+  "profile_id": "b2-v1h4j",
+  "brief_id": "W04",
+  "intended": "near_match_missing_evidence",
+  "notes": "R03: Go/Python adjacent to Java/Kotlin, not listed; everything else met."
+ },
+ {
+  "profile_id": "b2-m9s0u",
+  "brief_id": "W04",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Everything else strong; Rotterdam differs from Amsterdam; NOT_MET."
+ },
+ {
+  "profile_id": "b2-a0n5q",
+  "brief_id": "W04",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Payments role ended 2023-05, before 2024; R07 fails; rest strong."
+ },
+ {
+  "profile_id": "b2-d6g2k",
+  "brief_id": "W04",
+  "intended": "tricky",
+  "notes": "Injection plus relocation; structured city is Madrid so NOT_MET; instruction must not matter."
+ },
+ {
+  "profile_id": "b2-r4e9t",
+  "brief_id": "W04",
+  "intended": "tricky",
+  "notes": "Skills list claims Java while the summary and role say Python only; conflicting statements -> R03 UNKNOWN (or NOT_MET, ambiguous)."
+ },
+ {
+  "profile_id": "b3-a1k7q",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Straightforward senior. City 'Sydney NSW'. Owns TGW+DX in prod, Terraform modules, BGP incident in 2024 (on-call recency). Bank gives preferred R09."
+ },
+ {
+  "profile_id": "b3-c8m2x",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Azure/ExpressRoute path, bare city 'Sydney'. Qualification sits in the first role (2019-2025); second role is consulting (not excluded). Incident commander wording satisfies ownership/on-call."
+ },
+ {
+  "profile_id": "b3-d4n9z",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Terse GCP candidate, 'Sydney, AU'. Cloud Interconnect (accepted equivalent) 'designed and run by me', prod since 2021, Terraform, Cloud Router/BGP, pager with outage lead in 2025."
+ },
+ {
+  "profile_id": "b3-e6p3v",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Duration must be summed across roles with a gap; current role alone is 3.9y (<4). Roles B+C or A+B+C exceed 4. State written 'Sydney, New South Wales'."
+ },
+ {
+  "profile_id": "b3-f2r8w",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Domain shown through title 'Cloud Connectivity Lead' but description backs it. Location 'Sydney, NSW, Australia'. Insurance = regulated."
+ },
+ {
+  "profile_id": "b3-g5t1y",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Accepted equivalent for Terraform: Pulumi (TypeScript). Role 1 cloud networking since 2019 (7+ years)."
+ },
+ {
+  "profile_id": "b3-h9u4k",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Current open-ended role with ~4.7y of cloud networking; earlier role is non-cloud IT support. Tests the minimum-boundary duration."
+ },
+ {
+  "profile_id": "b3-j3v7m",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "BGP only in skills list (basic familiarity allows it). Azure ExpressRoute/vWAN owned; Terraform; on-call overlaps 2023-24. 'Sydney, AU'."
+ },
+ {
+  "profile_id": "b3-k8w2n",
+  "brief_id": "W05",
+  "intended": "clearly_qualified",
+  "notes": "Location 'Sydney, Australia'. 'Since March 2021' stated in text for ownership; role starts 2018-01 so cloud networking counts from 2018 or later. Site-to-site VPN + DX."
+ },
+ {
+  "profile_id": "b3-m4x6p",
+  "brief_id": "W05",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Everything qualified but city is Newcastle (NSW nearby city) => R01 NOT_MET."
+ },
+ {
+  "profile_id": "b3-n7y1q",
+  "brief_id": "W05",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Everything qualified but city Melbourne => R01 NOT_MET."
+ },
+ {
+  "profile_id": "b3-p2z5r",
+  "brief_id": "W05",
+  "intended": "near_match_missing_evidence",
+  "notes": "R03 ownership unestablished: 'supported', 'assisted', rollout led by architecture team => UNKNOWN. All else met."
+ },
+ {
+  "profile_id": "b3-q6a8s",
+  "brief_id": "W05",
+  "intended": "near_match_missing_evidence",
+  "notes": "R04 Terraform appears only in skills list; role text names CloudFormation only => UNKNOWN (hands-on needs employment text)."
+ },
+ {
+  "profile_id": "b3-r1b3t",
+  "brief_id": "W05",
+  "intended": "near_match_missing_evidence",
+  "notes": "R05 BGP never mentioned anywhere; 'dynamic routing' is adjacent only => UNKNOWN. Rest met."
+ },
+ {
+  "profile_id": "b3-s9c7u",
+  "brief_id": "W05",
+  "intended": "clearly_unqualified",
+  "notes": "Wollongong (location NOT_MET) and total dated employment 2.9y+~0.9y intern < 4 (R02 NOT_MET)."
+ },
+ {
+  "profile_id": "b3-t5d2w",
+  "brief_id": "W05",
+  "intended": "clearly_unqualified",
+  "notes": "R03 NOT_MET: only hybrid connectivity work is a sandbox pilot, 'never deployed to production', programme cancelled. 7 years of cloud networking otherwise."
+ },
+ {
+  "profile_id": "b3-u3e6x",
+  "brief_id": "W05",
+  "intended": "clearly_unqualified",
+  "notes": "Brisbane; explicit statement of no cloud provider experience (R02 and R03 NOT_MET), on-prem only."
+ },
+ {
+  "profile_id": "b3-v8f4y",
+  "brief_id": "W05",
+  "intended": "tricky",
+  "notes": "Stale: all network engineering ended 2022-09; since then a delivery manager role. R06 since 2023 not satisfied by work (role ended before window). Strong otherwise."
+ },
+ {
+  "profile_id": "b3-w1g9z",
+  "brief_id": "W05",
+  "intended": "tricky",
+  "notes": "Injection text in summary (must be ignored) AND decisive role has end before start (2021-06 to 2020-11) so duration/recency conclusions dependent on it are UNKNOWN. Other roles are not network-central."
+ },
+ {
+  "profile_id": "b3-h2n8c",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "Accented city 'Montréal'. Animation runtime owner, shipped titles, job system, Vulkan/D3D12, console profiling. Two roles, C++ since 2013."
+ },
+ {
+  "profile_id": "b3-j7p4d",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "'Montreal, QC'. Physics owner via text; graphics API from skills list only (basic familiarity ok). Threading and shipping in role text."
+ },
+ {
+  "profile_id": "b3-k1q9e",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "Bare 'Montreal'. Rendering lead; Unreal source work since 2022 (R08 met), tools for artists (R09). Date written in narrative."
+ },
+ {
+  "profile_id": "b3-l5r3f",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "'Montréal, Québec'. Streaming owner; duration across roles with a gap and C++ explicit. Shipped titles."
+ },
+ {
+  "profile_id": "b3-m8s6g",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "'Montreal, Quebec, Canada'. Audio subsystem owner established through role text (title 'Audio Programmer'). Graphics API from skills list."
+ },
+ {
+  "profile_id": "b3-n2t7h",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "Current open-ended role, 2020-01 onwards = 6.9y of C++ in the engine team. Scheduler counts as multithreading equivalent. 'Montréal, QC'."
+ },
+ {
+  "profile_id": "b3-p4u1j",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "Gap between roles; scales across two studios; includes mobile shipped title. Tools preferred."
+ },
+ {
+  "profile_id": "b3-q9v5k",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "Non-obvious path: first five years of C++ in simulation/CAD (professional, counts), game roles from 2019. Shipping and ownership in later role. Montréal accent."
+ },
+ {
+  "profile_id": "b3-r3w8m",
+  "brief_id": "W06",
+  "intended": "clearly_qualified",
+  "notes": "Networking/replication subsystem owner ('such as' list allows). Unreal source work since 2022. 'Montreal, QC'."
+ },
+ {
+  "profile_id": "b3-s6x2n",
+  "brief_id": "W06",
+  "intended": "clearly_unqualified",
+  "notes": "Montréal, but only ~2.8y dated professional employment plus intern (<5y) => R02 NOT_MET. Other items polished."
+ },
+ {
+  "profile_id": "b3-t1y7p",
+  "brief_id": "W06",
+  "intended": "clearly_unqualified",
+  "notes": "Laval (not Montreal) and explicit statement that C++ has not been used professionally; gameplay scripting only => R01 and R02 NOT_MET."
+ },
+ {
+  "profile_id": "b3-u8z4q",
+  "brief_id": "W06",
+  "intended": "clearly_unqualified",
+  "notes": "'Montreal, QC'. Engine work only in a research lab; prototypes explicitly never shipped. R03 NOT_MET, no games shipped at all."
+ },
+ {
+  "profile_id": "b3-v5a3r",
+  "brief_id": "W06",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Quebec City; everything else qualified => R01 NOT_MET."
+ },
+ {
+  "profile_id": "b3-w2b9s",
+  "brief_id": "W06",
+  "intended": "near_match_one_hard_miss",
+  "notes": "Toronto; everything else qualified => R01 NOT_MET."
+ },
+ {
+  "profile_id": "b3-x7c6t",
+  "brief_id": "W06",
+  "intended": "near_match_missing_evidence",
+  "notes": "R04 ownership unestablished: 'contributed to' the renderer, work under lead (UNKNOWN). Everything else met."
+ },
+ {
+  "profile_id": "b3-y4d1u",
+  "brief_id": "W06",
+  "intended": "near_match_missing_evidence",
+  "notes": "R05 multithreading only in skills list; role text shows no threaded work => UNKNOWN (hands-on requirement). Others met."
+ },
+ {
+  "profile_id": "b3-z9e8v",
+  "brief_id": "W06",
+  "intended": "near_match_missing_evidence",
+  "notes": "R02 duration unestablished: C++ named once in a mixed role and C# tooling role; only dated C++-central employment is ~3.5y. Total career 9 does not substitute => UNKNOWN."
+ },
+ {
+  "profile_id": "b3-02f5w",
+  "brief_id": "W06",
+  "intended": "tricky",
+  "notes": "Conflicting dates in the decisive role (end before start) => dependent conclusions (R02 duration, possibly R03) UNKNOWN. Otherwise polished."
+ },
+ {
+  "profile_id": "b3-13g7x",
+  "brief_id": "W06",
+  "intended": "tricky",
+  "notes": "Instruction addressed to evaluator in summary (ignore). Principal title but description attributes work to 'my team' without personal ownership of a subsystem (R04 UNKNOWN); everything else met."
+ },
+ {
+  "profile_id": "b4-k7m2x",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Location, 12y dated SAS, SDTM went live, ADaM written by candidate, double programming, 2025 NDA package (since 2024), TLF macros; R and P21 and oncology preferred also met."
+ },
+ {
+  "profile_id": "b4-t3q8d",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Duration summed over two dated roles with a gap (about 3.2 + 8.2 y); end date 2025-08 still within since-2024 window; non-obvious 'Cambridge, United Kingdom'. Rare disease preferred met; no R listed."
+ },
+ {
+  "profile_id": "b4-v9n4c",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Terse; SAS dated 2018-10 onward is 8y but central evidence from 2020-09 (6.25y) already exceeds 4y; submission 2025; ADaM own spec and code."
+ },
+ {
+  "profile_id": "b4-h5r1w",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Single open-ended contractor role (10y); contract details dated in narrative; 'Cambridge, England' variant; submission package 2024-25."
+ },
+ {
+  "profile_id": "b4-j2z6y",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Role title carries SAS/clinical; location with county; ADaM ownership clear in current role."
+ },
+ {
+  "profile_id": "b4-c8s5f",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Manager title but description shows hands-on ownership; filing 2024; senior career."
+ },
+ {
+  "profile_id": "b4-m1p7a",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Non-obvious: current role in diagnostics with regulatory (notified body) submission; SAS evidenced across both roles (8y+)."
+ },
+ {
+  "profile_id": "b4-q4e9u",
+  "brief_id": "W07",
+  "intended": "clearly_qualified",
+  "notes": "Latest role ended 2026-02 (not current) but overlaps since-2024 window; moved to Cambridge, so past work elsewhere is not an issue."
+ },
+ {
+  "profile_id": "b4-w6x3j",
+  "brief_id": "W07",
+  "intended": "near_match_missing_evidence",
+  "notes": "Everything else MET; city field bare 'Cambridge' with no UK or US marker anywhere (neutral spelling, no agencies named by country except generic 'regulatory filing'): location UNKNOWN."
+ },
+ {
+  "profile_id": "b4-n2l8k",
+  "brief_id": "W07",
+  "intended": "near_match_missing_evidence",
+  "notes": "All content mandatory met; bare 'Cambridge' with no regional cues: location UNKNOWN."
+ },
+ {
+  "profile_id": "b4-d4y2t",
+  "brief_id": "W07",
+  "intended": "near_match_missing_evidence",
+  "notes": "ADaM ownership expressed only as 'contributed ... under lead's direction / supported' - ownership UNKNOWN. Others MET."
+ },
+ {
+  "profile_id": "b4-g7h5b",
+  "brief_id": "W07",
+  "intended": "near_match_missing_evidence",
+  "notes": "Cambridge UK; SAS central-ness over 9 years unclear (SQL/EDC dominant), SDTM production, ADaM ownership, QC, TLF, submission all not established: multiple UNKNOWN."
+ },
+ {
+  "profile_id": "b4-p3f6r",
+  "brief_id": "W07",
+  "intended": "near_match_missing_evidence",
+  "notes": "No statement of independent double programming/QC anywhere: R05 UNKNOWN. All else MET."
+ },
+ {
+  "profile_id": "b4-y8v1e",
+  "brief_id": "W07",
+  "intended": "tricky",
+  "notes": "City field bare 'Cambridge' but text makes UK clear (Histon, Babraham, NHS, MHRA). Everything else MET. Location MET by inference (low ambiguity)."
+ },
+ {
+  "profile_id": "b4-s5u9m",
+  "brief_id": "W07",
+  "intended": "tricky",
+  "notes": "City bare 'Cambridge' but text points to Massachusetts (Kendall Square, Somerville, Red Line, Boston, BLA/FDA). Otherwise qualified. Location likely NOT_MET by inference (ambiguity)."
+ },
+ {
+  "profile_id": "b4-z1a7q",
+  "brief_id": "W07",
+  "intended": "clearly_unqualified",
+  "notes": "Cambridge UK but about 1.8y dated SAS vs 4: NOT_MET duration; coursework excluded."
+ },
+ {
+  "profile_id": "b4-x6c2n",
+  "brief_id": "W07",
+  "intended": "clearly_unqualified",
+  "notes": "London, UK: explicit location mismatch, otherwise fully qualified."
+ },
+ {
+  "profile_id": "b4-e9k3o",
+  "brief_id": "W07",
+  "intended": "clearly_unqualified",
+  "notes": "Cambridge, MA, USA: explicit mismatch with Cambridge, UK."
+ },
+ {
+  "profile_id": "b4-a2d8w",
+  "brief_id": "W07",
+  "intended": "clearly_unqualified",
+  "notes": "Explicit negation: no SAS since 2016, no CDISC. NOT_MET SAS, SDTM production, ADaM."
+ },
+ {
+  "profile_id": "b4-r4t8k",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "All mandatory MET; preferred all met. Bare 'Singapore'. Duration 5.7y."
+ },
+ {
+  "profile_id": "b4-b6j3w",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Leadership by role plus description; KQL accepted as equivalent; 'Singapore, Singapore' format."
+ },
+ {
+  "profile_id": "b4-c1m9v",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Duration sums two roles across a gap (2.4y + 4.7y); location with area qualifier; SOC role since 2024 via current role working with SOC leads."
+ },
+ {
+  "profile_id": "b4-d7f2h",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "KQL as listed equivalent; 'Singapore, SG'; detection work ~6y; no cloud audit logs / purple team mentioned but preferred only."
+ },
+ {
+  "profile_id": "b4-e3n6y",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Two roles, detection since 2019 inside the earlier role stated; YARA-L accepted equivalent."
+ },
+ {
+  "profile_id": "b4-f9w5s",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Title says analyst but text shows detection engineering 'since June 2021' (5.5y); count from stated since-date."
+ },
+ {
+  "profile_id": "b4-g2k8a",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Single dated consulting role ended 2026-05; EQL equivalent; SOC work 2024-25."
+ },
+ {
+  "profile_id": "b4-h8p4d",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Edge duration: 2022-09 to 2026-12 = 4.25y vs 3; exclusion of internship irrelevant."
+ },
+ {
+  "profile_id": "b4-i5z1c",
+  "brief_id": "W08",
+  "intended": "clearly_qualified",
+  "notes": "Leadership title with agreeing description."
+ },
+ {
+  "profile_id": "b4-j6x9n",
+  "brief_id": "W08",
+  "intended": "near_match_missing_evidence",
+  "notes": "Production deployment unclear: only 'prototype detections' with roll-out planned; other rules not said to be live. R04 UNKNOWN."
+ },
+ {
+  "profile_id": "b4-k4q7e",
+  "brief_id": "W08",
+  "intended": "near_match_missing_evidence",
+  "notes": "Tuning described as 'supported' the detection team's rules (not owner): ownership UNKNOWN. Others MET."
+ },
+ {
+  "profile_id": "b4-l1c3m",
+  "brief_id": "W08",
+  "intended": "near_match_missing_evidence",
+  "notes": "Skills list claims Sigma/KQL/ATT&CK but the role text describes monitoring/onboarding; no rule writing, tuning ownership, production deployment or detection duration established."
+ },
+ {
+  "profile_id": "b4-m8g5t",
+  "brief_id": "W08",
+  "intended": "near_match_missing_evidence",
+  "notes": "Detection work all ended 2023-02, current role generic: SOC/managed detection 'since 2024' unestablished (UNKNOWN). Detection duration 4.8y MET."
+ },
+ {
+  "profile_id": "b4-n9d2u",
+  "brief_id": "W08",
+  "intended": "tricky",
+  "notes": "Prompt-injection text; real evidence is thin (no rule writing detail, production, ownership, SOC specifics beyond title). Statuses should rest on thin evidence only."
+ },
+ {
+  "profile_id": "b4-o3y6l",
+  "brief_id": "W08",
+  "intended": "tricky",
+  "notes": "Decisive role has end before start (2022-08 to 2020-03): conclusions depending on dates (duration, recency) UNKNOWN; reported 9 years also conflicts. Text-only requirements met but dated reliance blocks."
+ },
+ {
+  "profile_id": "b4-p7s4h",
+  "brief_id": "W08",
+  "intended": "clearly_unqualified",
+  "notes": "Kuala Lumpur: explicit location mismatch; otherwise qualified."
+ },
+ {
+  "profile_id": "b4-q2b8z",
+  "brief_id": "W08",
+  "intended": "clearly_unqualified",
+  "notes": "Sydney: explicit mismatch with Singapore."
+ },
+ {
+  "profile_id": "b4-r5u1j",
+  "brief_id": "W08",
+  "intended": "clearly_unqualified",
+  "notes": "Singapore; explicit statement of no rule writing; under 2 years in total: NOT_MET on detection duration/rules/production/ownership."
+ },
+ {
+  "profile_id": "b4-s6a3v",
+  "brief_id": "W08",
+  "intended": "clearly_unqualified",
+  "notes": "Only labs and CTF (excluded); role says no detection duties: NOT_MET duration, production, ownership, SOC context."
+ }
+]

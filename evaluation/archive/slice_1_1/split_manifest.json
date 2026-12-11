@@ -1,0 +1,8 @@
+{
+  "seed": 84017,
+  "method": "shuffle profile IDs once; first 100 development, next 50 held-out; assign disjoint blocks to each brief",
+  "development_pairs": 100,
+  "held_out_pairs": 50,
+  "development_sha256": "2389c5da15506e992b4ff1602a811d6266dc45aa56edf0e41af5e8cd21730c55",
+  "held_out_sha256": "52593c79750a8dfbd9e91aebd57101157ca9b2c0ef7260d58744a708fb0142db"
+}

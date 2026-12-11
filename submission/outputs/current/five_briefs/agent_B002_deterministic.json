@@ -1,0 +1,220 @@
+{
+  "session_id": "9b4d45e0d1b84bbb886d3312379fe17c",
+  "execution_id": "a5e03a3387ec45908ab18bf1a4d72144",
+  "brief_text": "An experienced engineer who can help build and improve AI-powered products and work closely with customers.",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "AI-powered products",
+      "classification": "UNKNOWN",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "AI-powered product delivery",
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-02",
+      "text": "work closely with customers",
+      "classification": "UNKNOWN",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "direct customer collaboration",
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    }
+  ],
+  "requirement_version": 1,
+  "unresolved_requirements": [
+    "REQ-01",
+    "REQ-02"
+  ],
+  "clarification_questions": [
+    "What minimum years of experience, if any, are mandatory?",
+    "Which listed skills are mandatory versus preferred?"
+  ],
+  "clarification_responses": {},
+  "feedback": [],
+  "current_action": {
+    "type": "ask_clarification",
+    "rationale": "Critical brief ambiguity affects eligibility.",
+    "query": null,
+    "candidate_ids": [],
+    "proposed_change": null,
+    "source": "deterministic_fallback"
+  },
+  "strategy_history": [],
+  "fingerprints": [],
+  "retrieved_ids": [],
+  "pending_ids": [],
+  "assessed_ids": [],
+  "assessments": {},
+  "observation": {},
+  "qualified": [],
+  "provisional": [],
+  "transferable": [],
+  "excluded_count": 0,
+  "limits": {
+    "max_steps": 12,
+    "max_search_calls": 4,
+    "max_profile_reads": 4,
+    "max_assessments": 40,
+    "max_model_calls": 8,
+    "max_input_tokens": 20000,
+    "max_output_tokens": 5000,
+    "max_cost_usd": 2.0,
+    "max_seconds": 120,
+    "max_retries": 1
+  },
+  "usage": {
+    "search_calls": 0,
+    "profile_reads": 0,
+    "unique_assessments": 0,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_input_tokens": 0,
+    "estimated_output_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "steps": 1,
+  "status": "AWAITING_CLARIFICATION",
+  "stop_reason": "RECRUITER_CLARIFICATION_REQUIRED",
+  "traces": [
+    {
+      "session_id": "9b4d45e0d1b84bbb886d3312379fe17c",
+      "execution_id": "a5e03a3387ec45908ab18bf1a4d72144",
+      "step": 0,
+      "timestamp": "2026-12-11T09:02:23.299071+00:00",
+      "action": "interpret_brief",
+      "rationale": "Structured brief interpretation validated.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "requirements": 2,
+        "questions": 2,
+        "validation_adjustments": []
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "9b4d45e0d1b84bbb886d3312379fe17c",
+      "execution_id": "a5e03a3387ec45908ab18bf1a4d72144",
+      "step": 1,
+      "timestamp": "2026-12-11T09:02:23.299718+00:00",
+      "action": "ask_clarification",
+      "rationale": "Critical brief ambiguity affects eligibility.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": null
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "9b4d45e0d1b84bbb886d3312379fe17c",
+      "execution_id": "a5e03a3387ec45908ab18bf1a4d72144",
+      "step": 1,
+      "timestamp": "2026-12-11T09:02:23.300523+00:00",
+      "action": "await_human_input",
+      "rationale": "Unresolved mandatory interpretation could change eligibility.",
+      "observation": {},
+      "detail": {
+        "questions": [
+          "What minimum years of experience, if any, are mandatory?",
+          "Which listed skills are mandatory versus preferred?"
+        ]
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": "RECRUITER_CLARIFICATION_REQUIRED"
+    }
+  ],
+  "proposal": null,
+  "model_id": null,
+  "started_at": "2026-12-11T09:02:13.783999+00:00",
+  "graph_latency_ms": 8.9,
+  "execution_latency_ms": 9516.9,
+  "execution_mode": "deterministic_demo"
+}

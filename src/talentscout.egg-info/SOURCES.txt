@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/talentscout/__init__.py
+src/talentscout/config.py
+src/talentscout.egg-info/PKG-INFO
+src/talentscout.egg-info/SOURCES.txt
+src/talentscout.egg-info/dependency_links.txt
+src/talentscout.egg-info/requires.txt
+src/talentscout.egg-info/top_level.txt
+src/talentscout/application/__init__.py
+src/talentscout/domain/__init__.py
+src/talentscout/domain/models.py
+src/talentscout/domain/ports.py
+src/talentscout/infrastructure/__init__.py
+src/talentscout/infrastructure/storage/__init__.py

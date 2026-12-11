@@ -1,0 +1,22 @@
+TalentScout: final submission (runtime V2.3.1)
+
+Adaptive recruiting agent: brief -> versioned requirements -> adaptive search ->
+evidence-first assessment with bounded qualification verification -> proposed
+shortlist saved only after explicit, version-bound human approval.
+
+- Final runtime V2.3.1: frozen V2.3 assessment (domain-duration, exclusion-aware
+  matching, location and citation fixes, bounded qualification verification) plus a
+  post-validation location correction, integrated with the LangGraph agent, MCP tools
+  and the FastAPI/SQLAlchemy backend.
+- Independent evaluation of frozen V2.3 (152 pairs, 8 briefs, 1,444 rows, AI-generated
+  reference labels): 86.8% requirement accuracy, 80.4% macro F1, 78.7% qualified
+  precision, 58.7% recall. The V2.3.1 location overlay (42/52) is post hoc.
+- All reference labels published as plaintext in evaluation/public_labels/, verified
+  against the original frozen checksums; scores reproduce without credentials
+  (python -m scripts.reproduce_scores).
+- Historical implementations, manifests and results preserved (archive/, outputs/slice*
+  manifests); four FREEZE records made path-portable with a verifiable ledger.
+- Submission package: README, engineering note (Markdown + PDF), outputs and traces for
+  the five original briefs, review documents.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

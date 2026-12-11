@@ -1,0 +1,80 @@
+{
+  "development": {
+    "rows": 740,
+    "pairs": 100,
+    "valid_evidence_rows": 740,
+    "valid_evidence_references": 417,
+    "changes_from_imported_audit": {
+      "status": 67,
+      "relevance_rows": 189,
+      "eligibility_rows": 155
+    },
+    "distribution": {
+      "B001": {
+        "PROVISIONAL": 8,
+        "QUALIFIED": 1,
+        "STRONG": 1,
+        "EXCLUDED": 11
+      },
+      "B002": {
+        "QUALIFIED": 5,
+        "STRONG": 5,
+        "PROVISIONAL": 14,
+        "EXCLUDED": 1
+      },
+      "B003": {
+        "QUALIFIED": 5,
+        "PROVISIONAL": 9,
+        "EXCLUDED": 6
+      },
+      "B004": {
+        "QUALIFIED": 2,
+        "PROVISIONAL": 11,
+        "EXCLUDED": 7
+      },
+      "B005": {
+        "QUALIFIED": 6,
+        "STRONG": 3,
+        "EXCLUDED": 3,
+        "PROVISIONAL": 11
+      }
+    }
+  },
+  "held_out": {
+    "rows": 370,
+    "pairs": 50,
+    "valid_evidence_rows": 370,
+    "valid_evidence_references": 185,
+    "changes_from_imported_audit": {
+      "status": 35,
+      "eligibility_rows": 60,
+      "relevance_rows": 60
+    },
+    "distribution": {
+      "B001": {
+        "PROVISIONAL": 2,
+        "EXCLUDED": 8
+      },
+      "B002": {
+        "QUALIFIED": 2,
+        "STRONG": 2,
+        "PROVISIONAL": 6,
+        "EXCLUDED": 2
+      },
+      "B003": {
+        "QUALIFIED": 2,
+        "PROVISIONAL": 8
+      },
+      "B004": {
+        "QUALIFIED": 1,
+        "EXCLUDED": 6,
+        "PROVISIONAL": 3
+      },
+      "B005": {
+        "QUALIFIED": 2,
+        "EXCLUDED": 2,
+        "PROVISIONAL": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Read-only snapshot of the measured V2.1 runtime (assessment-v2.1) and its challenge diagnostic results, taken at the start of Slice 7.3 before the V2.2 correction. Its manifest is outputs/slice72/v2_runtime_manifest.json (historical).

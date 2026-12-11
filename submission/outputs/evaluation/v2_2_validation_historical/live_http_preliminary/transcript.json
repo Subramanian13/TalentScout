@@ -1,0 +1,276 @@
+{
+  "title": "Slice 7.3 LIVE V2.2 validation over HTTP; simulated recruiter responses are labelled",
+  "model": "from .env",
+  "result": "done",
+  "steps": [
+    {
+      "step": "run1: create session",
+      "session_id": "ses_da70c2a2df14449b889a79c6437583e4"
+    },
+    {
+      "step": "run1: start LIVE execution",
+      "http": 202,
+      "mode": "live"
+    },
+    {
+      "step": "run1: execution finished",
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "status": "SUCCEEDED",
+      "steps": 5,
+      "stop_reason": "MAX_PROFILE_READS",
+      "usage": {
+        "search_calls": 4,
+        "profile_reads": 4,
+        "unique_assessments": 28,
+        "model_calls": 5,
+        "input_tokens": 1305,
+        "output_tokens": 691,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0017082500000000001,
+        "active_seconds": 17.455
+      },
+      "wall_seconds": 17.9
+    },
+    {
+      "step": "run1: agent trace",
+      "steps": [
+        {
+          "action": "interpret_brief",
+          "source": "live_model"
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "produce_shortlist",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "produce_shortlist",
+          "source": null
+        }
+      ],
+      "assessment_config": null,
+      "assessment_stats": {
+        "cache_hits": 0,
+        "candidates": 20,
+        "escalated_requirements": 0,
+        "model_calls": 0,
+        "model_failures": [],
+        "model_resolved": 0
+      }
+    },
+    {
+      "step": "run1: proposal",
+      "qualified": [
+        "P102",
+        "P057",
+        "P069",
+        "P063",
+        "P133"
+      ],
+      "provisional": [
+        "P165",
+        "P187",
+        "P055",
+        "P059",
+        "P151",
+        "P223",
+        "P136",
+        "P067",
+        "P125"
+      ],
+      "qualified_all_mandatory_met": true,
+      "provisional_have_unknown_mandatory": true
+    },
+    {
+      "step": "run1: session isolation",
+      "other_recruiter_http": 404
+    },
+    {
+      "step": "run1: explicit approval (SIMULATED recruiter) and idempotent retry",
+      "http": 200,
+      "save_status": "SAVED",
+      "shortlist_id": "shl_0c9b443a161d4d9e9e8e72c907f5aa48",
+      "retry_http": 200,
+      "retry_same_shortlist": true
+    },
+    {
+      "step": "run1: persisted shortlist",
+      "shortlists": 1,
+      "candidates": [
+        "P102",
+        "P057",
+        "P069",
+        "P063",
+        "P133"
+      ],
+      "saved_via": "mcp"
+    },
+    {
+      "step": "run2-budget: create session",
+      "session_id": "ses_19de3f6667294d53880766c017a5e324"
+    },
+    {
+      "step": "run2-budget: start LIVE execution",
+      "http": 202,
+      "mode": "live"
+    },
+    {
+      "step": "run2-budget: execution finished",
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "status": "SUCCEEDED",
+      "steps": 3,
+      "stop_reason": "MAX_ASSESSMENTS",
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 40,
+        "model_calls": 2,
+        "input_tokens": 465,
+        "output_tokens": 359,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.00083425,
+        "active_seconds": 6.691
+      },
+      "wall_seconds": 6.8
+    },
+    {
+      "step": "run2-budget: agent trace",
+      "steps": [
+        {
+          "action": "interpret_brief",
+          "source": "live_model"
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_work_context",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "produce_shortlist",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "produce_shortlist",
+          "source": null
+        }
+      ],
+      "assessment_config": null,
+      "assessment_stats": {
+        "cache_hits": 0,
+        "candidates": 20,
+        "escalated_requirements": 18,
+        "model_calls": 0,
+        "model_failures": [
+          "MODEL_BUDGET_EXHAUSTED"
+        ],
+        "model_resolved": 0
+      }
+    },
+    {
+      "step": "run2-budget: enforcement",
+      "model_calls": 2,
+      "limit": 2,
+      "within_limit": true,
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "stop_reason": "MAX_ASSESSMENTS"
+    },
+    {
+      "step": "total provider spend (reported usage)",
+      "usd": 0.00254,
+      "cap_usd": 0.1,
+      "within_cap": true
+    }
+  ]
+}

@@ -1,0 +1,5451 @@
+{
+  "session_id": "5b08e5d4dd5844088d52337faba92719",
+  "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+  "brief_text": "Backend platform engineer with production event-stream processing and distributed service ownership. Must demonstrate JVM development and operational experience with a production message broker. Kafka and Java are preferred; equivalent broker and JVM technologies may demonstrate transferable capability.",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "Kafka experience",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kafka",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": null
+    },
+    {
+      "id": "REQ-02",
+      "text": "Java experience",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Java",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": null
+    },
+    {
+      "id": "REQ-03",
+      "text": "event-stream processing",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "production event-stream processing"
+    },
+    {
+      "id": "REQ-04",
+      "text": "distributed service ownership",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "distributed service ownership"
+    },
+    {
+      "id": "REQ-05",
+      "text": "JVM development",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "JVM development"
+    },
+    {
+      "id": "REQ-06",
+      "text": "production message broker",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": "production message broker"
+    }
+  ],
+  "requirement_version": 1,
+  "unresolved_requirements": [],
+  "clarification_questions": [
+    "Which alternative technologies are explicitly acceptable for mandatory skills?"
+  ],
+  "clarification_responses": {
+    "Which alternative technologies are explicitly acceptable for mandatory skills?": "RabbitMQ and Kotlin are transferable only; production ownership remains mandatory."
+  },
+  "feedback": [],
+  "current_action": {
+    "type": "produce_shortlist",
+    "rationale": "Stop at execution limit: MAX_SEARCH_CALLS.",
+    "query": null,
+    "candidate_ids": [],
+    "proposed_change": null,
+    "source": "deterministic_fallback"
+  },
+  "strategy_history": [
+    {
+      "strategy": "exact",
+      "query_fingerprint": "48af40724ff01a8c052fb46e7c9d57860ccfabf6eaaa3b6965a637fafea6e6d9",
+      "retrieved": 20,
+      "new": 20,
+      "latency_ms": 45.4134582541883
+    },
+    {
+      "strategy": "work_context",
+      "query_fingerprint": "38a7955ed047a5b7831ac845399e222b6726f1531ab11ca40e4d2c3673774d61",
+      "retrieved": 20,
+      "new": 1,
+      "latency_ms": 15.216707717627287
+    },
+    {
+      "strategy": "semantic",
+      "query_fingerprint": "2edac0b37f6e10ff354b866a8c49f00e2ad289e9334bf12b72407c8f9dba6dff",
+      "retrieved": 20,
+      "new": 8,
+      "latency_ms": 242.1516659669578
+    }
+  ],
+  "fingerprints": [
+    "48af40724ff01a8c052fb46e7c9d57860ccfabf6eaaa3b6965a637fafea6e6d9",
+    "38a7955ed047a5b7831ac845399e222b6726f1531ab11ca40e4d2c3673774d61",
+    "2edac0b37f6e10ff354b866a8c49f00e2ad289e9334bf12b72407c8f9dba6dff"
+  ],
+  "retrieved_ids": [
+    "P140",
+    "P145",
+    "P106",
+    "P125",
+    "P136",
+    "P077",
+    "P083",
+    "P084",
+    "P086",
+    "P088",
+    "P089",
+    "P091",
+    "P095",
+    "P094",
+    "P081",
+    "P096",
+    "P078",
+    "P090",
+    "P093",
+    "P082",
+    "P087",
+    "P092",
+    "P118",
+    "P076",
+    "P080",
+    "P020",
+    "P017",
+    "P009",
+    "P016"
+  ],
+  "pending_ids": [],
+  "assessed_ids": [
+    "P140",
+    "P145",
+    "P106",
+    "P125",
+    "P136",
+    "P077",
+    "P083",
+    "P084",
+    "P086",
+    "P088",
+    "P089",
+    "P091",
+    "P095",
+    "P094",
+    "P081",
+    "P096",
+    "P078",
+    "P090",
+    "P093",
+    "P082",
+    "P087",
+    "P092",
+    "P118",
+    "P076",
+    "P080",
+    "P020",
+    "P017",
+    "P009",
+    "P016"
+  ],
+  "assessments": {
+    "P140": {
+      "assessment": {
+        "profile_id": "P140",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P140",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 79,
+                "char_end": 175,
+                "employment_record_index": 0,
+                "start": "2016-08",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P140",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 79,
+                "char_end": 175,
+                "employment_record_index": 0,
+                "start": "2016-08",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.1537665311495463,
+        "REQ-02": 0.17726678411165875,
+        "REQ-03": 0.15990890423456827,
+        "REQ-04": 0.13496822188297908,
+        "REQ-05": 0.1524755463997523,
+        "REQ-06": 0.18681990623474118
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 55.327665992081165,
+      "failures": []
+    },
+    "P145": {
+      "assessment": {
+        "profile_id": "P145",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P145",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 71,
+                "char_end": 167,
+                "employment_record_index": 0,
+                "start": "2016-02",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P145",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 71,
+                "char_end": 167,
+                "employment_record_index": 0,
+                "start": "2016-02",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.14178681472937266,
+        "REQ-02": 0.16991036812464397,
+        "REQ-03": 0.17064140240351358,
+        "REQ-04": 0.13670469919840494,
+        "REQ-05": 0.15400095621744792,
+        "REQ-06": 0.18681990623474118
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 70.01083390787244,
+      "failures": []
+    },
+    "P106": {
+      "assessment": {
+        "profile_id": "P106",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P106",
+                "field_path": "jobs.1.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 70,
+                "char_end": 166,
+                "employment_record_index": 1,
+                "start": "2018-02",
+                "end": "2021-11"
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P106",
+                "field_path": "jobs.1.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 70,
+                "char_end": 166,
+                "employment_record_index": 1,
+                "start": "2018-02",
+                "end": "2021-11"
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.1459532384077708,
+        "REQ-02": 0.1745155386130015,
+        "REQ-03": 0.1795703903834025,
+        "REQ-04": 0.13941073338190715,
+        "REQ-05": 0.1606775681177775,
+        "REQ-06": 0.18831743160883585
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 109.07183401286602,
+      "failures": []
+    },
+    "P125": {
+      "assessment": {
+        "profile_id": "P125",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P125",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 71,
+                "char_end": 167,
+                "employment_record_index": 0,
+                "start": "2024-05",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P125",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 71,
+                "char_end": 167,
+                "employment_record_index": 0,
+                "start": "2024-05",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.14178681472937266,
+        "REQ-02": 0.16991036812464397,
+        "REQ-03": 0.17064140240351358,
+        "REQ-04": 0.13670469919840494,
+        "REQ-05": 0.15400095621744792,
+        "REQ-06": 0.18681990623474118
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 119.73466724157333,
+      "failures": []
+    },
+    "P136": {
+      "assessment": {
+        "profile_id": "P136",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P136",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 70,
+                "char_end": 166,
+                "employment_record_index": 0,
+                "start": "2023-07",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P136",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 70,
+                "char_end": 166,
+                "employment_record_index": 0,
+                "start": "2023-07",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.1459532384077708,
+        "REQ-02": 0.1745155386130015,
+        "REQ-03": 0.1795703903834025,
+        "REQ-04": 0.13941073338190715,
+        "REQ-05": 0.1606775681177775,
+        "REQ-06": 0.18831743160883585
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 30.880582984536886,
+      "failures": []
+    },
+    "P077": {
+      "assessment": {
+        "profile_id": "P077",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P077",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for inventory planning.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 109,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P077",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for inventory planning.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 109,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.45590044816335046,
+        "REQ-02": 0.4398707230885824,
+        "REQ-03": 0.47239410241444907,
+        "REQ-04": 0.43327874739964806,
+        "REQ-05": 0.3854482980569203,
+        "REQ-06": 0.44001612027486164
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 156.26829210668802,
+      "failures": []
+    },
+    "P083": {
+      "assessment": {
+        "profile_id": "P083",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P083",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for identity sync.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P083",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for identity sync.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.46986211140950523,
+        "REQ-02": 0.4403984173138937,
+        "REQ-03": 0.46529139836629235,
+        "REQ-04": 0.45343115647633875,
+        "REQ-05": 0.3762512751420339,
+        "REQ-06": 0.4264285286267599
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 209.62512493133545,
+      "failures": []
+    },
+    "P084": {
+      "assessment": {
+        "profile_id": "P084",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P084",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P084",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P084",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P084",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6068236049016316,
+        "REQ-02": 0.5782621272404989,
+        "REQ-03": 0.4777354605992636,
+        "REQ-04": 0.4493098672231039,
+        "REQ-05": 0.3947955282529196,
+        "REQ-06": 0.4428972919782003
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 231.02533305063844,
+      "failures": []
+    },
+    "P086": {
+      "assessment": {
+        "profile_id": "P086",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P086",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P086",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P086",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P086",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.611480184396108,
+        "REQ-02": 0.5628662117322287,
+        "REQ-03": 0.46093882401784264,
+        "REQ-04": 0.42941052993138634,
+        "REQ-05": 0.38547334273656214,
+        "REQ-06": 0.42838988145192464
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 14.171916991472244,
+      "failures": []
+    },
+    "P088": {
+      "assessment": {
+        "profile_id": "P088",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P088",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P088",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P088",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P088",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6121782525380453,
+        "REQ-02": 0.5702059229214986,
+        "REQ-03": 0.4664099438985189,
+        "REQ-04": 0.4443945153554281,
+        "REQ-05": 0.39799327214558916,
+        "REQ-06": 0.43952878793080646
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 39.87558372318745,
+      "failures": []
+    },
+    "P089": {
+      "assessment": {
+        "profile_id": "P089",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P089",
+                "field_path": "summary",
+                "exact_text": "Built event-driven services, partitioned Kafka topics and improved distributed service reliability for a customer-facing product.",
+                "profile_version": 1,
+                "char_start": 35,
+                "char_end": 164,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P089",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for recommendation delivery.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 114,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P089",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for recommendation delivery.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 114,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.4671531947453817,
+        "REQ-02": 0.4481350024541219,
+        "REQ-03": 0.4791811498006185,
+        "REQ-04": 0.4280398639043173,
+        "REQ-05": 0.37802645405133567,
+        "REQ-06": 0.4265416034062703
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE",
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 58.9602910913527,
+      "failures": []
+    },
+    "P091": {
+      "assessment": {
+        "profile_id": "P091",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P091",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for usage billing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P091",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for usage billing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.4620871671040853,
+        "REQ-02": 0.44384582122166955,
+        "REQ-03": 0.4700930817921957,
+        "REQ-04": 0.4466767962773642,
+        "REQ-05": 0.38592059572537746,
+        "REQ-06": 0.42196247895558675
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 73.3490833081305,
+      "failures": []
+    },
+    "P095": {
+      "assessment": {
+        "profile_id": "P095",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P095",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for support triage.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 105,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P095",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for support triage.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 105,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.4643836386998495,
+        "REQ-02": 0.4444872196515402,
+        "REQ-03": 0.49170015652974447,
+        "REQ-04": 0.4349720080693564,
+        "REQ-05": 0.3853766401608785,
+        "REQ-06": 0.435387085278829
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 13.715291861444712,
+      "failures": []
+    },
+    "P094": {
+      "assessment": {
+        "profile_id": "P094",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P094",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P094",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P094",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P094",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for catalog updates.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6068236049016316,
+        "REQ-02": 0.5782621272404989,
+        "REQ-03": 0.4777354605992636,
+        "REQ-04": 0.4493098672231039,
+        "REQ-05": 0.3947955282529196,
+        "REQ-06": 0.4428972919782003
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 52.29170806705952,
+      "failures": []
+    },
+    "P081": {
+      "assessment": {
+        "profile_id": "P081",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P081",
+                "field_path": "summary",
+                "exact_text": "Built event-driven services, partitioned Kafka topics and improved distributed service reliability for a customer-facing product.",
+                "profile_version": 1,
+                "char_start": 36,
+                "char_end": 165,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P081",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for usage billing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P081",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for usage billing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.4620871671040853,
+        "REQ-02": 0.44384582122166955,
+        "REQ-03": 0.4700930817921957,
+        "REQ-04": 0.4466767962773642,
+        "REQ-05": 0.38592059572537746,
+        "REQ-06": 0.42196247895558675
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE",
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 110.9342910349369,
+      "failures": []
+    },
+    "P096": {
+      "assessment": {
+        "profile_id": "P096",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P096",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P096",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P096",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P096",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for fraud review.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.611480184396108,
+        "REQ-02": 0.5628662117322287,
+        "REQ-03": 0.46093882401784264,
+        "REQ-04": 0.42941052993138634,
+        "REQ-05": 0.38547334273656214,
+        "REQ-06": 0.42838988145192464
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 142.8854581899941,
+      "failures": []
+    },
+    "P078": {
+      "assessment": {
+        "profile_id": "P078",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P078",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P078",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P078",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P078",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for audit reporting.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6121782525380453,
+        "REQ-02": 0.5702059229214986,
+        "REQ-03": 0.4664099438985189,
+        "REQ-04": 0.4443945153554281,
+        "REQ-05": 0.39799327214558916,
+        "REQ-06": 0.43952878793080646
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 30.46200005337596,
+      "failures": []
+    },
+    "P090": {
+      "assessment": {
+        "profile_id": "P090",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P090",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P090",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P090",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P090",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.624879749615987,
+        "REQ-02": 0.5827343352635703,
+        "REQ-03": 0.4722250159581503,
+        "REQ-04": 0.4574789460500082,
+        "REQ-05": 0.40479976733525597,
+        "REQ-06": 0.44002164204915367
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 98.81162503734231,
+      "failures": []
+    },
+    "P093": {
+      "assessment": {
+        "profile_id": "P093",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P093",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for identity sync.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P093",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for identity sync.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 104,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.46986211140950523,
+        "REQ-02": 0.4403984173138937,
+        "REQ-03": 0.46529139836629235,
+        "REQ-04": 0.45343115647633875,
+        "REQ-05": 0.3762512751420339,
+        "REQ-06": 0.4264285286267599
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 114.93741627782583,
+      "failures": []
+    },
+    "P082": {
+      "assessment": {
+        "profile_id": "P082",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P082",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P082",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P082",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P082",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6178524621327717,
+        "REQ-02": 0.5656290515263875,
+        "REQ-03": 0.47779489835103356,
+        "REQ-04": 0.444709549744924,
+        "REQ-05": 0.3904122336705526,
+        "REQ-06": 0.4396565469106039
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 180.66262500360608,
+      "failures": []
+    },
+    "P087": {
+      "assessment": {
+        "profile_id": "P087",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P087",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for inventory planning.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 109,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P087",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Scala and Pulsar for inventory planning.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 109,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.45590044816335046,
+        "REQ-02": 0.4398707230885824,
+        "REQ-03": 0.47239410241444907,
+        "REQ-04": 0.43327874739964806,
+        "REQ-05": 0.3854482980569203,
+        "REQ-06": 0.44001612027486164
+      },
+      "flags": {
+        "REQ-01": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE",
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-02": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE",
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE",
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE",
+          "PILOT_OR_UNDEPLOYED"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 19.331667106598616,
+      "failures": []
+    },
+    "P092": {
+      "assessment": {
+        "profile_id": "P092",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P092",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P092",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P092",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P092",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for order routing.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 102,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6178524621327717,
+        "REQ-02": 0.5656290515263875,
+        "REQ-03": 0.47779489835103356,
+        "REQ-04": 0.444709549744924,
+        "REQ-05": 0.3904122336705526,
+        "REQ-06": 0.4396565469106039
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 36.084291990846395,
+      "failures": []
+    },
+    "P118": {
+      "assessment": {
+        "profile_id": "P118",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P118",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned distributed Java and Kafka services in production, with on-call responsibility;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 85,
+                "employment_record_index": 0,
+                "start": "2022-08",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P118",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned distributed Java and Kafka services in production, with on-call responsibility;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 85,
+                "employment_record_index": 0,
+                "start": "2022-08",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6233728488286336,
+        "REQ-02": 0.5765989216168723,
+        "REQ-03": 0.37726775725682576,
+        "REQ-04": 0.4734925492604574,
+        "REQ-05": 0.4047421105702718,
+        "REQ-06": 0.42288231213887534
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 52.861124742776155,
+      "failures": []
+    },
+    "P076": {
+      "assessment": {
+        "profile_id": "P076",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a production multi-tenant Kafka and Spark streaming pilot for developer tools;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 84,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.49993015130360907,
+        "REQ-02": 0.2560561819871267,
+        "REQ-03": 0.2775128563245138,
+        "REQ-04": 0.30319311936696375,
+        "REQ-05": 0.2771888097127279,
+        "REQ-06": 0.30672945102055865
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-03": [
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-04": [
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-05": [
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "PILOT_OR_UNDEPLOYED"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 111.55491741374135,
+      "failures": []
+    },
+    "P080": {
+      "assessment": {
+        "profile_id": "P080",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P080",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P080",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P080",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P080",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned a distributed service processing production event streams with Java and Kafka for account onboarding.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 107,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the required work context and depth."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.624879749615987,
+        "REQ-02": 0.5827343352635703,
+        "REQ-03": 0.4722250159581503,
+        "REQ-04": 0.4574789460500082,
+        "REQ-05": 0.40479976733525597,
+        "REQ-06": 0.44002164204915367
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 142.04320916906,
+      "failures": []
+    },
+    "P020": {
+      "assessment": {
+        "profile_id": "P020",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P020",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P020",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6283597262700398,
+        "REQ-02": 0.5864405544598899,
+        "REQ-03": 0.40065910180409753,
+        "REQ-04": 0.4531457694371542,
+        "REQ-05": 0.4131548341115316,
+        "REQ-06": 0.45205623467763273
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-04": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 14.8222497664392,
+      "failures": []
+    },
+    "P017": {
+      "assessment": {
+        "profile_id": "P017",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P017",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P017",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6283597262700398,
+        "REQ-02": 0.5864405544598899,
+        "REQ-03": 0.40065910180409753,
+        "REQ-04": 0.4531457694371542,
+        "REQ-05": 0.4131548341115316,
+        "REQ-06": 0.45205623467763273
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-04": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 24.467832874506712,
+      "failures": []
+    },
+    "P009": {
+      "assessment": {
+        "profile_id": "P009",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P009",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P009",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6283597262700398,
+        "REQ-02": 0.5864405544598899,
+        "REQ-03": 0.40065910180409753,
+        "REQ-04": 0.4531457694371542,
+        "REQ-05": 0.4131548341115316,
+        "REQ-06": 0.45205623467763273
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-04": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 33.95675029605627,
+      "failures": []
+    },
+    "P016": {
+      "assessment": {
+        "profile_id": "P016",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P016",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P016",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Java services and Kafka topic design for a distributed order platform;",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 87,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment supports the named skill at the required work depth."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.6283597262700398,
+        "REQ-02": 0.5864405544598899,
+        "REQ-03": 0.40065910180409753,
+        "REQ-04": 0.4531457694371542,
+        "REQ-05": 0.4131548341115316,
+        "REQ-06": 0.45205623467763273
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [],
+        "REQ-03": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-04": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-05": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-06": [
+          "ADJACENT_CAPABILITY",
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 42.98712499439716,
+      "failures": []
+    }
+  },
+  "observation": {
+    "retrieved": 20,
+    "new": 8,
+    "duplicate_rate": 0.6,
+    "diagnostics": {
+      "strategy": "semantic",
+      "index_version": "eed588fd3a734beb8428e5d26f188e89",
+      "filtered_pool": 250,
+      "lexical_candidates": 0,
+      "semantic_candidates": 50,
+      "returned": 20,
+      "expanded_query": null,
+      "filter_mode": "hnsw"
+    },
+    "failure_distribution": {},
+    "unknown_distribution": {
+      "REQ-01": 13,
+      "REQ-02": 14,
+      "REQ-03": 11,
+      "REQ-04": 11,
+      "REQ-05": 24,
+      "REQ-06": 24
+    },
+    "evidence_coverage": 1.0
+  },
+  "qualified": [],
+  "provisional": [
+    {
+      "profile_id": "P080",
+      "eligibility": "PROVISIONAL",
+      "score": 0.501077,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P090",
+      "eligibility": "PROVISIONAL",
+      "score": 0.501077,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P084",
+      "eligibility": "PROVISIONAL",
+      "score": 0.500645,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P094",
+      "eligibility": "PROVISIONAL",
+      "score": 0.500645,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P082",
+      "eligibility": "PROVISIONAL",
+      "score": 0.499907,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P092",
+      "eligibility": "PROVISIONAL",
+      "score": 0.499907,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P078",
+      "eligibility": "PROVISIONAL",
+      "score": 0.498006,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P088",
+      "eligibility": "PROVISIONAL",
+      "score": 0.498006,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P086",
+      "eligibility": "PROVISIONAL",
+      "score": 0.494682,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P096",
+      "eligibility": "PROVISIONAL",
+      "score": 0.494682,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P009",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P016",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P017",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P020",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P118",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P095",
+      "eligibility": "PROVISIONAL",
+      "score": 0.250584,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P083",
+      "eligibility": "PROVISIONAL",
+      "score": 0.249292,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P093",
+      "eligibility": "PROVISIONAL",
+      "score": 0.249292,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P081",
+      "eligibility": "PROVISIONAL",
+      "score": 0.248975,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P091",
+      "eligibility": "PROVISIONAL",
+      "score": 0.248975,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P089",
+      "eligibility": "PROVISIONAL",
+      "score": 0.247423,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P077",
+      "eligibility": "PROVISIONAL",
+      "score": 0.247172,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P087",
+      "eligibility": "PROVISIONAL",
+      "score": 0.247172,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P076",
+      "eligibility": "PROVISIONAL",
+      "score": 0.225,
+      "explanation": "0/4 mandatory requirements evidenced; 1 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P106",
+      "eligibility": "PROVISIONAL",
+      "score": 0.156712,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.1.description, jobs.1.description.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04"
+      ]
+    },
+    {
+      "profile_id": "P136",
+      "eligibility": "PROVISIONAL",
+      "score": 0.156712,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04"
+      ]
+    },
+    {
+      "profile_id": "P125",
+      "eligibility": "PROVISIONAL",
+      "score": 0.155383,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04"
+      ]
+    },
+    {
+      "profile_id": "P145",
+      "eligibility": "PROVISIONAL",
+      "score": 0.155383,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04"
+      ]
+    },
+    {
+      "profile_id": "P140",
+      "eligibility": "PROVISIONAL",
+      "score": 0.155136,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04"
+      ]
+    }
+  ],
+  "transferable": [
+    {
+      "profile_id": "P080",
+      "eligibility": "PROVISIONAL",
+      "score": 0.501077,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P090",
+      "eligibility": "PROVISIONAL",
+      "score": 0.501077,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P084",
+      "eligibility": "PROVISIONAL",
+      "score": 0.500645,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P094",
+      "eligibility": "PROVISIONAL",
+      "score": 0.500645,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P082",
+      "eligibility": "PROVISIONAL",
+      "score": 0.499907,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P092",
+      "eligibility": "PROVISIONAL",
+      "score": 0.499907,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P078",
+      "eligibility": "PROVISIONAL",
+      "score": 0.498006,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P088",
+      "eligibility": "PROVISIONAL",
+      "score": 0.498006,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P086",
+      "eligibility": "PROVISIONAL",
+      "score": 0.494682,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P096",
+      "eligibility": "PROVISIONAL",
+      "score": 0.494682,
+      "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P009",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P016",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P017",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P020",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P118",
+      "eligibility": "PROVISIONAL",
+      "score": 0.35,
+      "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P095",
+      "eligibility": "PROVISIONAL",
+      "score": 0.250584,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P083",
+      "eligibility": "PROVISIONAL",
+      "score": 0.249292,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P093",
+      "eligibility": "PROVISIONAL",
+      "score": 0.249292,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P081",
+      "eligibility": "PROVISIONAL",
+      "score": 0.248975,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P091",
+      "eligibility": "PROVISIONAL",
+      "score": 0.248975,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P089",
+      "eligibility": "PROVISIONAL",
+      "score": 0.247423,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P077",
+      "eligibility": "PROVISIONAL",
+      "score": 0.247172,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P087",
+      "eligibility": "PROVISIONAL",
+      "score": 0.247172,
+      "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-06"
+      ]
+    },
+    {
+      "profile_id": "P076",
+      "eligibility": "PROVISIONAL",
+      "score": 0.225,
+      "explanation": "0/4 mandatory requirements evidenced; 1 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-06"
+      ]
+    }
+  ],
+  "excluded_count": 0,
+  "limits": {
+    "max_steps": 12,
+    "max_search_calls": 3,
+    "max_profile_reads": 4,
+    "max_assessments": 40,
+    "max_model_calls": 8,
+    "max_input_tokens": 20000,
+    "max_output_tokens": 5000,
+    "max_cost_usd": 2.0,
+    "max_seconds": 120,
+    "max_retries": 1
+  },
+  "usage": {
+    "search_calls": 3,
+    "profile_reads": 3,
+    "unique_assessments": 29,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "steps": 5,
+  "status": "STOPPED",
+  "stop_reason": "MAX_SEARCH_CALLS",
+  "traces": [
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "13bddf4bbbcf45059642fb75bcf12b2b",
+      "step": 0,
+      "timestamp": "2026-12-09T11:36:20.636556+00:00",
+      "action": "interpret_brief",
+      "rationale": "Structured brief interpretation validated.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "requirements": 6,
+        "questions": 1
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "13bddf4bbbcf45059642fb75bcf12b2b",
+      "step": 1,
+      "timestamp": "2026-12-09T11:36:20.640413+00:00",
+      "action": "ask_clarification",
+      "rationale": "Critical brief ambiguity affects eligibility.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": null
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "13bddf4bbbcf45059642fb75bcf12b2b",
+      "step": 1,
+      "timestamp": "2026-12-09T11:36:20.642173+00:00",
+      "action": "await_human_input",
+      "rationale": "Unresolved mandatory interpretation could change eligibility.",
+      "observation": {},
+      "detail": {
+        "questions": [
+          "Which alternative technologies are explicitly acceptable for mandatory skills?"
+        ]
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": "RECRUITER_CLARIFICATION_REQUIRED"
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 2,
+      "timestamp": "2026-12-09T11:43:38.247697+00:00",
+      "action": "search_exact",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "event-stream processing distributed service ownership JVM development production message broker"
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 2,
+      "timestamp": "2026-12-09T11:43:38.295019+00:00",
+      "action": "search_candidates",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "exact",
+        "query_fingerprint": "48af40724ff01a8c052fb46e7c9d57860ccfabf6eaaa3b6965a637fafea6e6d9",
+        "new": 20
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 45.41908297687769,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 2,
+      "timestamp": "2026-12-09T11:43:39.073744+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 20,
+        "missing": []
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 777.6311673223972,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 2,
+      "timestamp": "2026-12-09T11:43:39.087503+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 12,
+          "REQ-02": 12,
+          "REQ-03": 5,
+          "REQ-04": 5,
+          "REQ-05": 15,
+          "REQ-06": 15
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 3,
+      "timestamp": "2026-12-09T11:43:39.097021+00:00",
+      "action": "search_work_context",
+      "rationale": "Unresolved depth or ownership requires employment-context evidence.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 12,
+          "REQ-02": 12,
+          "REQ-03": 5,
+          "REQ-04": 5,
+          "REQ-05": 15,
+          "REQ-06": 15
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "event-stream processing distributed service ownership JVM development production message broker"
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 3,
+      "timestamp": "2026-12-09T11:43:39.115262+00:00",
+      "action": "search_candidates",
+      "rationale": "Unresolved depth or ownership requires employment-context evidence.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "work_context",
+        "query_fingerprint": "38a7955ed047a5b7831ac845399e222b6726f1531ab11ca40e4d2c3673774d61",
+        "new": 1
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 15.225582756102085,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 3,
+      "timestamp": "2026-12-09T11:43:39.155052+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 1,
+        "missing": []
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 38.20420801639557,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 3,
+      "timestamp": "2026-12-09T11:43:39.158797+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 13,
+          "REQ-02": 13,
+          "REQ-03": 5,
+          "REQ-04": 5,
+          "REQ-05": 16,
+          "REQ-06": 16
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 4,
+      "timestamp": "2026-12-09T11:43:39.161620+00:00",
+      "action": "search_semantic",
+      "rationale": "Too few new exact hits; broaden to semantic capability search.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 13,
+          "REQ-02": 13,
+          "REQ-03": 5,
+          "REQ-04": 5,
+          "REQ-05": 16,
+          "REQ-06": 16
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "event-stream processing distributed service ownership JVM development production message broker"
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 4,
+      "timestamp": "2026-12-09T11:43:39.406772+00:00",
+      "action": "search_candidates",
+      "rationale": "Too few new exact hits; broaden to semantic capability search.",
+      "observation": {
+        "retrieved": 20,
+        "new": 8,
+        "duplicate_rate": 0.6,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "semantic",
+        "query_fingerprint": "2edac0b37f6e10ff354b866a8c49f00e2ad289e9334bf12b72407c8f9dba6dff",
+        "new": 8
+      },
+      "candidate_counts": {
+        "retrieved": 29,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 242.16191610321403,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 4,
+      "timestamp": "2026-12-09T11:43:39.633226+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 8,
+        "duplicate_rate": 0.6,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 8,
+        "missing": []
+      },
+      "candidate_counts": {
+        "retrieved": 29,
+        "assessed": 29,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 29,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 224.8185002245009,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 4,
+      "timestamp": "2026-12-09T11:43:39.635763+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 8,
+        "duplicate_rate": 0.6,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 13,
+          "REQ-02": 14,
+          "REQ-03": 11,
+          "REQ-04": 11,
+          "REQ-05": 24,
+          "REQ-06": 24
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 29,
+        "assessed": 29,
+        "qualified": 0,
+        "provisional": 29
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 29,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 5,
+      "timestamp": "2026-12-09T11:43:39.636520+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Stop at execution limit: MAX_SEARCH_CALLS.",
+      "observation": {
+        "retrieved": 20,
+        "new": 8,
+        "duplicate_rate": 0.6,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 13,
+          "REQ-02": 14,
+          "REQ-03": 11,
+          "REQ-04": 11,
+          "REQ-05": 24,
+          "REQ-06": 24
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": null
+      },
+      "candidate_counts": {
+        "retrieved": 29,
+        "assessed": 29,
+        "qualified": 0,
+        "provisional": 29
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 29,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "5b08e5d4dd5844088d52337faba92719",
+      "execution_id": "f8dd015c93654fff8b3b66c31e11d5dc",
+      "step": 5,
+      "timestamp": "2026-12-09T11:43:39.637464+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Only deterministically qualified candidates enter the proposed shortlist.",
+      "observation": {
+        "retrieved": 20,
+        "new": 8,
+        "duplicate_rate": 0.6,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 13,
+          "REQ-02": 14,
+          "REQ-03": 11,
+          "REQ-04": 11,
+          "REQ-05": 24,
+          "REQ-06": 24
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 29,
+        "assessed": 29,
+        "qualified": 0,
+        "provisional": 29
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 29,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": "MAX_SEARCH_CALLS"
+    }
+  ],
+  "proposal": {
+    "qualified": [],
+    "provisional": [
+      {
+        "profile_id": "P080",
+        "eligibility": "PROVISIONAL",
+        "score": 0.501077,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P090",
+        "eligibility": "PROVISIONAL",
+        "score": 0.501077,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P084",
+        "eligibility": "PROVISIONAL",
+        "score": 0.500645,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P094",
+        "eligibility": "PROVISIONAL",
+        "score": 0.500645,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P082",
+        "eligibility": "PROVISIONAL",
+        "score": 0.499907,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P092",
+        "eligibility": "PROVISIONAL",
+        "score": 0.499907,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P078",
+        "eligibility": "PROVISIONAL",
+        "score": 0.498006,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P088",
+        "eligibility": "PROVISIONAL",
+        "score": 0.498006,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P086",
+        "eligibility": "PROVISIONAL",
+        "score": 0.494682,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P096",
+        "eligibility": "PROVISIONAL",
+        "score": 0.494682,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P009",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P016",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P017",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P020",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P118",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P095",
+        "eligibility": "PROVISIONAL",
+        "score": 0.250584,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P083",
+        "eligibility": "PROVISIONAL",
+        "score": 0.249292,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P093",
+        "eligibility": "PROVISIONAL",
+        "score": 0.249292,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P081",
+        "eligibility": "PROVISIONAL",
+        "score": 0.248975,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P091",
+        "eligibility": "PROVISIONAL",
+        "score": 0.248975,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P089",
+        "eligibility": "PROVISIONAL",
+        "score": 0.247423,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P077",
+        "eligibility": "PROVISIONAL",
+        "score": 0.247172,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P087",
+        "eligibility": "PROVISIONAL",
+        "score": 0.247172,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P076",
+        "eligibility": "PROVISIONAL",
+        "score": 0.225,
+        "explanation": "0/4 mandatory requirements evidenced; 1 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P106",
+        "eligibility": "PROVISIONAL",
+        "score": 0.156712,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.1.description, jobs.1.description.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04"
+        ]
+      },
+      {
+        "profile_id": "P136",
+        "eligibility": "PROVISIONAL",
+        "score": 0.156712,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04"
+        ]
+      },
+      {
+        "profile_id": "P125",
+        "eligibility": "PROVISIONAL",
+        "score": 0.155383,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04"
+        ]
+      },
+      {
+        "profile_id": "P145",
+        "eligibility": "PROVISIONAL",
+        "score": 0.155383,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04"
+        ]
+      },
+      {
+        "profile_id": "P140",
+        "eligibility": "PROVISIONAL",
+        "score": 0.155136,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04"
+        ]
+      }
+    ],
+    "transferable_provisional": [
+      {
+        "profile_id": "P080",
+        "eligibility": "PROVISIONAL",
+        "score": 0.501077,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P090",
+        "eligibility": "PROVISIONAL",
+        "score": 0.501077,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P084",
+        "eligibility": "PROVISIONAL",
+        "score": 0.500645,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P094",
+        "eligibility": "PROVISIONAL",
+        "score": 0.500645,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P082",
+        "eligibility": "PROVISIONAL",
+        "score": 0.499907,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P092",
+        "eligibility": "PROVISIONAL",
+        "score": 0.499907,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P078",
+        "eligibility": "PROVISIONAL",
+        "score": 0.498006,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P088",
+        "eligibility": "PROVISIONAL",
+        "score": 0.498006,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P086",
+        "eligibility": "PROVISIONAL",
+        "score": 0.494682,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P096",
+        "eligibility": "PROVISIONAL",
+        "score": 0.494682,
+        "explanation": "2/4 mandatory requirements evidenced; 2 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P009",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P016",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P017",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P020",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P118",
+        "eligibility": "PROVISIONAL",
+        "score": 0.35,
+        "explanation": "0/4 mandatory requirements evidenced; 2 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P095",
+        "eligibility": "PROVISIONAL",
+        "score": 0.250584,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P083",
+        "eligibility": "PROVISIONAL",
+        "score": 0.249292,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P093",
+        "eligibility": "PROVISIONAL",
+        "score": 0.249292,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P081",
+        "eligibility": "PROVISIONAL",
+        "score": 0.248975,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P091",
+        "eligibility": "PROVISIONAL",
+        "score": 0.248975,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P089",
+        "eligibility": "PROVISIONAL",
+        "score": 0.247423,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P077",
+        "eligibility": "PROVISIONAL",
+        "score": 0.247172,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P087",
+        "eligibility": "PROVISIONAL",
+        "score": 0.247172,
+        "explanation": "2/4 mandatory requirements evidenced; 0 preferences evidenced; sources: jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      {
+        "profile_id": "P076",
+        "eligibility": "PROVISIONAL",
+        "score": 0.225,
+        "explanation": "0/4 mandatory requirements evidenced; 1 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      }
+    ],
+    "excluded_count": 0,
+    "requires_human_approval_to_save": true
+  },
+  "model_id": null,
+  "started_at": "2026-12-09T11:43:20.304060+00:00",
+  "execution_mode": "deterministic_demo"
+}

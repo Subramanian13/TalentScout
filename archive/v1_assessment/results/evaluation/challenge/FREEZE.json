@@ -1,0 +1,36 @@
+{
+  "label_provenance": "INDEPENDENT_AI (not human ground truth)",
+  "annotators": [
+    "independent-ai-C01",
+    "independent-ai-C02",
+    "independent-ai-C03",
+    "independent-ai-C04",
+    "independent-ai-C05"
+  ],
+  "rows": 540,
+  "pairs": 60,
+  "package_dataset_checksum_sha256": "aae7de56cef938323d5d830ba039c65fb55d2bc57a7d5c5f2e0791d90aeb2cee",
+  "labels_plaintext_sha256": "c60173c23eba2f591c7fb0f3dd52608171dda7013fd647b586945d8b942905c7",
+  "sealed_ciphertext_sha256": "b55bcc91310b109f5fe84fc83271b0035a1a4d93f32c6753677625da68292791",
+  "sealed_path": "evaluation/challenge/sealed/challenge_labels.fernet",
+  "backup_path": "~/.talentscout/backup/challenge_labels_v1.fernet",
+  "key_path": "~/.talentscout/keys/challenge_labels_v1.key",
+  "key_in_repository": false,
+  "status_counts": {
+    "MET": 208,
+    "NOT_MET": 49,
+    "UNKNOWN": 283
+  },
+  "eligibility_counts": {
+    "QUALIFIED": 7,
+    "EXCLUDED": 30,
+    "PROVISIONAL": 23
+  },
+  "ambiguity_counts": {
+    "none": 373,
+    "low": 143,
+    "high": 24
+  },
+  "derivation": "any MANDATORY NOT_MET -> EXCLUDED; else any MANDATORY UNKNOWN -> PROVISIONAL; else QUALIFIED; graded_relevance = 0/1/2 (no 'strongly qualified' grade)",
+  "frozen_before_any_prediction": true
+}

@@ -1,0 +1,108 @@
+{
+  "annotator_independence": "INDEPENDENT_AI annotators (separate fresh agent contexts); isolation by instruction, not a sandbox",
+  "second_annotated_rows": 532,
+  "total_rows": 1444,
+  "raw_agreement": 0.9549,
+  "cohens_kappa_status": 0.8934,
+  "disagreements": 24,
+  "disagreement_categories_unordered": {
+    "NOT_MET vs UNKNOWN": 2,
+    "MET vs UNKNOWN": 22
+  },
+  "disagreement_categories_primary_to_second": {
+    "NOT_MET->UNKNOWN": 2,
+    "MET->UNKNOWN": 19,
+    "UNKNOWN->MET": 3
+  },
+  "disagreement_by_requirement_kind": {
+    "location": {
+      "rows": 56,
+      "agreement": 0.9821
+    },
+    "experience": {
+      "rows": 105,
+      "agreement": 0.9429
+    },
+    "skill": {
+      "rows": 280,
+      "agreement": 0.9607
+    },
+    "work_context": {
+      "rows": 91,
+      "agreement": 0.9341
+    }
+  },
+  "ambiguity_on_disagreements_primary_second": {
+    "low/high": 5,
+    "low/low": 12,
+    "none/low": 1,
+    "none/high": 5,
+    "low/none": 1
+  },
+  "label_distribution_primary_on_second_rows": {
+    "MET": 389,
+    "UNKNOWN": 125,
+    "NOT_MET": 18
+  },
+  "eligibility_pairs": 56,
+  "eligibility_agreement": 0.9107,
+  "eligibility_kappa": 0.865,
+  "per_brief": {
+    "W01": {
+      "rows": 63,
+      "raw_agreement": 1.0,
+      "kappa": 1.0,
+      "pairs": 7,
+      "eligibility_agreement": 1.0
+    },
+    "W02": {
+      "rows": 63,
+      "raw_agreement": 0.9841,
+      "kappa": 0.9669,
+      "pairs": 7,
+      "eligibility_agreement": 0.8571
+    },
+    "W03": {
+      "rows": 70,
+      "raw_agreement": 0.9286,
+      "kappa": 0.7964,
+      "pairs": 7,
+      "eligibility_agreement": 0.7143
+    },
+    "W04": {
+      "rows": 70,
+      "raw_agreement": 0.8714,
+      "kappa": 0.6335,
+      "pairs": 7,
+      "eligibility_agreement": 1.0
+    },
+    "W05": {
+      "rows": 63,
+      "raw_agreement": 1.0,
+      "kappa": 1.0,
+      "pairs": 7,
+      "eligibility_agreement": 1.0
+    },
+    "W06": {
+      "rows": 63,
+      "raw_agreement": 0.9683,
+      "kappa": 0.9344,
+      "pairs": 7,
+      "eligibility_agreement": 0.7143
+    },
+    "W07": {
+      "rows": 70,
+      "raw_agreement": 0.9286,
+      "kappa": 0.7939,
+      "pairs": 7,
+      "eligibility_agreement": 1.0
+    },
+    "W08": {
+      "rows": 70,
+      "raw_agreement": 0.9714,
+      "kappa": 0.9423,
+      "pairs": 7,
+      "eligibility_agreement": 1.0
+    }
+  }
+}

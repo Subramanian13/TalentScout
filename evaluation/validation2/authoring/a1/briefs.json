@@ -1,0 +1,304 @@
+[
+ {
+  "id": "W01",
+  "category": "Data engineering",
+  "text": "Larkspur Logistics is a Seattle, Washington freight-technology company, and we are hiring a Data Engineer to join our Data Platform group. The role is hybrid: the team meets at our South Lake Union office three days a week and works from home the other two, so we are looking for someone who lives in or around Seattle itself. You will look after the pipelines that turn telemetry from trucks, warehouse scanners and carrier feeds into the tables our planners, pricing analysts and finance team rely on every morning. We expect at least four years of genuine professional data engineering behind you; coursework, bootcamps and personal projects do not count towards that. Most of our heavy lifting is done with Apache Spark jobs that run in production, so we want someone who has put such jobs live and kept them healthy, and who is comfortable in SQL. Our scheduled work runs on Airflow or Dagster, and we need the person who joins to take real ownership of that orchestration rather than just adding the occasional task. Our analysts lose trust quickly when numbers move, so you should have hands-on experience of data quality work such as validation checks, freshness alerts and chasing down bad loads. We have run on a cloud warehouse since the start, and we would like at least two years of recent experience (since 2023) with Snowflake, BigQuery or Redshift. Familiarity with Kafka for streaming ingestion and hands-on dbt modelling would both be welcome, though neither is essential.",
+  "requirements": [
+   {
+    "id": "W01-R01",
+    "text": "The candidate is based in Seattle, Washington.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Seattle, Washington",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W01-R02",
+    "text": "The candidate has at least 4 years of professional data engineering experience; coursework, bootcamps and personal projects do not count.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 4,
+    "max_years": null,
+    "skill": "data engineering",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W01-R03",
+    "text": "The candidate has run Apache Spark (or PySpark) jobs in production.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Apache Spark",
+    "accepted_equivalents": [
+     "PySpark"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W01-R04",
+    "text": "The candidate knows SQL.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "SQL",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W01-R05",
+    "text": "The candidate has owned the orchestration of scheduled data pipelines in Airflow or Dagster.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Airflow",
+    "accepted_equivalents": [
+     "Dagster"
+    ],
+    "production_required": false,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W01-R06",
+    "text": "The candidate has hands-on experience with data quality work such as validation checks, freshness monitoring or investigating bad loads.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "data quality monitoring and validation"
+   },
+   {
+    "id": "W01-R07",
+    "text": "The candidate has at least 2 years of experience with a cloud data warehouse (Snowflake, BigQuery or Redshift) since 2023.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 2,
+    "max_years": null,
+    "skill": "cloud data warehouse",
+    "accepted_equivalents": [
+     "Snowflake",
+     "BigQuery",
+     "Redshift"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": 2023,
+    "context": null
+   },
+   {
+    "id": "W01-R08",
+    "text": "The candidate is familiar with Kafka for streaming ingestion.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Kafka",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W01-R09",
+    "text": "The candidate has built dbt models hands-on.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "dbt",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "W02",
+  "category": "Site reliability engineering",
+  "text": "Quillon Payments runs card-processing and open-banking infrastructure for several hundred merchants, and our London team is looking for a Site Reliability Engineer. We work hybrid from our office near Moorgate, with two days a week together; the wider engineering group is spread across the UK and is remote-friendly, so some of your colleagues will join the calls from home. You will join the reliability group that keeps our payment APIs available around the clock, which means working on Kubernetes clusters that serve live customer traffic, defining the infrastructure behind them as code in Terraform, and making sure we can see what is going on through Prometheus and Grafana. We want at least five years in site reliability or production infrastructure operations; internships and coursework do not count towards that. The cluster work needs to be real production experience, not a lab. You should have used a major public cloud (AWS, GCP or Azure) for at least three years since 2022, and have actually written infrastructure as code rather than only read it. We run a rota, and when things break we expect people to step up: we are looking for somebody who has led incident response, acting as incident commander and writing up the review afterwards. It would be a real plus if you have set service level objectives with product teams and owned the error-budget conversation, and if you write tooling in Go or Python to remove toil. We value calm, clear communication over heroics.",
+  "requirements": [
+   {
+    "id": "W02-R01",
+    "text": "The candidate is based in London, United Kingdom.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "London, United Kingdom",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W02-R02",
+    "text": "The candidate has at least 5 years of site reliability or production infrastructure operations experience; internships and coursework do not count.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 5,
+    "max_years": null,
+    "skill": "site reliability engineering",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W02-R03",
+    "text": "The candidate has run Kubernetes clusters in production.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Kubernetes",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W02-R04",
+    "text": "The candidate has written infrastructure as code in Terraform.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Terraform",
+    "accepted_equivalents": [
+     "OpenTofu"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W02-R05",
+    "text": "The candidate has led incident response, for example as incident commander, including post-incident reviews.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": true,
+    "since": null,
+    "context": "incident response"
+   },
+   {
+    "id": "W02-R06",
+    "text": "The candidate has used Prometheus or Grafana for monitoring.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Prometheus",
+    "accepted_equivalents": [
+     "Grafana"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W02-R07",
+    "text": "The candidate has at least 3 years of experience on a public cloud (AWS, GCP or Azure) since 2022.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 3,
+    "max_years": null,
+    "skill": "public cloud",
+    "accepted_equivalents": [
+     "AWS",
+     "GCP",
+     "Azure"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": 2022,
+    "context": null
+   },
+   {
+    "id": "W02-R08",
+    "text": "The candidate has defined service level objectives and owned the error budget with product teams.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "service level objectives",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "W02-R09",
+    "text": "The candidate has written automation tooling in Go or Python.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Go",
+    "accepted_equivalents": [
+     "Python"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ }
+]

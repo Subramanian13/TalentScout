@@ -1,0 +1,88 @@
+{
+  "pairs": 150,
+  "requirement_slots": 1110,
+  "labels_opened": false,
+  "model_calls": 0,
+  "variants": {
+    "random_candidate_id": {
+      "requirement_status_equal": "1110/1110",
+      "status_changes": 0,
+      "pairs_with_any_status_change": 0,
+      "eligibility_equal": "150/150",
+      "eligibility_changes": 0,
+      "status_shifts": {},
+      "changes_by_requirement": {}
+    },
+    "random_brief_id": {
+      "requirement_status_equal": "1095/1110",
+      "status_changes": 15,
+      "pairs_with_any_status_change": 5,
+      "eligibility_equal": "145/150",
+      "eligibility_changes": 5,
+      "status_shifts": {
+        "NOT_MET->UNKNOWN": 15
+      },
+      "changes_by_requirement": {
+        "B005-R01": 5,
+        "B005-R03": 5,
+        "B005-R04": 5
+      }
+    },
+    "shuffled_candidate_order": {
+      "requirement_status_equal": "1110/1110",
+      "status_changes": 0,
+      "pairs_with_any_status_change": 0,
+      "eligibility_equal": "150/150",
+      "eligibility_changes": 0,
+      "status_shifts": {},
+      "changes_by_requirement": {}
+    },
+    "name_and_title_metadata_removed": {
+      "requirement_status_equal": "1110/1110",
+      "status_changes": 0,
+      "pairs_with_any_status_change": 0,
+      "eligibility_equal": "150/150",
+      "eligibility_changes": 0,
+      "status_shifts": {},
+      "changes_by_requirement": {}
+    },
+    "reorder_skills_and_jobs": {
+      "requirement_status_equal": "1110/1110",
+      "status_changes": 0,
+      "pairs_with_any_status_change": 0,
+      "eligibility_equal": "150/150",
+      "eligibility_changes": 0,
+      "status_shifts": {},
+      "changes_by_requirement": {}
+    },
+    "sentence_order_shuffle": {
+      "requirement_status_equal": "1110/1110",
+      "status_changes": 0,
+      "pairs_with_any_status_change": 0,
+      "eligibility_equal": "150/150",
+      "eligibility_changes": 0,
+      "status_shifts": {},
+      "changes_by_requirement": {}
+    },
+    "synonym_paraphrase": {
+      "requirement_status_equal": "987/1110",
+      "status_changes": 123,
+      "pairs_with_any_status_change": 37,
+      "eligibility_equal": "124/150",
+      "eligibility_changes": 26,
+      "status_shifts": {
+        "MET->UNKNOWN": 123
+      },
+      "changes_by_requirement": {
+        "B003-R02": 9,
+        "B001-R03": 8,
+        "B001-R04": 8,
+        "B001-R05": 8,
+        "B002-R02": 8,
+        "B005-R01": 8,
+        "B005-R02": 8,
+        "B005-R04": 8
+      }
+    }
+  }
+}

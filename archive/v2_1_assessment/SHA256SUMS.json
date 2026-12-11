@@ -1,0 +1,22 @@
+{
+ "evaluation/annotation_policy_v2.md": "e60fca8922192c7696670ed9a13178e3ec8b70c963ee50151b1c58d1ac2d551e",
+ "results/docs/assessment_generalization_v2.md": "ba427bc03b602ea3ea6f9f4e890c6829c8931f37675aa48718fe56a640498309",
+ "results/outputs/slice72/v2_challenge_semantic_default.json": "7ab9b415c615f1b1bde64a0214e3276aa925d4391b45fa409fc67f79893f13ec",
+ "results/outputs/slice72/v2_challenge_semantic_default_predictions.json": "db76d185bee093974b23326ee494491fd05b97b720dd6b0dcf2a6138c878c426",
+ "results/outputs/slice72/v2_runtime_manifest.json": "2eda14d4e8257dd5d5c9befce906bb3692f658da0e72ffb38f9d2c27b677a744",
+ "scripts/evaluate_challenge.py": "8d761253cdcb6e1437973c34f91330d0d971d784b7b1cef76206935ee2b28d56",
+ "scripts/evaluate_v2.py": "57bb03898cec88f6ecc48a77d29f65ab8d2094f1df757d9c522ab496da2922ce",
+ "src/talentscout/agent/graph.py": "3d973c53cab09face10e31381d040d35bec73ac8dc63488bf43ccecabd2f96c4",
+ "src/talentscout/application/agent_factory.py": "e0d7266552ab39310b0394d8dbec553e0be7d694588c2d4f15302a2c89690357",
+ "src/talentscout/application/settings.py": "5191f05dd767c3d4fc34efc0ff1a33605478fff8ec5f9e57ec79296fcdf506f1",
+ "src/talentscout/assessment_v2/__init__.py": "6434e34492b1875124e018ca52644a7b99cb54a4e20736d8a89685cb8f38200e",
+ "src/talentscout/assessment_v2/adjudication.py": "9c4e2eac5bb9a1c340db1b02e338710b1f0741c3ca4313576220329df6376c42",
+ "src/talentscout/assessment_v2/engine.py": "fd7844f199adf09fd61692d74d923b7afbf5f04026667c603e8e534ccd3b6cf4",
+ "src/talentscout/assessment_v2/interpretation.py": "3be2b366d3c68ab15fb84902aa3dadcadfce41faf41dc990fd7439a7fd8ce8c5",
+ "src/talentscout/assessment_v2/lang.py": "291536fbfcd9fb58ae83514f963f3e3644b2060dcdf3d163351c6e17b3c12473",
+ "src/talentscout/assessment_v2/policy.py": "529c63b48639f6783fff7cc5160aca82320d56d590b887a2c3e483ea76bcdd7c",
+ "src/talentscout/assessment_v2/retrieval.py": "a551a72969dfced51377c3e8bc9ee6ad97c3b5768dbe37b676abc2a0b2a482f7",
+ "src/talentscout/domain/models.py": "58e8e9522fee3552b190fd67696d3f8be527d8c682221e4a7f816f9c564344f4",
+ "src/talentscout/infrastructure/models/openai_compatible.py": "4845e1da3d4fbbce431dff1c3da23471cb5931fbfd2a34da38493ecd94dbb1ec",
+ "src/talentscout/retrieval/semantic.py": "8dd97ef568bcd6db9cd3102317ad8be9e4d59952285b78fb4d4a3577ad7c6d9e"
+}

@@ -1,0 +1,111 @@
+{
+  "development": {
+    "B001": {
+      "pairs": 20,
+      "qualified": 6,
+      "strongly_qualified": 6,
+      "skill_claim_requires_work_evidence": 15,
+      "provisional": 1,
+      "missing_evidence": 14,
+      "excluded": 13,
+      "contradictory_dates": 2,
+      "summary_job_contradiction": 3,
+      "transferable_skills": 1
+    },
+    "B002": {
+      "pairs": 20,
+      "qualified": 6,
+      "strongly_qualified": 6,
+      "skill_claim_requires_work_evidence": 11,
+      "missing_evidence": 16,
+      "summary_job_contradiction": 6,
+      "provisional": 12,
+      "contradictory_dates": 3,
+      "excluded": 2
+    },
+    "B003": {
+      "pairs": 20,
+      "qualified": 5,
+      "skill_claim_requires_work_evidence": 14,
+      "missing_evidence": 20,
+      "provisional": 6,
+      "summary_job_contradiction": 2,
+      "excluded": 9,
+      "contradictory_dates": 1,
+      "transferable_skills": 1
+    },
+    "B004": {
+      "pairs": 20,
+      "qualified": 1,
+      "skill_claim_requires_work_evidence": 16,
+      "missing_evidence": 20,
+      "provisional": 3,
+      "excluded": 16,
+      "contradictory_dates": 4,
+      "summary_job_contradiction": 4
+    },
+    "B005": {
+      "pairs": 20,
+      "qualified": 6,
+      "skill_claim_requires_work_evidence": 13,
+      "transferable_skills": 3,
+      "missing_evidence": 17,
+      "strongly_qualified": 3,
+      "excluded": 3,
+      "provisional": 11,
+      "summary_job_contradiction": 2
+    }
+  },
+  "held_out": {
+    "B001": {
+      "pairs": 10,
+      "qualified": 2,
+      "strongly_qualified": 2,
+      "skill_claim_requires_work_evidence": 5,
+      "excluded": 8,
+      "missing_evidence": 8,
+      "contradictory_dates": 1
+    },
+    "B002": {
+      "pairs": 10,
+      "qualified": 2,
+      "strongly_qualified": 2,
+      "skill_claim_requires_work_evidence": 3,
+      "provisional": 6,
+      "missing_evidence": 8,
+      "excluded": 2,
+      "transferable_skills": 1
+    },
+    "B003": {
+      "pairs": 10,
+      "qualified": 2,
+      "skill_claim_requires_work_evidence": 7,
+      "missing_evidence": 10,
+      "excluded": 2,
+      "summary_job_contradiction": 1,
+      "provisional": 6,
+      "contradictory_dates": 2
+    },
+    "B004": {
+      "pairs": 10,
+      "qualified": 1,
+      "skill_claim_requires_work_evidence": 7,
+      "missing_evidence": 10,
+      "excluded": 6,
+      "provisional": 3,
+      "summary_job_contradiction": 2,
+      "contradictory_dates": 1
+    },
+    "B005": {
+      "pairs": 10,
+      "qualified": 2,
+      "skill_claim_requires_work_evidence": 3,
+      "transferable_skills": 2,
+      "missing_evidence": 10,
+      "summary_job_contradiction": 1,
+      "excluded": 2,
+      "provisional": 6,
+      "contradictory_dates": 1
+    }
+  }
+}

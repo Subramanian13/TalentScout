@@ -1,0 +1,298 @@
+{
+  "title": "Slice 5 end-to-end demo (deterministic agent, real server, real MCP)",
+  "mode": "deterministic (no live LLM)",
+  "server_log": "outputs/slice5_demo/server.log",
+  "steps": [
+    {
+      "step": "1. create session (A, B005 brief)",
+      "session_id": "ses_be2a1091d8ea468a98434323c896cfc2",
+      "state": "CREATED"
+    },
+    {
+      "step": "2. start asynchronous execution",
+      "execution_id": "exe_0fdcdfded9824b5eab0c955456111549",
+      "http": "202",
+      "status": "QUEUED",
+      "job": {
+        "id": "job_e67ad47478684cf0bf6a5256afd3b3f6",
+        "status": "PENDING",
+        "attempt": 0,
+        "max_attempts": 3,
+        "reason": "START"
+      }
+    },
+    {
+      "step": "2b. SIGKILL server mid-execution",
+      "steps_checkpointed": 0,
+      "status_before_kill": "RUNNING",
+      "persisted_trace_events": 1
+    },
+    {
+      "step": "2c. restart recovered the interrupted job",
+      "state": "AWAITING_CLARIFICATION",
+      "job_attempt": 2,
+      "recovery_events": [
+        "lease of worker 15818-cadd37:0 expired; job requeued"
+      ],
+      "usage_search_calls": 0
+    },
+    {
+      "step": "4. clarification required",
+      "questions": [
+        "Which alternative technologies are explicitly acceptable for mandatory skills?"
+      ]
+    },
+    {
+      "step": "5. resume execution after clarification",
+      "http": 202,
+      "same_execution": true
+    },
+    {
+      "step": "6a. session A proposal",
+      "summary": {
+        "qualified": 0,
+        "provisional": 29,
+        "transferable_provisional": 24,
+        "excluded_count": 0,
+        "requires_human_approval_to_save": true,
+        "usage": {
+          "search_calls": 4,
+          "profile_reads": 3,
+          "unique_assessments": 29,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "estimated_input_tokens": 0,
+          "estimated_output_tokens": 0,
+          "estimated_cost_usd": 0.0,
+          "active_seconds": 60.86
+        }
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "step": "6b. proposal with no QUALIFIED candidates cannot be approved",
+      "http": 422,
+      "error": "nothing_to_approve"
+    },
+    {
+      "step": "C1. SIGKILL after two searches were checkpointed",
+      "usage_at_kill": {
+        "search_calls": 2,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 14.798
+      },
+      "steps": 2
+    },
+    {
+      "step": "C2. recovered execution resumed from checkpoint (no repeated search, no budget reset)",
+      "status": "SUCCEEDED",
+      "job_attempt": 2,
+      "search_calls": 4,
+      "max_search_calls": 4,
+      "steps": 5,
+      "search_fingerprints_unique": true,
+      "searches_executed": 4
+    },
+    {
+      "step": "1. create session (B, B003 brief)",
+      "session_id": "ses_5f1065d519d6412a9e697d33fc5e3f78"
+    },
+    {
+      "step": "isolation: another recruiter cannot read it",
+      "http": 404
+    },
+    {
+      "step": "2. start asynchronous execution",
+      "http": 202,
+      "status": "QUEUED"
+    },
+    {
+      "step": "3. polled execution status",
+      "distinct_statuses": [
+        "RUNNING",
+        "SUCCEEDED"
+      ],
+      "final": "SUCCEEDED",
+      "steps": 2,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 8.959
+      },
+      "stop_reason": "SUFFICIENT_QUALIFIED"
+    },
+    {
+      "step": "6. retrieved proposed shortlist",
+      "proposal_id": "prp_3ff027d6fb744688ae3c8b93609a15d8",
+      "version": 1,
+      "content_hash": "a155c4f0582f7067d7661ac5534007e90cac2ce55b2fc90086883a9c302a3a5b",
+      "qualified": [
+        "P068",
+        "P059",
+        "P057",
+        "P061",
+        "P069"
+      ],
+      "provisional": 8
+    },
+    {
+      "step": "7. candidate evidence",
+      "profile_id": "P068",
+      "explanation": "8/8 mandatory requirements evidenced; 0 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "evidence": [
+        {
+          "requirement": "REQ-01",
+          "status": "MET",
+          "evidence": [
+            {
+              "field_path": "years_experience",
+              "exact_text": "10.0",
+              "profile_version": 1
+            }
+          ]
+        },
+        {
+          "requirement": "REQ-02",
+          "status": "MET",
+          "evidence": [
+            {
+              "field_path": "jobs.0.description",
+              "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+              "profile_version": 1
+            }
+          ]
+        },
+        {
+          "requirement": "REQ-03",
+          "status": "MET",
+          "evidence": [
+            {
+              "field_path": "jobs.0.description",
+              "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+              "profile_version": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": "8. unauthorized save attempt rejected by the MCP server",
+      "responses": {
+        "forged_reference": "Error executing tool save_approved_shortlist: APPROVAL_REJECTED: unknown approval reference",
+        "empty_reference_style": "Error executing tool save_approved_shortlist: APPROVAL_REJECTED: unknown approval reference"
+      },
+      "shortlists_persisted": 0
+    },
+    {
+      "step": "8b. stale approval rejected over HTTP",
+      "http": 409,
+      "error": "proposal version differs from the one approved"
+    },
+    {
+      "step": "9+10. approve via HTTP; approval persisted; saved through MCP",
+      "http": 200,
+      "approver": "alice@demo.test",
+      "approval_id": "apv_cf6680fc84a343b7a0174e1ddd2afcae",
+      "save_status": "SAVED",
+      "shortlist_id": "shl_54ad4e30faaa4a5c887d35c78e3927d9"
+    },
+    {
+      "step": "idempotent replay of the approval",
+      "http": 200,
+      "same_approval": true
+    },
+    {
+      "step": "11. approved shortlist from results endpoint",
+      "state": "COMPLETED",
+      "candidates": [
+        "P068",
+        "P059",
+        "P057",
+        "P061",
+        "P069"
+      ],
+      "saved_via": "mcp"
+    },
+    {
+      "step": "12. execution traces",
+      "event_count": 19,
+      "event_types": [
+        "AGENT_STEP",
+        "APPROVAL_CREATED",
+        "JOB_QUEUED",
+        "MCP_SAVE_DENIED",
+        "PROPOSAL_CREATED",
+        "SESSION_CREATED",
+        "SHORTLIST_SAVED",
+        "STATE_TRANSITION"
+      ],
+      "sample": [
+        {
+          "step": 0,
+          "action": "interpret_brief",
+          "summary": "Structured brief interpretation validated.",
+          "candidate_counts": {
+            "retrieved": 0,
+            "assessed": 0,
+            "qualified": 0,
+            "provisional": 0
+          }
+        },
+        {
+          "step": 1,
+          "action": "search_exact",
+          "summary": "Start with explicit mandatory wording.",
+          "candidate_counts": {
+            "retrieved": 0,
+            "assessed": 0,
+            "qualified": 0,
+            "provisional": 0
+          }
+        },
+        {
+          "step": 1,
+          "action": "search_candidates",
+          "summary": "Start with explicit mandatory wording.",
+          "candidate_counts": {
+            "retrieved": 20,
+            "assessed": 0,
+            "qualified": 0,
+            "provisional": 0
+          }
+        },
+        {
+          "step": 1,
+          "action": "assess_new_candidates",
+          "summary": "Batch-read original profiles and assess only newly discovered IDs.",
+          "candidate_counts": {
+            "retrieved": 20,
+            "assessed": 20,
+            "qualified": 0,
+            "provisional": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": "13. application restarted; persisted results verified",
+      "same_shortlist": true,
+      "session_state": "COMPLETED",
+      "content_hash_equal": true
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "annotation_policy": {
+    "path": "evaluation/annotation_policy_v2.md",
+    "sha256": "e60fca8922192c7696670ed9a13178e3ec8b70c963ee50151b1c58d1ac2d551e"
+  },
+  "configuration": {
+    "agent": {
+      "default_limits": {
+        "max_assessments": 40,
+        "max_cost_usd": 2.0,
+        "max_input_tokens": 20000,
+        "max_model_calls": 8,
+        "max_output_tokens": 5000,
+        "max_profile_reads": 4,
+        "max_retries": 1,
+        "max_search_calls": 4,
+        "max_seconds": 120,
+        "max_steps": 12
+      }
+    },
+    "assessment": {
+      "algorithm_version": "assessment-v2.3",
+      "config_fingerprint": "9f9602e5c462dcb8",
+      "escalation_policy": "escalation-v2.1",
+      "evidence_policy": "evidence-policy-v2.3",
+      "modes": {
+        "deterministic": "no model; explicitly identified in traces",
+        "semantic": "live model configured"
+      },
+      "prompt_version": "candidate-evidence-v2.3",
+      "requirements_per_model_call": 8,
+      "retrieval_per_requirement": {
+        "max_context": 3,
+        "max_negative": 2,
+        "top_k": 4
+      },
+      "thresholds": {
+        "adjudication_support_semantic": 0.35,
+        "content_met_coverage": 0.67,
+        "relevance_floor_mandatory": 0.3,
+        "semantic_relevant": 0.4
+      },
+      "verification": {
+        "config": {
+          "max_candidates": 5,
+          "max_cost_usd": 0.1,
+          "max_history_chars": 7000,
+          "max_input_tokens": 60000,
+          "max_model_calls": 12,
+          "max_output_tokens": 12000,
+          "max_seconds": 90.0,
+          "max_unresolved": 3
+        },
+        "enabled_in_final_configuration": true,
+        "version": "qualification-verification-v1"
+      }
+    },
+    "assessment_budget": {
+      "deadline": null,
+      "max_assessments": 100,
+      "max_candidates": 100,
+      "max_input_tokens": 0,
+      "max_model_calls": 1000,
+      "max_output_tokens": 0,
+      "max_parallel_assessments": 1,
+      "max_parallel_searches": 4,
+      "max_profiles_in_memory": 100,
+      "max_search_pages": 10
+    },
+    "model": {
+      "base_url_host": "api.openai.com",
+      "input_usd_per_million": 0.25,
+      "model_id": "gpt-5-mini",
+      "output_usd_per_million": 2.0,
+      "timeout_seconds": 30.0
+    },
+    "retrieval": {
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "hnsw": {
+        "ef_construction": 200,
+        "ef_search": 512,
+        "m": 32,
+        "max_elements": 1000
+      },
+      "strategy": "hybrid"
+    },
+    "runtime_default_assessment_engine": "v2"
+  },
+  "diagnostic_set_status": "152-pair set is diagnostic development data for V2.3",
+  "historical_v1_manifest": "outputs/slice7/final_config_manifest.json",
+  "independent_validation_predictions_generated": false,
+  "purpose": "V2.3.1 = frozen V2.3 plus the post-validation geo correction and runtime integration; V2.3 itself stays verifiable in archive/v2_3_assessment. Final V2.3 configuration (domain-duration/location/citation corrections + bounded qualification verification), frozen before independent validation predictions",
+  "python": "3.14.4",
+  "relation_to_v2_3": "The independent-validation predictions were made with the V2.3 configuration frozen in outputs/slice74/v2_3_runtime_manifest.json (sources archived byte-for-byte in archive/v2_3_assessment). V2.3.1 differs only by (a) assessment_v2/geo.py location corrections found by that validation (diacritics, trailing region tokens, city-states, parenthetical districts, remote/country-only values) and (b) the LangGraph runtime integration of the verification step. Results for V2.3.1 location are POST-HOC and are not independent evidence.",
+  "source_sha256": {
+    "scripts/evaluate_challenge.py": "8d761253cdcb6e1437973c34f91330d0d971d784b7b1cef76206935ee2b28d56",
+    "scripts/evaluate_v2.py": "57bb03898cec88f6ecc48a77d29f65ab8d2094f1df757d9c522ab496da2922ce",
+    "scripts/evaluate_v23.py": "24b8a011d676f181972d19e0ee6388098473c6f28d33afc23ed8fb7b9b6cb130",
+    "scripts/validation_mapping.py": "e9b3aa7e8ce53b531aa851885776b2ba4ac53d86ed1516ddd9800a237e6877f2",
+    "src/talentscout/agent/graph.py": "fcff3b39123c684c1cdf3c961e77cdf38df1ff55ccbd3150de37784bf41f463d",
+    "src/talentscout/application/agent_factory.py": "6915c3b930ed31dd240af55812d9bdaabfa8012d319ac88dd1612c81e674e8f5",
+    "src/talentscout/application/settings.py": "14a7e6c4baef65bd6fe29c3a107a9e2746de0652150f75a87e9ac77063dcec92",
+    "src/talentscout/assessment_v2/__init__.py": "81f44bd9a260891e8d137eb9b8ae2abc6cec9fb99934e60f2431d0753aa5cfa4",
+    "src/talentscout/assessment_v2/adjudication.py": "bca11287469f6763f9319ed72c22b6acb75a5bad11110955870e2a3439d1be37",
+    "src/talentscout/assessment_v2/domain.py": "410e83031496295a7d0f3508aabb5acfa2aa5b8cdebc4b62899b24841787618c",
+    "src/talentscout/assessment_v2/engine.py": "5e042a19c7cbc38bfd6f9ac2ea0bae551cdb1805316eb11019a141951563f8fa",
+    "src/talentscout/assessment_v2/geo.py": "e09a17d27bf6bfc94139d8cabbab44d69e3ed63328a7c30a4e3ce24e243e228a",
+    "src/talentscout/assessment_v2/interpretation.py": "3be2b366d3c68ab15fb84902aa3dadcadfce41faf41dc990fd7439a7fd8ce8c5",
+    "src/talentscout/assessment_v2/lang.py": "e73c7b660e7e8a841e64f0ac6c032d678e0a86c4895fc5c62659be73addd6f85",
+    "src/talentscout/assessment_v2/policy.py": "d630aa9a71035809479eef37890bb0d6db748bf106f25f88e548f441007df189",
+    "src/talentscout/assessment_v2/retrieval.py": "fc20fca40d21ebdb089e0ef8a481b4b8007e45be65fdb61b0d236607d291dccc",
+    "src/talentscout/assessment_v2/verification.py": "31ba025a8e678ced000408bb8461e6bcdf75f58a29b6190b3038d0223c589b60",
+    "src/talentscout/domain/models.py": "58e8e9522fee3552b190fd67696d3f8be527d8c682221e4a7f816f9c564344f4",
+    "src/talentscout/infrastructure/models/openai_compatible.py": "4845e1da3d4fbbce431dff1c3da23471cb5931fbfd2a34da38493ecd94dbb1ec",
+    "src/talentscout/retrieval/semantic.py": "8dd97ef568bcd6db9cd3102317ad8be9e4d59952285b78fb4d4a3577ad7c6d9e"
+  },
+  "supersedes_v1_files": {
+    "src/talentscout/agent/graph.py": "historical copy: archive/v1_assessment/src/talentscout/agent/graph.py"
+  }
+}

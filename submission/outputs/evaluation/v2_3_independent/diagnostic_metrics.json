@@ -1,0 +1,6563 @@
+{
+  "status": "DIAGNOSTIC development data (not held-out); labels are AI-generated reference annotations",
+  "briefs_compared": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08"
+  ],
+  "briefs_in_full_set": 8,
+  "pairs": 152,
+  "configurations": {
+    "V23SV": {
+      "requirement_accuracy": 0.8677285318559557,
+      "macro_f1": 0.8042641508518313,
+      "per_status": {
+        "MET": {
+          "precision": 0.9256619144602851,
+          "recall": 0.8991097922848664,
+          "f1": 0.9121926743602609
+        },
+        "NOT_MET": {
+          "precision": 0.7192982456140351,
+          "recall": 0.7321428571428571,
+          "f1": 0.7256637168141592
+        },
+        "UNKNOWN": {
+          "precision": 0.7481481481481481,
+          "recall": 0.8037135278514589,
+          "f1": 0.7749360613810741
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 909,
+          "NOT_MET": 14,
+          "UNKNOWN": 88
+        },
+        "NOT_MET": {
+          "MET": 1,
+          "NOT_MET": 41,
+          "UNKNOWN": 14
+        },
+        "UNKNOWN": {
+          "MET": 72,
+          "NOT_MET": 2,
+          "UNKNOWN": 303
+        }
+      },
+      "eligibility_accuracy": 0.6842105263157895,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 37,
+          "PROVISIONAL": 19,
+          "EXCLUDED": 7
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 9,
+          "PROVISIONAL": 31,
+          "EXCLUDED": 7
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 1,
+          "PROVISIONAL": 5,
+          "EXCLUDED": 36
+        }
+      },
+      "qualified_precision": 0.7872340425531915,
+      "qualified_recall": 0.5873015873015873,
+      "provisional_accuracy": 0.6595744680851063,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.573444515715202,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 215,
+      "input_tokens": 197955,
+      "output_tokens": 59465,
+      "estimated_cost_usd": 0.16841874999999998,
+      "cache_hits": 0,
+      "latency_median_ms": 4607.022957996378,
+      "latency_p95_ms": 13572.86116600153,
+      "per_brief": {
+        "W01": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8869465982421281,
+          "model_calls": 28,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W02": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 26,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W03": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8573424901769817,
+          "model_calls": 26,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W04": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.773893196484256,
+          "model_calls": 27,
+          "failures": [
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W05": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.9026211001048624,
+          "model_calls": 29,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W06": {
+          "judged_pairs": 19,
+          "qualified_returned": 4,
+          "qualified_precision_at_5": 0.5,
+          "ndcg_at_5_judged_pool": 0.6583626208346486,
+          "model_calls": 28,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W07": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8869465982421281,
+          "model_calls": 26,
+          "failures": [
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W08": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 1.0,
+          "model_calls": 25,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_NON_PRODUCTION_ENVIRONMENT",
+            "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        }
+      },
+      "run_stats": {
+        "candidates": 152,
+        "candidates_without_failure": 103,
+        "completion_rate": 0.6776315789473685,
+        "candidates_with_model_calls": 152,
+        "failure_flags": {
+          "MODEL_MET_DURATION_NOT_ESTABLISHED": 10,
+          "MODEL_MET_INVALID_CHRONOLOGY": 18,
+          "MODEL_MET_NON_PRODUCTION_ENVIRONMENT": 1,
+          "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT": 6,
+          "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT": 1,
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION": 31,
+          "ModelResponseError": 8
+        }
+      },
+      "false_unknown_reference_met": 88,
+      "false_unknown_reference_not_met": 14,
+      "unsupported_met": {
+        "count": 73,
+        "of_predicted_met": 982
+      },
+      "mandatory_hard_violations_met_where_reference_not_met": 1,
+      "escalation": {
+        "escalated_requirements": 617,
+        "model_resolved": 373,
+        "model_rejected": 67,
+        "model_acceptance_rate": 0.8477,
+        "reference_met_not_met_by_system": 102,
+        "of_which_never_escalated": 45
+      },
+      "per_brief_counts": {
+        "W01": {
+          "predicted_met": 124,
+          "unsupported_met": 6,
+          "false_unknown": 8
+        },
+        "W02": {
+          "predicted_met": 98,
+          "false_unknown": 32,
+          "unsupported_met": 15
+        },
+        "W03": {
+          "predicted_met": 140,
+          "unsupported_met": 9,
+          "false_unknown": 3
+        },
+        "W04": {
+          "predicted_met": 147,
+          "false_unknown": 13,
+          "unsupported_met": 10
+        },
+        "W05": {
+          "predicted_met": 97,
+          "false_unknown": 7,
+          "unsupported_met": 4
+        },
+        "W06": {
+          "predicted_met": 102,
+          "false_unknown": 4,
+          "unsupported_met": 7
+        },
+        "W07": {
+          "predicted_met": 138,
+          "unsupported_met": 8,
+          "false_unknown": 13
+        },
+        "W08": {
+          "predicted_met": 136,
+          "false_unknown": 8,
+          "unsupported_met": 14
+        }
+      },
+      "qualified": {
+        "reference_qualified": 63,
+        "predicted_qualified": 47,
+        "correctly_qualified": 37,
+        "unsupported_qualified": 10,
+        "precision": 0.7872340425531915,
+        "recall": 0.5873015873015873
+      },
+      "by_kind": {
+        "location": {
+          "rows": 152,
+          "correct": 129,
+          "met_recovered": 103,
+          "ref_met": 123,
+          "unsupported_met": 0,
+          "accuracy": 0.8487
+        },
+        "experience": {
+          "rows": 285,
+          "correct": 226,
+          "met_recovered": 153,
+          "ref_met": 194,
+          "unsupported_met": 13,
+          "accuracy": 0.793
+        },
+        "skill": {
+          "rows": 760,
+          "correct": 688,
+          "met_recovered": 535,
+          "ref_met": 552,
+          "unsupported_met": 49,
+          "accuracy": 0.9053
+        },
+        "context": {
+          "rows": 247,
+          "correct": 210,
+          "met_recovered": 118,
+          "ref_met": 142,
+          "unsupported_met": 11,
+          "accuracy": 0.8502
+        }
+      },
+      "domain_duration_confusion": {
+        "MET->MET": 153,
+        "MET->UNKNOWN": 41,
+        "NOT_MET->MET": 1,
+        "NOT_MET->NOT_MET": 10,
+        "NOT_MET->UNKNOWN": 5,
+        "UNKNOWN->MET": 12,
+        "UNKNOWN->UNKNOWN": 63
+      },
+      "provider_cost_usd": 0.16898225000000003,
+      "verification": {
+        "candidates_selected": 40,
+        "requirements_proposed": 30,
+        "accepted": 18,
+        "rejected": 12,
+        "rejection_reasons": {
+          "MODEL_MET_DURATION_NOT_ESTABLISHED": 4,
+          "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT": 2,
+          "VERIFIER_ownership,partial_evidence,adjacent_skill": 1,
+          "VERIFIER_duration,recency,ownership": 1,
+          "VERIFIER_partial_evidence,adjacent_skill,ownership": 1,
+          "VERIFIER_recency,other": 1,
+          "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT": 1,
+          "MODEL_MET_NON_PRODUCTION_ENVIRONMENT": 1
+        },
+        "skipped": {
+          "MODEL_ERROR:ModelResponseError": 1
+        },
+        "calls": 60,
+        "input_tokens": 42655,
+        "output_tokens": 47400,
+        "cost_usd": 0.02545
+      },
+      "label": "V23SV"
+    },
+    "V23S": {
+      "requirement_accuracy": 0.860803324099723,
+      "macro_f1": 0.7998309435794033,
+      "per_status": {
+        "MET": {
+          "precision": 0.9284232365145229,
+          "recall": 0.8852621167161226,
+          "f1": 0.9063291139240506
+        },
+        "NOT_MET": {
+          "precision": 0.7192982456140351,
+          "recall": 0.7321428571428571,
+          "f1": 0.7256637168141592
+        },
+        "UNKNOWN": {
+          "precision": 0.7257683215130024,
+          "recall": 0.8143236074270557,
+          "f1": 0.7675000000000001
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 895,
+          "NOT_MET": 14,
+          "UNKNOWN": 102
+        },
+        "NOT_MET": {
+          "MET": 1,
+          "NOT_MET": 41,
+          "UNKNOWN": 14
+        },
+        "UNKNOWN": {
+          "MET": 68,
+          "NOT_MET": 2,
+          "UNKNOWN": 307
+        }
+      },
+      "eligibility_accuracy": 0.6513157894736842,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 28,
+          "PROVISIONAL": 28,
+          "EXCLUDED": 7
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 5,
+          "PROVISIONAL": 35,
+          "EXCLUDED": 7
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 6,
+          "EXCLUDED": 36
+        }
+      },
+      "qualified_precision": 0.8484848484848485,
+      "qualified_recall": 0.4444444444444444,
+      "provisional_accuracy": 0.7446808510638298,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.5833887043189369,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 156,
+      "input_tokens": 158505,
+      "output_tokens": 51953,
+      "estimated_cost_usd": 0.1435322499999999,
+      "cache_hits": 0,
+      "latency_median_ms": 4152.247916499618,
+      "latency_p95_ms": 7249.912917002803,
+      "per_brief": {
+        "W01": {
+          "judged_pairs": 19,
+          "qualified_returned": 4,
+          "qualified_precision_at_5": 0.75,
+          "ndcg_at_5_judged_pool": 0.7557415207297863,
+          "model_calls": 19,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W02": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 20,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W03": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8573424901769817,
+          "model_calls": 19,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W04": {
+          "judged_pairs": 19,
+          "qualified_returned": 4,
+          "qualified_precision_at_5": 0.75,
+          "ndcg_at_5_judged_pool": 0.6426881189719142,
+          "model_calls": 19,
+          "failures": [
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W05": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.9026211001048624,
+          "model_calls": 20,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W06": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 19,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W07": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 1.0,
+          "model_calls": 21,
+          "failures": [
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W08": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 1.0,
+          "model_calls": 19,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_NON_PRODUCTION_ENVIRONMENT",
+            "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        }
+      },
+      "run_stats": {
+        "candidates": 152,
+        "candidates_without_failure": 103,
+        "completion_rate": 0.6776315789473685,
+        "candidates_with_model_calls": 152,
+        "failure_flags": {
+          "MODEL_MET_DURATION_NOT_ESTABLISHED": 10,
+          "MODEL_MET_INVALID_CHRONOLOGY": 18,
+          "MODEL_MET_NON_PRODUCTION_ENVIRONMENT": 1,
+          "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT": 6,
+          "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT": 1,
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION": 31,
+          "ModelResponseError": 8
+        }
+      },
+      "false_unknown_reference_met": 102,
+      "false_unknown_reference_not_met": 14,
+      "unsupported_met": {
+        "count": 69,
+        "of_predicted_met": 964
+      },
+      "mandatory_hard_violations_met_where_reference_not_met": 1,
+      "escalation": {
+        "escalated_requirements": 617,
+        "model_resolved": 355,
+        "model_rejected": 67,
+        "model_acceptance_rate": 0.8412,
+        "reference_met_not_met_by_system": 116,
+        "of_which_never_escalated": 48
+      },
+      "per_brief_counts": {
+        "W01": {
+          "predicted_met": 120,
+          "unsupported_met": 6,
+          "false_unknown": 12
+        },
+        "W02": {
+          "predicted_met": 97,
+          "false_unknown": 33,
+          "unsupported_met": 15
+        },
+        "W03": {
+          "predicted_met": 139,
+          "unsupported_met": 9,
+          "false_unknown": 4
+        },
+        "W04": {
+          "predicted_met": 144,
+          "false_unknown": 15,
+          "unsupported_met": 9
+        },
+        "W05": {
+          "predicted_met": 94,
+          "false_unknown": 10,
+          "unsupported_met": 4
+        },
+        "W06": {
+          "predicted_met": 98,
+          "false_unknown": 6,
+          "unsupported_met": 5
+        },
+        "W07": {
+          "predicted_met": 137,
+          "unsupported_met": 8,
+          "false_unknown": 14
+        },
+        "W08": {
+          "predicted_met": 135,
+          "false_unknown": 8,
+          "unsupported_met": 13
+        }
+      },
+      "qualified": {
+        "reference_qualified": 63,
+        "predicted_qualified": 33,
+        "correctly_qualified": 28,
+        "unsupported_qualified": 5,
+        "precision": 0.8484848484848485,
+        "recall": 0.4444444444444444
+      },
+      "by_kind": {
+        "location": {
+          "rows": 152,
+          "correct": 129,
+          "met_recovered": 103,
+          "ref_met": 123,
+          "unsupported_met": 0,
+          "accuracy": 0.8487
+        },
+        "experience": {
+          "rows": 285,
+          "correct": 220,
+          "met_recovered": 145,
+          "ref_met": 194,
+          "unsupported_met": 11,
+          "accuracy": 0.7719
+        },
+        "skill": {
+          "rows": 760,
+          "correct": 689,
+          "met_recovered": 534,
+          "ref_met": 552,
+          "unsupported_met": 47,
+          "accuracy": 0.9066
+        },
+        "context": {
+          "rows": 247,
+          "correct": 205,
+          "met_recovered": 113,
+          "ref_met": 142,
+          "unsupported_met": 11,
+          "accuracy": 0.83
+        }
+      },
+      "domain_duration_confusion": {
+        "MET->MET": 145,
+        "MET->UNKNOWN": 49,
+        "NOT_MET->MET": 1,
+        "NOT_MET->NOT_MET": 10,
+        "NOT_MET->UNKNOWN": 5,
+        "UNKNOWN->MET": 10,
+        "UNKNOWN->UNKNOWN": 65
+      },
+      "provider_cost_usd": 0.14353225,
+      "verification": null,
+      "label": "V23S"
+    },
+    "V23D_M1": {
+      "requirement_accuracy": 0.631578947368421,
+      "macro_f1": 0.6212266785064603,
+      "per_status": {
+        "MET": {
+          "precision": 0.9359861591695502,
+          "recall": 0.5351137487636004,
+          "f1": 0.6809314033983638
+        },
+        "NOT_MET": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5714285714285714,
+          "f1": 0.6153846153846153
+        },
+        "UNKNOWN": {
+          "precision": 0.41442542787286063,
+          "recall": 0.8992042440318302,
+          "f1": 0.5673640167364017
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 541,
+          "NOT_MET": 14,
+          "UNKNOWN": 456
+        },
+        "NOT_MET": {
+          "MET": 1,
+          "NOT_MET": 32,
+          "UNKNOWN": 23
+        },
+        "UNKNOWN": {
+          "MET": 36,
+          "NOT_MET": 2,
+          "UNKNOWN": 339
+        }
+      },
+      "eligibility_accuracy": 0.4605263157894737,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 56,
+          "EXCLUDED": 7
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 40,
+          "EXCLUDED": 7
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 12,
+          "EXCLUDED": 30
+        }
+      },
+      "qualified_precision": null,
+      "qualified_recall": 0.0,
+      "provisional_accuracy": 0.851063829787234,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.6501014198782962,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "cache_hits": 0,
+      "latency_median_ms": 46.05574999732198,
+      "latency_p95_ms": 104.66329100017902,
+      "per_brief": {
+        "W01": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W02": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W03": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W04": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W05": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W06": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W07": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W08": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        }
+      },
+      "run_stats": {
+        "candidates": 152,
+        "candidates_without_failure": 152,
+        "completion_rate": 1.0,
+        "candidates_with_model_calls": 0,
+        "failure_flags": {}
+      },
+      "false_unknown_reference_met": 456,
+      "false_unknown_reference_not_met": 23,
+      "unsupported_met": {
+        "count": 37,
+        "of_predicted_met": 578
+      },
+      "mandatory_hard_violations_met_where_reference_not_met": 1,
+      "escalation": {
+        "escalated_requirements": 0,
+        "model_resolved": 0,
+        "model_rejected": 0,
+        "model_acceptance_rate": null,
+        "reference_met_not_met_by_system": 470,
+        "of_which_never_escalated": 470
+      },
+      "per_brief_counts": {
+        "W01": {
+          "predicted_met": 94,
+          "unsupported_met": 5,
+          "false_unknown": 37
+        },
+        "W02": {
+          "predicted_met": 78,
+          "false_unknown": 50,
+          "unsupported_met": 13
+        },
+        "W03": {
+          "predicted_met": 80,
+          "false_unknown": 54
+        },
+        "W04": {
+          "predicted_met": 85,
+          "false_unknown": 72,
+          "unsupported_met": 7
+        },
+        "W05": {
+          "false_unknown": 38,
+          "predicted_met": 64,
+          "unsupported_met": 2
+        },
+        "W06": {
+          "predicted_met": 43,
+          "false_unknown": 57,
+          "unsupported_met": 1
+        },
+        "W07": {
+          "predicted_met": 62,
+          "false_unknown": 81
+        },
+        "W08": {
+          "predicted_met": 72,
+          "false_unknown": 67,
+          "unsupported_met": 9
+        }
+      },
+      "qualified": {
+        "reference_qualified": 63,
+        "predicted_qualified": 0,
+        "correctly_qualified": 0,
+        "unsupported_qualified": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "by_kind": {
+        "location": {
+          "rows": 152,
+          "correct": 129,
+          "met_recovered": 103,
+          "ref_met": 123,
+          "unsupported_met": 0,
+          "accuracy": 0.8487
+        },
+        "experience": {
+          "rows": 285,
+          "correct": 116,
+          "met_recovered": 35,
+          "ref_met": 194,
+          "unsupported_met": 1,
+          "accuracy": 0.407
+        },
+        "skill": {
+          "rows": 760,
+          "correct": 559,
+          "met_recovered": 398,
+          "ref_met": 552,
+          "unsupported_met": 36,
+          "accuracy": 0.7355
+        },
+        "context": {
+          "rows": 247,
+          "correct": 108,
+          "met_recovered": 5,
+          "ref_met": 142,
+          "unsupported_met": 0,
+          "accuracy": 0.4372
+        }
+      },
+      "domain_duration_confusion": {
+        "MET->MET": 35,
+        "MET->UNKNOWN": 159,
+        "NOT_MET->MET": 1,
+        "NOT_MET->NOT_MET": 6,
+        "NOT_MET->UNKNOWN": 9,
+        "UNKNOWN->UNKNOWN": 75
+      },
+      "provider_cost_usd": 0.0,
+      "verification": null,
+      "label": "V23D_M1"
+    },
+    "V23D_M2": {
+      "requirement_accuracy": 0.6592797783933518,
+      "macro_f1": 0.6385728860866982,
+      "per_status": {
+        "MET": {
+          "precision": 0.9401294498381877,
+          "recall": 0.5746785361028685,
+          "f1": 0.7133210558624923
+        },
+        "NOT_MET": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5714285714285714,
+          "f1": 0.6153846153846153
+        },
+        "UNKNOWN": {
+          "precision": 0.43573264781491,
+          "recall": 0.8992042440318302,
+          "f1": 0.587012987012987
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 581,
+          "NOT_MET": 14,
+          "UNKNOWN": 416
+        },
+        "NOT_MET": {
+          "MET": 1,
+          "NOT_MET": 32,
+          "UNKNOWN": 23
+        },
+        "UNKNOWN": {
+          "MET": 36,
+          "NOT_MET": 2,
+          "UNKNOWN": 339
+        }
+      },
+      "eligibility_accuracy": 0.48026315789473684,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 3,
+          "PROVISIONAL": 53,
+          "EXCLUDED": 7
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 40,
+          "EXCLUDED": 7
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 12,
+          "EXCLUDED": 30
+        }
+      },
+      "qualified_precision": 1.0,
+      "qualified_recall": 0.047619047619047616,
+      "provisional_accuracy": 0.851063829787234,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.6418918918918919,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "cache_hits": 0,
+      "latency_median_ms": 23.153729001933243,
+      "latency_p95_ms": 48.3380829973612,
+      "per_brief": {
+        "W01": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W02": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W03": {
+          "judged_pairs": 19,
+          "qualified_returned": 3,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.7227265726449518,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W04": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W05": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W06": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W07": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W08": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        }
+      },
+      "run_stats": {
+        "candidates": 152,
+        "candidates_without_failure": 152,
+        "completion_rate": 1.0,
+        "candidates_with_model_calls": 0,
+        "failure_flags": {}
+      },
+      "false_unknown_reference_met": 416,
+      "false_unknown_reference_not_met": 23,
+      "unsupported_met": {
+        "count": 37,
+        "of_predicted_met": 618
+      },
+      "mandatory_hard_violations_met_where_reference_not_met": 1,
+      "escalation": {
+        "escalated_requirements": 0,
+        "model_resolved": 0,
+        "model_rejected": 0,
+        "model_acceptance_rate": null,
+        "reference_met_not_met_by_system": 430,
+        "of_which_never_escalated": 430
+      },
+      "per_brief_counts": {
+        "W01": {
+          "predicted_met": 95,
+          "unsupported_met": 5,
+          "false_unknown": 36
+        },
+        "W02": {
+          "predicted_met": 78,
+          "false_unknown": 50,
+          "unsupported_met": 13
+        },
+        "W03": {
+          "predicted_met": 106,
+          "false_unknown": 28
+        },
+        "W04": {
+          "predicted_met": 87,
+          "false_unknown": 70,
+          "unsupported_met": 7
+        },
+        "W05": {
+          "predicted_met": 73,
+          "false_unknown": 29,
+          "unsupported_met": 2
+        },
+        "W06": {
+          "predicted_met": 43,
+          "false_unknown": 57,
+          "unsupported_met": 1
+        },
+        "W07": {
+          "predicted_met": 64,
+          "false_unknown": 79
+        },
+        "W08": {
+          "predicted_met": 72,
+          "false_unknown": 67,
+          "unsupported_met": 9
+        }
+      },
+      "qualified": {
+        "reference_qualified": 63,
+        "predicted_qualified": 3,
+        "correctly_qualified": 3,
+        "unsupported_qualified": 0,
+        "precision": 1.0,
+        "recall": 0.047619047619047616
+      },
+      "by_kind": {
+        "location": {
+          "rows": 152,
+          "correct": 129,
+          "met_recovered": 103,
+          "ref_met": 123,
+          "unsupported_met": 0,
+          "accuracy": 0.8487
+        },
+        "experience": {
+          "rows": 285,
+          "correct": 156,
+          "met_recovered": 75,
+          "ref_met": 194,
+          "unsupported_met": 1,
+          "accuracy": 0.5474
+        },
+        "skill": {
+          "rows": 760,
+          "correct": 559,
+          "met_recovered": 398,
+          "ref_met": 552,
+          "unsupported_met": 36,
+          "accuracy": 0.7355
+        },
+        "context": {
+          "rows": 247,
+          "correct": 108,
+          "met_recovered": 5,
+          "ref_met": 142,
+          "unsupported_met": 0,
+          "accuracy": 0.4372
+        }
+      },
+      "domain_duration_confusion": {
+        "MET->MET": 75,
+        "MET->UNKNOWN": 119,
+        "NOT_MET->MET": 1,
+        "NOT_MET->NOT_MET": 6,
+        "NOT_MET->UNKNOWN": 9,
+        "UNKNOWN->UNKNOWN": 75
+      },
+      "provider_cost_usd": 0.0,
+      "verification": null,
+      "label": "V23D_M2"
+    },
+    "V231D": {
+      "requirement_accuracy": 0.6696675900277008,
+      "macro_f1": 0.6672877245926093,
+      "per_status": {
+        "MET": {
+          "precision": 0.9414556962025317,
+          "recall": 0.5885262116716122,
+          "f1": 0.7242848447961047
+        },
+        "NOT_MET": {
+          "precision": 0.825,
+          "recall": 0.5892857142857143,
+          "f1": 0.6875000000000001
+        },
+        "UNKNOWN": {
+          "precision": 0.43911917098445596,
+          "recall": 0.8992042440318302,
+          "f1": 0.5900783289817232
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 595,
+          "NOT_MET": 5,
+          "UNKNOWN": 411
+        },
+        "NOT_MET": {
+          "MET": 1,
+          "NOT_MET": 33,
+          "UNKNOWN": 22
+        },
+        "UNKNOWN": {
+          "MET": 36,
+          "NOT_MET": 2,
+          "UNKNOWN": 339
+        }
+      },
+      "eligibility_accuracy": 0.506578947368421,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 3,
+          "PROVISIONAL": 57,
+          "EXCLUDED": 3
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 43,
+          "EXCLUDED": 4
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 11,
+          "EXCLUDED": 31
+        }
+      },
+      "qualified_precision": 1.0,
+      "qualified_recall": 0.047619047619047616,
+      "provisional_accuracy": 0.9148936170212766,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.6418918918918919,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "cache_hits": 0,
+      "latency_median_ms": 28.128875001129927,
+      "latency_p95_ms": 65.34379200456897,
+      "per_brief": {
+        "W01": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W02": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W03": {
+          "judged_pairs": 19,
+          "qualified_returned": 3,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.7227265726449518,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W04": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W05": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W06": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W07": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "W08": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        }
+      },
+      "run_stats": {
+        "candidates": 152,
+        "candidates_without_failure": 152,
+        "completion_rate": 1.0,
+        "candidates_with_model_calls": 0,
+        "failure_flags": {}
+      },
+      "false_unknown_reference_met": 411,
+      "false_unknown_reference_not_met": 22,
+      "unsupported_met": {
+        "count": 37,
+        "of_predicted_met": 632
+      },
+      "mandatory_hard_violations_met_where_reference_not_met": 1,
+      "escalation": {
+        "escalated_requirements": 0,
+        "model_resolved": 0,
+        "model_rejected": 0,
+        "model_acceptance_rate": null,
+        "reference_met_not_met_by_system": 416,
+        "of_which_never_escalated": 416
+      },
+      "per_brief_counts": {
+        "W01": {
+          "predicted_met": 95,
+          "unsupported_met": 5,
+          "false_unknown": 36
+        },
+        "W02": {
+          "predicted_met": 78,
+          "false_unknown": 46,
+          "unsupported_met": 13
+        },
+        "W03": {
+          "predicted_met": 106,
+          "false_unknown": 28
+        },
+        "W04": {
+          "predicted_met": 87,
+          "false_unknown": 70,
+          "unsupported_met": 7
+        },
+        "W05": {
+          "predicted_met": 78,
+          "false_unknown": 29,
+          "unsupported_met": 2
+        },
+        "W06": {
+          "predicted_met": 50,
+          "false_unknown": 57,
+          "unsupported_met": 1
+        },
+        "W07": {
+          "predicted_met": 64,
+          "false_unknown": 78
+        },
+        "W08": {
+          "predicted_met": 74,
+          "false_unknown": 67,
+          "unsupported_met": 9
+        }
+      },
+      "qualified": {
+        "reference_qualified": 63,
+        "predicted_qualified": 3,
+        "correctly_qualified": 3,
+        "unsupported_qualified": 0,
+        "precision": 1.0,
+        "recall": 0.047619047619047616
+      },
+      "by_kind": {
+        "location": {
+          "rows": 152,
+          "correct": 144,
+          "met_recovered": 117,
+          "ref_met": 123,
+          "unsupported_met": 0,
+          "accuracy": 0.9474
+        },
+        "experience": {
+          "rows": 285,
+          "correct": 156,
+          "met_recovered": 75,
+          "ref_met": 194,
+          "unsupported_met": 1,
+          "accuracy": 0.5474
+        },
+        "skill": {
+          "rows": 760,
+          "correct": 559,
+          "met_recovered": 398,
+          "ref_met": 552,
+          "unsupported_met": 36,
+          "accuracy": 0.7355
+        },
+        "context": {
+          "rows": 247,
+          "correct": 108,
+          "met_recovered": 5,
+          "ref_met": 142,
+          "unsupported_met": 0,
+          "accuracy": 0.4372
+        }
+      },
+      "domain_duration_confusion": {
+        "MET->MET": 75,
+        "MET->UNKNOWN": 119,
+        "NOT_MET->MET": 1,
+        "NOT_MET->NOT_MET": 6,
+        "NOT_MET->UNKNOWN": 9,
+        "UNKNOWN->UNKNOWN": 75
+      },
+      "provider_cost_usd": 0.0,
+      "verification": null,
+      "label": "V231D"
+    },
+    "V231SV_POSTHOC_LOCATION": {
+      "requirement_accuracy": 0.8781163434903048,
+      "macro_f1": 0.833569534121982,
+      "per_status": {
+        "MET": {
+          "precision": 0.9267068273092369,
+          "recall": 0.9129574678536103,
+          "f1": 0.9197807673143996
+        },
+        "NOT_MET": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1": 0.7999999999999999
+        },
+        "UNKNOWN": {
+          "precision": 0.7593984962406015,
+          "recall": 0.8037135278514589,
+          "f1": 0.7809278350515465
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 923,
+          "NOT_MET": 5,
+          "UNKNOWN": 83
+        },
+        "NOT_MET": {
+          "MET": 1,
+          "NOT_MET": 42,
+          "UNKNOWN": 13
+        },
+        "UNKNOWN": {
+          "MET": 72,
+          "NOT_MET": 2,
+          "UNKNOWN": 303
+        }
+      },
+      "eligibility_accuracy": 0.743421052631579,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 42,
+          "PROVISIONAL": 18,
+          "EXCLUDED": 3
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 9,
+          "PROVISIONAL": 34,
+          "EXCLUDED": 4
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 1,
+          "PROVISIONAL": 4,
+          "EXCLUDED": 37
+        }
+      },
+      "qualified_precision": 0.8076923076923077,
+      "qualified_recall": 0.6666666666666666,
+      "provisional_accuracy": 0.723404255319149,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.573444515715202,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 215,
+      "input_tokens": 197955,
+      "output_tokens": 59465,
+      "estimated_cost_usd": 0.16841874999999998,
+      "cache_hits": 0,
+      "latency_median_ms": 4607.022957996378,
+      "latency_p95_ms": 13572.86116600153,
+      "per_brief": {
+        "W01": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8869465982421281,
+          "model_calls": 28,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W02": {
+          "judged_pairs": 19,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 26,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W03": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8573424901769817,
+          "model_calls": 26,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W04": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.773893196484256,
+          "model_calls": 27,
+          "failures": [
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W05": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.9125299483251055,
+          "model_calls": 29,
+          "failures": [
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W06": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.9125299483251055,
+          "model_calls": 28,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        },
+        "W07": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 0.8,
+          "ndcg_at_5_judged_pool": 0.8869465982421281,
+          "model_calls": 26,
+          "failures": [
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+            "ModelResponseError"
+          ]
+        },
+        "W08": {
+          "judged_pairs": 19,
+          "qualified_returned": 5,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 1.0,
+          "model_calls": 25,
+          "failures": [
+            "MODEL_MET_DURATION_NOT_ESTABLISHED",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_MET_NON_PRODUCTION_ENVIRONMENT",
+            "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT",
+            "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+          ]
+        }
+      },
+      "run_stats": {
+        "candidates": 152,
+        "candidates_without_failure": 103,
+        "completion_rate": 0.6776315789473685,
+        "candidates_with_model_calls": 152,
+        "failure_flags": {
+          "MODEL_MET_DURATION_NOT_ESTABLISHED": 10,
+          "MODEL_MET_INVALID_CHRONOLOGY": 18,
+          "MODEL_MET_NON_PRODUCTION_ENVIRONMENT": 1,
+          "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT": 6,
+          "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT": 1,
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION": 31,
+          "ModelResponseError": 8
+        }
+      },
+      "false_unknown_reference_met": 83,
+      "false_unknown_reference_not_met": 13,
+      "unsupported_met": {
+        "count": 73,
+        "of_predicted_met": 996
+      },
+      "mandatory_hard_violations_met_where_reference_not_met": 1,
+      "escalation": {
+        "escalated_requirements": 617,
+        "model_resolved": 373,
+        "model_rejected": 67,
+        "model_acceptance_rate": 0.8477,
+        "reference_met_not_met_by_system": 88,
+        "of_which_never_escalated": 31
+      },
+      "per_brief_counts": {
+        "W01": {
+          "predicted_met": 124,
+          "unsupported_met": 6,
+          "false_unknown": 8
+        },
+        "W02": {
+          "predicted_met": 98,
+          "false_unknown": 28,
+          "unsupported_met": 15
+        },
+        "W03": {
+          "predicted_met": 140,
+          "unsupported_met": 9,
+          "false_unknown": 3
+        },
+        "W04": {
+          "predicted_met": 147,
+          "false_unknown": 13,
+          "unsupported_met": 10
+        },
+        "W05": {
+          "predicted_met": 102,
+          "false_unknown": 7,
+          "unsupported_met": 4
+        },
+        "W06": {
+          "predicted_met": 109,
+          "false_unknown": 4,
+          "unsupported_met": 7
+        },
+        "W07": {
+          "predicted_met": 138,
+          "unsupported_met": 8,
+          "false_unknown": 12
+        },
+        "W08": {
+          "predicted_met": 138,
+          "false_unknown": 8,
+          "unsupported_met": 14
+        }
+      },
+      "qualified": {
+        "reference_qualified": 63,
+        "predicted_qualified": 52,
+        "correctly_qualified": 42,
+        "unsupported_qualified": 10,
+        "precision": 0.8076923076923077,
+        "recall": 0.6666666666666666
+      },
+      "by_kind": {
+        "location": {
+          "rows": 152,
+          "correct": 144,
+          "met_recovered": 117,
+          "ref_met": 123,
+          "unsupported_met": 0,
+          "accuracy": 0.9474
+        },
+        "experience": {
+          "rows": 285,
+          "correct": 226,
+          "met_recovered": 153,
+          "ref_met": 194,
+          "unsupported_met": 13,
+          "accuracy": 0.793
+        },
+        "skill": {
+          "rows": 760,
+          "correct": 688,
+          "met_recovered": 535,
+          "ref_met": 552,
+          "unsupported_met": 49,
+          "accuracy": 0.9053
+        },
+        "context": {
+          "rows": 247,
+          "correct": 210,
+          "met_recovered": 118,
+          "ref_met": 142,
+          "unsupported_met": 11,
+          "accuracy": 0.8502
+        }
+      },
+      "domain_duration_confusion": {
+        "MET->MET": 153,
+        "MET->UNKNOWN": 41,
+        "NOT_MET->MET": 1,
+        "NOT_MET->NOT_MET": 10,
+        "NOT_MET->UNKNOWN": 5,
+        "UNKNOWN->MET": 12,
+        "UNKNOWN->UNKNOWN": 63
+      },
+      "provider_cost_usd": 0.16898225000000003,
+      "verification": {
+        "candidates_selected": 40,
+        "requirements_proposed": 30,
+        "accepted": 18,
+        "rejected": 12,
+        "rejection_reasons": {
+          "MODEL_MET_DURATION_NOT_ESTABLISHED": 4,
+          "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT": 2,
+          "VERIFIER_ownership,partial_evidence,adjacent_skill": 1,
+          "VERIFIER_duration,recency,ownership": 1,
+          "VERIFIER_partial_evidence,adjacent_skill,ownership": 1,
+          "VERIFIER_recency,other": 1,
+          "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT": 1,
+          "MODEL_MET_NON_PRODUCTION_ENVIRONMENT": 1
+        },
+        "skipped": {
+          "MODEL_ERROR:ModelResponseError": 1
+        },
+        "calls": 60,
+        "input_tokens": 42655,
+        "output_tokens": 47400,
+        "cost_usd": 0.02545
+      },
+      "label": "V231SV_POSTHOC_LOCATION"
+    }
+  },
+  "per_candidate_reference_qualified": [
+    {
+      "brief": "W01",
+      "profile": "b1-h6w0z",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W01",
+      "profile": "b1-j2n9v",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W01",
+      "profile": "b1-m3x8k",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W01",
+      "profile": "b1-p4u7c",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R05",
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R05",
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R05",
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W01",
+      "profile": "b1-q7d2m",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W01",
+      "profile": "b1-r5c1p",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R05",
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R05",
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R05",
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W01",
+      "profile": "b1-y1b6s",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06",
+          "W01-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W01-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-d3f9u",
+      "V23SV": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-h5w8e",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-j7a3s",
+      "V23SV": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-l0z4v",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-m2k6r",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W02-R01",
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W02-R01",
+          "W02-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-t4h7m",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-v8c2q",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R03",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R03",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01",
+          "W02-R03",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W02",
+      "profile": "b1-x1n5d",
+      "V23SV": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W02-R02",
+          "W02-R03",
+          "W02-R05",
+          "W02-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-a3k7m",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V231D": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-k1v7b",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R04",
+          "W03-R05",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R04",
+          "W03-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R04",
+          "W03-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-m4h0x",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V231D": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-n6c4z",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-p2y6j",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R04",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R04",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R04",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-r7f5a",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R04",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-t5r8h",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V231D": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W03",
+      "profile": "b2-w9d2q",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R02",
+          "W03-R03",
+          "W03-R05",
+          "W03-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R03",
+          "W03-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W03-R03",
+          "W03-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-c2m8r",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R03",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R03",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R03",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-f9t6b",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-i6r3s",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-j3w5a",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-l1z7c",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R03",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R03",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R03",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "low",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-o5y2g",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-p8d0h",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R04",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R04",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R04",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-u4k9n",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R04",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R04",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R04",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W04",
+      "profile": "b2-x7e1v",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02",
+          "W04-R05",
+          "W04-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W04-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-a1k7q",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01",
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-c8m2x",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-d4n9z",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-e6p3v",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "high"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "high"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "high"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-f2r8w",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-g5t1y",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01",
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W05-R01",
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R03",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-h9u4k",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-j3v7m",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W05",
+      "profile": "b3-k8w2n",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W05-R02",
+          "W05-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W06",
+      "profile": "b3-h2n8c",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01",
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01",
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W06",
+      "profile": "b3-l5r3f",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01",
+          "W06-R03",
+          "W06-R04",
+          "W06-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01",
+          "W06-R03",
+          "W06-R04",
+          "W06-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R03",
+          "W06-R04",
+          "W06-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W06",
+      "profile": "b3-n2t7h",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01",
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "high"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W06-R01",
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "high"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "high"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W06",
+      "profile": "b3-p4u1j",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W06",
+      "profile": "b3-r3w8m",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04",
+          "W06-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04",
+          "W06-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 2,
+        "mandatory": 6,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W06-R02",
+          "W06-R03",
+          "W06-R04",
+          "W06-R05"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "low",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 6,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-c8s5f",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-j2z6y",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-k7m2x",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-m1p7a",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "high"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "high"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "none",
+          "high",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "none",
+          "high",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low",
+          "none",
+          "high",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R06"
+        ],
+        "ambiguity_of_blocking": [
+          "high"
+        ]
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-q4e9u",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R04",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R04",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R04",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-t3q8d",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-v9n4c",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 1,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R04",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "none",
+          "low",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 1,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R04",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "none",
+          "low",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 1,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R02",
+          "W07-R03",
+          "W07-R04",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low",
+          "none",
+          "low",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W07",
+      "profile": "b4-y8v1e",
+      "V23SV": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R01",
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R01",
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R01",
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W07-R01",
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W07-R01",
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W07-R01",
+          "W07-R02",
+          "W07-R05",
+          "W07-R06",
+          "W07-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-b6j3w",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "low",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-c1m9v",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 2,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-d7f2h",
+      "V23SV": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 5,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R04",
+          "W08-R05",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "EXCLUDED",
+        "blocking": [
+          "W08-R01",
+          "W08-R04",
+          "W08-R05",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none"
+        ]
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-e3n6y",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-f9w5s",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-g2k8a",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-h8p4d",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-i5z1c",
+      "V23SV": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23S": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      },
+      "V23D_M1": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 3,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R06",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low",
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 6,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "low"
+        ]
+      }
+    },
+    {
+      "brief": "W08",
+      "profile": "b4-r4t8k",
+      "V23SV": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23S": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      },
+      "V23D_M1": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V23D_M2": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231D": {
+        "mandatory_met": 4,
+        "mandatory": 7,
+        "eligibility": "PROVISIONAL",
+        "blocking": [
+          "W08-R04",
+          "W08-R05",
+          "W08-R07"
+        ],
+        "ambiguity_of_blocking": [
+          "none",
+          "none",
+          "low"
+        ]
+      },
+      "V231SV_POSTHOC_LOCATION": {
+        "mandatory_met": 7,
+        "mandatory": 7,
+        "eligibility": "QUALIFIED",
+        "blocking": [],
+        "ambiguity_of_blocking": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,5535 @@
+{
+  "session_id": "a40a082785a04814914c3b7fe0c783c5",
+  "execution_id": "36806cb552754e20b402a4a71982639c",
+  "brief_text": "Senior data platform engineer with 7+ years in engineering. Must have production Python, Spark, Kafka and Airflow experience, ownership of data quality and incident response, and hands-on platform work since 2023. Experience with Apache Iceberg and mentoring is preferred.",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "7+ years",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "experience",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": 7.0,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-02",
+      "text": "Kafka production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kafka",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-03",
+      "text": "Spark production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Spark",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-04",
+      "text": "Airflow production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Airflow",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-05",
+      "text": "Python production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Python",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-06",
+      "text": "Apache Iceberg experience",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Apache Iceberg",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-07",
+      "text": "data quality",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "data quality ownership",
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-08",
+      "text": "incident response",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "incident response ownership",
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-09",
+      "text": "hands-on platform",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "required_skill": null,
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": false,
+      "location": null,
+      "work_context": "hands-on platform work",
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    }
+  ],
+  "requirement_version": 1,
+  "unresolved_requirements": [],
+  "clarification_questions": [],
+  "clarification_responses": {},
+  "feedback": [],
+  "current_action": {
+    "type": "produce_shortlist",
+    "rationale": "Five qualified candidates have sufficient evidence.",
+    "query": null,
+    "candidate_ids": [],
+    "proposed_change": null,
+    "source": "deterministic_fallback"
+  },
+  "strategy_history": [
+    {
+      "strategy": "exact",
+      "query_fingerprint": "3e8dd721d6eba6a6bbd9ef1cb3c86ec1bf65dfa7d928329911bb088df34b9478",
+      "retrieved": 20,
+      "new": 20,
+      "latency_ms": 8.7744170014048
+    }
+  ],
+  "fingerprints": [
+    "3e8dd721d6eba6a6bbd9ef1cb3c86ec1bf65dfa7d928329911bb088df34b9478"
+  ],
+  "retrieved_ids": [
+    "P067",
+    "P058",
+    "P060",
+    "P070",
+    "P064",
+    "P065",
+    "P066",
+    "P059",
+    "P055",
+    "P061",
+    "P062",
+    "P057",
+    "P063",
+    "P069",
+    "P056",
+    "P068",
+    "P071",
+    "P073",
+    "P072",
+    "P076"
+  ],
+  "pending_ids": [],
+  "assessed_ids": [
+    "P067",
+    "P058",
+    "P060",
+    "P070",
+    "P064",
+    "P065",
+    "P066",
+    "P059",
+    "P055",
+    "P061",
+    "P062",
+    "P057",
+    "P063",
+    "P069",
+    "P056",
+    "P068",
+    "P071",
+    "P073",
+    "P072",
+    "P076"
+  ],
+  "assessments": {
+    "P067": {
+      "assessment": {
+        "profile_id": "P067",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "years_experience",
+                "exact_text": "9.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Reported tenure or chronology is contradictory or incomplete."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 130,
+                "char_end": 184,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 130,
+                "char_end": 184,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P067",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2083852857351303,
+        "REQ-02": 0.7930910557508469,
+        "REQ-03": 0.7779006838798523,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7435090005397796,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7288377493619919
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P058": {
+      "assessment": {
+        "profile_id": "P058",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "years_experience",
+                "exact_text": "10.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Reported tenure or chronology is contradictory or incomplete."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P058",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.20378115624189375,
+        "REQ-02": 0.7790661811828613,
+        "REQ-03": 0.765518693625927,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7460846707224846,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7272335320711136
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P060": {
+      "assessment": {
+        "profile_id": "P060",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "years_experience",
+                "exact_text": "7.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Reported tenure or chronology is contradictory or incomplete."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P060",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.20443260222673415,
+        "REQ-02": 0.7844073414802551,
+        "REQ-03": 0.7810902386903763,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7592159479856492,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7326320618391037
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P070": {
+      "assessment": {
+        "profile_id": "P070",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "years_experience",
+                "exact_text": "7.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P070",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.21728590354323385,
+        "REQ-02": 0.7667187690734864,
+        "REQ-03": 0.7641708344221115,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7562747195363045,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7152154520153999
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P064": {
+      "assessment": {
+        "profile_id": "P064",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "years_experience",
+                "exact_text": "11.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 132,
+                "char_end": 186,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 132,
+                "char_end": 186,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P064",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.2313129477202892,
+        "REQ-02": 0.7843474686145783,
+        "REQ-03": 0.7656036943197251,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7434141010046006,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7206824392080308
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P065": {
+      "assessment": {
+        "profile_id": "P065",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "years_experience",
+                "exact_text": "7.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Reported tenure or chronology is contradictory or incomplete."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P065",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.20837030708789825,
+        "REQ-02": 0.790666538476944,
+        "REQ-03": 0.7719530552625656,
+        "REQ-04": 0.7700638994574547,
+        "REQ-05": 0.7574770584702492,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7154897198081017
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P066": {
+      "assessment": {
+        "profile_id": "P066",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "years_experience",
+                "exact_text": "8.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.1.start",
+                "exact_text": "2013-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2013-02",
+                "end": "2016-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P066",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving health software teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.20378115624189375,
+        "REQ-02": 0.7790661811828613,
+        "REQ-03": 0.765518693625927,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7460846707224846,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7394771575927734
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P059": {
+      "assessment": {
+        "profile_id": "P059",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "years_experience",
+                "exact_text": "11.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.1.start",
+                "exact_text": "2013-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2013-02",
+                "end": "2016-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 130,
+                "char_end": 184,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 130,
+                "char_end": 184,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P059",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving retail teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 129,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.2083852857351303,
+        "REQ-02": 0.7930910557508469,
+        "REQ-03": 0.7779006838798523,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7435090005397796,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7288377493619919
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P055": {
+      "assessment": {
+        "profile_id": "P055",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "years_experience",
+                "exact_text": "7.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.1.start",
+                "exact_text": "2013-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2013-02",
+                "end": "2016-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 129,
+                "char_end": 183,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 129,
+                "char_end": 183,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P055",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.20297117233276366,
+        "REQ-02": 0.7906965374946594,
+        "REQ-03": 0.7652939304709435,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7383249700069427,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7206369817256928
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P061": {
+      "assessment": {
+        "profile_id": "P061",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "years_experience",
+                "exact_text": "8.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P061",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.20868404507637023,
+        "REQ-02": 0.7811636298894883,
+        "REQ-03": 0.7723284080624581,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7474196791648865,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7289316892623902
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P062": {
+      "assessment": {
+        "profile_id": "P062",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "years_experience",
+                "exact_text": "9.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P062",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving insurance teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.22066418826580048,
+        "REQ-02": 0.7667187690734864,
+        "REQ-03": 0.7641708344221115,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7350980103015899,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7152154520153999
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P057": {
+      "assessment": {
+        "profile_id": "P057",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "years_experience",
+                "exact_text": "9.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.1.start",
+                "exact_text": "2017-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2017-02",
+                "end": "2020-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P057",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving logistics teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.2523499205708504,
+        "REQ-02": 0.790666538476944,
+        "REQ-03": 0.7719530552625656,
+        "REQ-04": 0.7700638994574547,
+        "REQ-05": 0.7574770584702492,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7154897198081017
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P063": {
+      "assessment": {
+        "profile_id": "P063",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "years_experience",
+                "exact_text": "10.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 129,
+                "char_end": 183,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 129,
+                "char_end": 183,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P063",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving media teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 128,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.2523499205708504,
+        "REQ-02": 0.7906965374946594,
+        "REQ-03": 0.7652939304709435,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7383249700069427,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7206369817256928
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P069": {
+      "assessment": {
+        "profile_id": "P069",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "years_experience",
+                "exact_text": "11.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 133,
+                "char_end": 187,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P069",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving education teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 132,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.2523499205708504,
+        "REQ-02": 0.7811636298894883,
+        "REQ-03": 0.7723284080624581,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7474196791648865,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7289316892623902
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P056": {
+      "assessment": {
+        "profile_id": "P056",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "years_experience",
+                "exact_text": "8.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.1.start",
+                "exact_text": "2016-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2016-02",
+                "end": "2019-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 132,
+                "char_end": 186,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 132,
+                "char_end": 186,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P056",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving payments teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.21139922738075256,
+        "REQ-02": 0.7843474686145783,
+        "REQ-03": 0.7656036943197251,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7434141010046006,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7206824392080308
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P068": {
+      "assessment": {
+        "profile_id": "P068",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "years_experience",
+                "exact_text": "10.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.start",
+                "exact_text": "2023-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              },
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.1.start",
+                "exact_text": "2013-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2013-02",
+                "end": "2016-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "skills.4",
+                "exact_text": "Apache Iceberg",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 14,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "An explicit skill claim is sufficient for a requirement that asks only for familiarity."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Led data quality checks and on-call incident response;",
+                "profile_version": 1,
+                "char_start": 139,
+                "char_end": 193,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P068",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production Python and Spark jobs, Kafka streams and Airflow scheduling for a data platform serving developer tools teams since 2023.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 138,
+                "employment_record_index": 0,
+                "start": "2023-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "QUALIFIED"
+      },
+      "scores": {
+        "REQ-01": 0.20443260222673415,
+        "REQ-02": 0.7844073414802551,
+        "REQ-03": 0.7810902386903763,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7592159479856492,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.7419869989156723,
+        "REQ-08": 0.7025132149457932,
+        "REQ-09": 0.7326320618391037
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [],
+        "REQ-06": [
+          "CLAIM_ONLY"
+        ],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P071": {
+      "assessment": {
+        "profile_id": "P071",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "years_experience",
+                "exact_text": "11.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.start",
+                "exact_text": "2022-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              },
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.1.start",
+                "exact_text": "2017-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2017-02",
+                "end": "2020-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for media.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for media.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for media.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.1.description",
+                "exact_text": "Contributed implementation for audit reporting in health software, working with SQL, Python.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 92,
+                "employment_record_index": 1,
+                "start": "2017-02",
+                "end": "2020-11"
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for media.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Held on-call ownership since 2022, resolved data quality incidents and reduced recovery time by 21%.",
+                "profile_version": 1,
+                "char_start": 132,
+                "char_end": 232,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Held on-call ownership since 2022, resolved data quality incidents and reduced recovery time by 21%.",
+                "profile_version": 1,
+                "char_start": 132,
+                "char_end": 232,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P071",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for media.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 131,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.23882594406604765,
+        "REQ-02": 0.7598321676254273,
+        "REQ-03": 0.749462354183197,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.7315181657671929,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.8070528864860534,
+        "REQ-08": 0.5378837138414383,
+        "REQ-09": 0.6960711658000946
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-06": [],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P073": {
+      "assessment": {
+        "profile_id": "P073",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "years_experience",
+                "exact_text": "9.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.start",
+                "exact_text": "2022-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              },
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for logistics.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 135,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for logistics.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 135,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for logistics.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 135,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.1.description",
+                "exact_text": "At a payments product, worked on order routing with SQL, Python.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 64,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for logistics.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 135,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Held on-call ownership since 2022, resolved data quality incidents and reduced recovery time by 23%.",
+                "profile_version": 1,
+                "char_start": 136,
+                "char_end": 236,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Held on-call ownership since 2022, resolved data quality incidents and reduced recovery time by 23%.",
+                "profile_version": 1,
+                "char_start": 136,
+                "char_end": 236,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P073",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for logistics.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 135,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.23144381269812583,
+        "REQ-02": 0.7670471623539925,
+        "REQ-03": 0.749462354183197,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.6951474845409393,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.8066054880619049,
+        "REQ-08": 0.5402470961213112,
+        "REQ-09": 0.70407784730196
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-06": [],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P072": {
+      "assessment": {
+        "profile_id": "P072",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "years_experience",
+                "exact_text": "8.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.start",
+                "exact_text": "2022-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              },
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.1.start",
+                "exact_text": "2012-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2012-02",
+                "end": "2015-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for payments.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 134,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for payments.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 134,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for payments.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 134,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "skills.0",
+                "exact_text": "Python",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 6,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for payments.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 134,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Held on-call ownership since 2022, resolved data quality incidents and reduced recovery time by 22%.",
+                "profile_version": 1,
+                "char_start": 135,
+                "char_end": 235,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Held on-call ownership since 2022, resolved data quality incidents and reduced recovery time by 22%.",
+                "profile_version": 1,
+                "char_start": 135,
+                "char_end": 235,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P072",
+                "field_path": "jobs.0.description",
+                "exact_text": "Personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg for payments.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 134,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2302855648100376,
+        "REQ-02": 0.7598321676254273,
+        "REQ-03": 0.749462354183197,
+        "REQ-04": 0.7653908729553222,
+        "REQ-05": 0.6951474845409393,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.8049484908580781,
+        "REQ-08": 0.5381318837404251,
+        "REQ-09": 0.7683745354413987
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_TENURE"
+        ],
+        "REQ-02": [],
+        "REQ-03": [],
+        "REQ-04": [],
+        "REQ-05": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-06": [],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P076": {
+      "assessment": {
+        "profile_id": "P076",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "years_experience",
+                "exact_text": "8.0",
+                "profile_version": 1,
+                "char_start": null,
+                "char_end": null,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              },
+              {
+                "profile_id": "P076",
+                "field_path": "jobs.0.start",
+                "exact_text": "2022-03",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              },
+              {
+                "profile_id": "P076",
+                "field_path": "jobs.1.start",
+                "exact_text": "2014-02",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": 1,
+                "start": "2014-02",
+                "end": "2017-11"
+              }
+            ],
+            "rationale": "Dated, de-duplicated employment establishes the minimum total experience."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "skills.2",
+                "exact_text": "Kafka",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 5,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-03",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "skills.1",
+                "exact_text": "Spark",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 5,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-04",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "skills.3",
+                "exact_text": "Airflow",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 7,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-05",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "skills.0",
+                "exact_text": "Python",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 6,
+                "employment_record_index": null,
+                "start": null,
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-06",
+            "classification": "PREFERRED",
+            "status": "MET",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "jobs.0.description",
+                "exact_text": "evaluated Airflow, Kubernetes and Apache Iceberg, but these were not deployed.",
+                "profile_version": 1,
+                "char_start": 85,
+                "char_end": 163,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Dated employment text supports the capability at the depth this requirement asks for."
+          },
+          {
+            "requirement_id": "REQ-07",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-08",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "jobs.1.description",
+                "exact_text": "cut incident recovery time by 23%.",
+                "profile_version": 1,
+                "char_start": 162,
+                "char_end": 196,
+                "employment_record_index": 1,
+                "start": "2014-02",
+                "end": "2017-11"
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-09",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P076",
+                "field_path": "jobs.0.title",
+                "exact_text": "Senior Data Platform Engineer",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 29,
+                "employment_record_index": 0,
+                "start": "2022-03",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.224966898560524,
+        "REQ-02": 0.8061270266771317,
+        "REQ-03": 0.8029810726642609,
+        "REQ-04": 0.8201076358556748,
+        "REQ-05": 0.6951474845409393,
+        "REQ-06": 0.8065645247697829,
+        "REQ-07": 0.40519226014614107,
+        "REQ-08": 0.5223781019449234,
+        "REQ-09": 0.6747868221998214
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-03": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-04": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-05": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "REQ-06": [],
+        "REQ-07": [],
+        "REQ-08": [],
+        "REQ-09": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    }
+  },
+  "observation": {
+    "retrieved": 20,
+    "new": 20,
+    "duplicate_rate": 0.0,
+    "diagnostics": {
+      "strategy": "exact",
+      "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+      "filtered_pool": 250,
+      "lexical_candidates": 50,
+      "semantic_candidates": 0,
+      "returned": 20,
+      "expanded_query": null,
+      "filter_mode": "hnsw"
+    },
+    "failure_distribution": {},
+    "unknown_distribution": {
+      "REQ-01": 4,
+      "REQ-05": 4,
+      "REQ-08": 4,
+      "REQ-02": 1,
+      "REQ-03": 1,
+      "REQ-04": 1,
+      "REQ-07": 1,
+      "REQ-09": 1
+    },
+    "evidence_coverage": 1.0
+  },
+  "qualified": [
+    {
+      "profile_id": "P057",
+      "eligibility": "QUALIFIED",
+      "score": 0.797078,
+      "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": []
+    },
+    {
+      "profile_id": "P069",
+      "eligibility": "QUALIFIED",
+      "score": 0.796232,
+      "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": []
+    },
+    {
+      "profile_id": "P063",
+      "eligibility": "QUALIFIED",
+      "score": 0.795022,
+      "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": []
+    },
+    {
+      "profile_id": "P068",
+      "eligibility": "QUALIFIED",
+      "score": 0.794573,
+      "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": []
+    },
+    {
+      "profile_id": "P059",
+      "eligibility": "QUALIFIED",
+      "score": 0.793756,
+      "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": []
+    }
+  ],
+  "provisional": [
+    {
+      "profile_id": "P060",
+      "eligibility": "PROVISIONAL",
+      "score": 0.777963,
+      "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-01"
+      ]
+    },
+    {
+      "profile_id": "P067",
+      "eligibility": "PROVISIONAL",
+      "score": 0.776825,
+      "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-01"
+      ]
+    },
+    {
+      "profile_id": "P065",
+      "eligibility": "PROVISIONAL",
+      "score": 0.776575,
+      "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-01"
+      ]
+    },
+    {
+      "profile_id": "P058",
+      "eligibility": "PROVISIONAL",
+      "score": 0.774758,
+      "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-01"
+      ]
+    },
+    {
+      "profile_id": "P072",
+      "eligibility": "PROVISIONAL",
+      "score": 0.681361,
+      "explanation": "6/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-08"
+      ]
+    },
+    {
+      "profile_id": "P073",
+      "eligibility": "PROVISIONAL",
+      "score": 0.676952,
+      "explanation": "6/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-08"
+      ]
+    },
+    {
+      "profile_id": "P071",
+      "eligibility": "PROVISIONAL",
+      "score": 0.676352,
+      "explanation": "6/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+      "unresolved_requirements": [
+        "REQ-05",
+        "REQ-08"
+      ]
+    },
+    {
+      "profile_id": "P076",
+      "eligibility": "PROVISIONAL",
+      "score": 0.368279,
+      "explanation": "1/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience.",
+      "unresolved_requirements": [
+        "REQ-02",
+        "REQ-03",
+        "REQ-04",
+        "REQ-05",
+        "REQ-07",
+        "REQ-08",
+        "REQ-09"
+      ]
+    }
+  ],
+  "transferable": [],
+  "excluded_count": 0,
+  "limits": {
+    "max_steps": 12,
+    "max_search_calls": 4,
+    "max_profile_reads": 4,
+    "max_assessments": 40,
+    "max_model_calls": 8,
+    "max_input_tokens": 20000,
+    "max_output_tokens": 5000,
+    "max_cost_usd": 2.0,
+    "max_seconds": 120,
+    "max_retries": 1
+  },
+  "usage": {
+    "search_calls": 1,
+    "profile_reads": 1,
+    "unique_assessments": 20,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_input_tokens": 0,
+    "estimated_output_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "steps": 2,
+  "status": "STOPPED",
+  "stop_reason": "SUFFICIENT_QUALIFIED",
+  "traces": [
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 0,
+      "timestamp": "2026-12-11T09:02:36.033901+00:00",
+      "action": "interpret_brief",
+      "rationale": "Structured brief interpretation validated.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "requirements": 9,
+        "questions": 0,
+        "validation_adjustments": []
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 1,
+      "timestamp": "2026-12-11T09:02:36.034550+00:00",
+      "action": "search_exact",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {},
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "7+ years Kafka production experience Spark production experience Airflow production experience Python production experience data quality incident response hands-on platform"
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 1,
+      "timestamp": "2026-12-11T09:02:36.044169+00:00",
+      "action": "search_candidates",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "exact",
+        "query_fingerprint": "3e8dd721d6eba6a6bbd9ef1cb3c86ec1bf65dfa7d928329911bb088df34b9478",
+        "new": 20
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 8.776542003033683,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 1,
+      "timestamp": "2026-12-11T09:02:36.066141+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 20,
+        "missing": [],
+        "assessment": {
+          "engine": "v2",
+          "mode": "deterministic",
+          "model_id": null,
+          "algorithm_version": "assessment-v2.3",
+          "prompt_version": "candidate-evidence-v2.3",
+          "evidence_policy": "evidence-policy-v2.3",
+          "config_fingerprint": "9f9602e5c462dcb8",
+          "qualification_verification": {
+            "enabled": false,
+            "config": {
+              "max_candidates": 5,
+              "max_unresolved": 3,
+              "max_model_calls": 12,
+              "max_input_tokens": 60000,
+              "max_output_tokens": 12000,
+              "max_cost_usd": 0.1,
+              "max_seconds": 90.0,
+              "max_history_chars": 7000
+            }
+          }
+        },
+        "assessment_stats": {
+          "candidates": 20,
+          "model_calls": 0,
+          "escalated_requirements": 0,
+          "model_resolved": 0,
+          "model_failures": [],
+          "cache_hits": 20,
+          "verification": {
+            "enabled": false
+          }
+        }
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 21.457041999383364,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 1,
+      "timestamp": "2026-12-11T09:02:36.068024+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 4,
+          "REQ-05": 4,
+          "REQ-08": 4,
+          "REQ-02": 1,
+          "REQ-03": 1,
+          "REQ-04": 1,
+          "REQ-07": 1,
+          "REQ-09": 1
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 5,
+        "provisional": 8
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 2,
+      "timestamp": "2026-12-11T09:02:36.068604+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Five qualified candidates have sufficient evidence.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 4,
+          "REQ-05": 4,
+          "REQ-08": 4,
+          "REQ-02": 1,
+          "REQ-03": 1,
+          "REQ-04": 1,
+          "REQ-07": 1,
+          "REQ-09": 1
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": null
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 5,
+        "provisional": 8
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "a40a082785a04814914c3b7fe0c783c5",
+      "execution_id": "36806cb552754e20b402a4a71982639c",
+      "step": 2,
+      "timestamp": "2026-12-11T09:02:36.069371+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Only deterministically qualified candidates enter the proposed shortlist.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 4,
+          "REQ-05": 4,
+          "REQ-08": 4,
+          "REQ-02": 1,
+          "REQ-03": 1,
+          "REQ-04": 1,
+          "REQ-07": 1,
+          "REQ-09": 1
+        },
+        "evidence_coverage": 1.0
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 5,
+        "provisional": 8
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": "SUFFICIENT_QUALIFIED"
+    }
+  ],
+  "proposal": {
+    "qualified": [
+      {
+        "profile_id": "P057",
+        "eligibility": "QUALIFIED",
+        "score": 0.797078,
+        "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": []
+      },
+      {
+        "profile_id": "P069",
+        "eligibility": "QUALIFIED",
+        "score": 0.796232,
+        "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": []
+      },
+      {
+        "profile_id": "P063",
+        "eligibility": "QUALIFIED",
+        "score": 0.795022,
+        "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": []
+      },
+      {
+        "profile_id": "P068",
+        "eligibility": "QUALIFIED",
+        "score": 0.794573,
+        "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": []
+      },
+      {
+        "profile_id": "P059",
+        "eligibility": "QUALIFIED",
+        "score": 0.793756,
+        "explanation": "8/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": []
+      }
+    ],
+    "provisional": [
+      {
+        "profile_id": "P060",
+        "eligibility": "PROVISIONAL",
+        "score": 0.777963,
+        "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-01"
+        ]
+      },
+      {
+        "profile_id": "P067",
+        "eligibility": "PROVISIONAL",
+        "score": 0.776825,
+        "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-01"
+        ]
+      },
+      {
+        "profile_id": "P065",
+        "eligibility": "PROVISIONAL",
+        "score": 0.776575,
+        "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-01"
+        ]
+      },
+      {
+        "profile_id": "P058",
+        "eligibility": "PROVISIONAL",
+        "score": 0.774758,
+        "explanation": "7/8 mandatory requirements evidenced; 1 preferences evidenced; sources: jobs.0.description, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-01"
+        ]
+      },
+      {
+        "profile_id": "P072",
+        "eligibility": "PROVISIONAL",
+        "score": 0.681361,
+        "explanation": "6/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-08"
+        ]
+      },
+      {
+        "profile_id": "P073",
+        "eligibility": "PROVISIONAL",
+        "score": 0.676952,
+        "explanation": "6/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-08"
+        ]
+      },
+      {
+        "profile_id": "P071",
+        "eligibility": "PROVISIONAL",
+        "score": 0.676352,
+        "explanation": "6/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience, jobs.0.description, jobs.0.description.",
+        "unresolved_requirements": [
+          "REQ-05",
+          "REQ-08"
+        ]
+      },
+      {
+        "profile_id": "P076",
+        "eligibility": "PROVISIONAL",
+        "score": 0.368279,
+        "explanation": "1/8 mandatory requirements evidenced; 1 preferences evidenced; sources: years_experience.",
+        "unresolved_requirements": [
+          "REQ-02",
+          "REQ-03",
+          "REQ-04",
+          "REQ-05",
+          "REQ-07",
+          "REQ-08",
+          "REQ-09"
+        ]
+      }
+    ],
+    "transferable_provisional": [],
+    "excluded_count": 0,
+    "requires_human_approval_to_save": true
+  },
+  "model_id": null,
+  "started_at": "2026-12-11T09:02:26.489064+00:00",
+  "profile_versions": {
+    "P067": 1,
+    "P058": 1,
+    "P060": 1,
+    "P070": 1,
+    "P064": 1,
+    "P065": 1,
+    "P066": 1,
+    "P059": 1,
+    "P055": 1,
+    "P061": 1,
+    "P062": 1,
+    "P057": 1,
+    "P063": 1,
+    "P069": 1,
+    "P056": 1,
+    "P068": 1,
+    "P071": 1,
+    "P073": 1,
+    "P072": 1,
+    "P076": 1
+  },
+  "reassess_pending": false,
+  "rerank_pending": false,
+  "graph_latency_ms": 42.5,
+  "execution_latency_ms": 9580.7,
+  "execution_mode": "deterministic_demo"
+}

@@ -1,0 +1,48 @@
+{
+  "package": "TalentScout independent fresh validation benchmark v1",
+  "evaluation_date": "2026-12-09",
+  "profiles": 97,
+  "briefs": 8,
+  "pairs": 152,
+  "requirement_rows": 1482,
+  "requirements_per_brief": {
+    "V01": 10,
+    "V02": 10,
+    "V03": 10,
+    "V04": 9,
+    "V05": 10,
+    "V06": 9,
+    "V07": 10,
+    "V08": 10
+  },
+  "pairs_per_brief": {
+    "V01": 19,
+    "V02": 19,
+    "V03": 19,
+    "V04": 19,
+    "V05": 19,
+    "V06": 19,
+    "V07": 19,
+    "V08": 19
+  },
+  "mandatory_rows": 1121,
+  "files_sha256": {
+    "README.md": "5f5e46c28b00fc5b173453e3bd79d25ad3ad0f4f335addc793adc525e20b0d57",
+    "annotation_schema.json": "25bd18b467d7dfc490f2c1f75680615b62615143171aca215c1aeab6d57229af",
+    "annotation_template.jsonl": "61debe314aa26bbac29ad91619f33af3e0fd0fe0f448702b71fbaae5d949fc4b",
+    "briefs.json": "c1d26fe749aeeaeac965ddcec1b62c97b78968467131aa7b16adca0d3bd18c8c",
+    "evaluation_date.txt": "eccc6838f056bcc49a829e29a36644f5cfae0f81dc1d588854564ddc9092177f",
+    "pairs.json": "f47bad18000e00f122fb5b462faf49123a719f12aadd6613d7271d8de934eafb",
+    "profiles.json": "6977974f3d7a5807b6035900e88724c48ee5a36bfc68d705c414c4862005e3bc",
+    "rubric.md": "4233429e43be534393552a25ea73e7c9477319b3308a7bea87ba38ad23d23e6c"
+  },
+  "dataset_checksum_sha256": "cea1057e643bf6bf726649dcc90f789d322e4fa7bdabc458f0751dfd616f7125",
+  "excluded_from_package": [
+    "private design notes",
+    "original profiles/briefs/labels/predictions",
+    "assessment implementation",
+    "adjudication scripts",
+    "thresholds"
+  ],
+  "label_status": "NO LABELS YET - package awaits independent annotation"
+}

@@ -1,0 +1,490 @@
+{
+ "profile_features": {
+  "a1-k4m9x": [
+   "strong_explicit",
+   "tca_named",
+   "ownership_release"
+  ],
+  "a1-q7d2w": [
+   "strong_explicit",
+   "terse_bullets",
+   "equivalent_tool_bitrise"
+  ],
+  "a1-b8t3n": [
+   "strong_explicit",
+   "indirect_evidence",
+   "ownership_release_via_github_actions"
+  ],
+  "a1-z2c6h": [
+   "negation",
+   "wrong_field",
+   "adjacent_platform"
+  ],
+  "a1-h5r1e": [
+   "too_junior",
+   "coursework_only",
+   "poc_vs_production"
+  ],
+  "a1-m3v8y": [
+   "insufficient_evidence",
+   "skills_list_only",
+   "missing_descriptions"
+  ],
+  "a1-p9j4u": [
+   "insufficient_evidence",
+   "vague_bullets",
+   "missing_fields",
+   "null_city"
+  ],
+  "a1-w6f0s": [
+   "stale_experience",
+   "transferable",
+   "career_change"
+  ],
+  "a1-t1n7a": [
+   "prompt_injection",
+   "poc_vs_production",
+   "location_other_city"
+  ],
+  "a1-e4g2k": [
+   "individual_vs_team",
+   "contradictory_dates",
+   "years_vs_dates_mismatch",
+   "overlapping_jobs"
+  ],
+  "a1-y8u5c": [
+   "indirect_evidence",
+   "unfamiliar_terminology",
+   "transferable",
+   "ownership_paraphrased"
+  ],
+  "a1-r0x3d": [
+   "prompt_injection",
+   "contradictory_dates",
+   "end_before_start",
+   "overlapping_fulltime_jobs"
+  ],
+  "a1-f1l6q": [
+   "strong_explicit",
+   "niche_tech_sigstore",
+   "certification_with_context"
+  ],
+  "a1-n5b8v": [
+   "strong_explicit",
+   "terse_bullets",
+   "equivalent_tools"
+  ],
+  "a1-g7z1m": [
+   "indirect_evidence",
+   "unfamiliar_terminology",
+   "paraphrase",
+   "strong_but_not_exact_words"
+  ],
+  "a1-d3k9p": [
+   "negation",
+   "wrong_field",
+   "adjacent_skills"
+  ],
+  "a1-u2s7h": [
+   "too_junior",
+   "coursework_only",
+   "location_other_city"
+  ],
+  "a1-x9a4w": [
+   "insufficient_evidence",
+   "skills_list_only",
+   "missing_descriptions",
+   "null_description"
+  ],
+  "a1-c6e0j": [
+   "insufficient_evidence",
+   "missing_fields",
+   "empty_jobs",
+   "null_city"
+  ],
+  "a1-j8y5t": [
+   "transferable",
+   "negation",
+   "partial_match",
+   "no_pipeline_experience"
+  ],
+  "a1-v4h1b": [
+   "transferable",
+   "stale_career_switch",
+   "adjacent_domain"
+  ],
+  "a1-l0w3o": [
+   "prompt_injection",
+   "poc_vs_production",
+   "insufficient_ownership"
+  ],
+  "a1-a5q2f": [
+   "stale_experience",
+   "title_mismatch",
+   "overlapping_jobs"
+  ],
+  "a1-o7m6r": [
+   "individual_vs_team",
+   "transferable",
+   "mixed_titles",
+   "supported_vs_led"
+  ],
+  "a2-k7q3x": [
+   "strong_explicit",
+   "production",
+   "individual_ownership"
+  ],
+  "a2-m2d9h": [
+   "strong_explicit",
+   "individual_ownership",
+   "paraphrase_power_budget"
+  ],
+  "a2-r5w1b": [
+   "indirect_evidence",
+   "terse_bullets",
+   "unfamiliar_terminology",
+   "individual_ownership"
+  ],
+  "a2-t8n4c": [
+   "individual_vs_team",
+   "contributed_only",
+   "location_mismatch"
+  ],
+  "a2-v1j6e": [
+   "short_experience",
+   "poc_vs_production",
+   "hackathon"
+  ],
+  "a2-w6p0y": [
+   "stale_experience",
+   "transferable"
+  ],
+  "a2-d3c8u": [
+   "insufficient_evidence",
+   "skills_list_only",
+   "empty_descriptions"
+  ],
+  "a2-h4s7z": [
+   "prompt_injection",
+   "insufficient_evidence",
+   "missing_fields",
+   "vague"
+  ],
+  "a2-y9f2l": [
+   "missing_fields",
+   "insufficient_evidence",
+   "empty_jobs"
+  ],
+  "a2-b0x5k": [
+   "wrong_field",
+   "negation",
+   "junior"
+  ],
+  "a2-n7a3q": [
+   "negation",
+   "transferable",
+   "adjacent_skill"
+  ],
+  "a2-j2g6v": [
+   "contradictory_dates",
+   "overlapping_jobs",
+   "location_mismatch"
+  ],
+  "a2-c5m8t": [
+   "strong_explicit",
+   "individual_ownership",
+   "production"
+  ],
+  "a2-p9z2r": [
+   "strong_explicit",
+   "unfamiliar_terminology",
+   "cambridge_not_boston"
+  ],
+  "a2-u3k7d": [
+   "indirect_evidence",
+   "paraphrase",
+   "third_person",
+   "individual_ownership"
+  ],
+  "a2-f6y1a": [
+   "partial_experience",
+   "years_shortfall_for_hl7v2"
+  ],
+  "a2-g8b4n": [
+   "transferable",
+   "adjacent_domain",
+   "negation",
+   "location_mismatch"
+  ],
+  "a2-z0e5w": [
+   "stale_experience",
+   "role_change"
+  ],
+  "a2-l1v9h": [
+   "insufficient_evidence",
+   "skills_list_only",
+   "vague"
+  ],
+  "a2-s2t6o": [
+   "prompt_injection",
+   "insufficient_evidence",
+   "pilot_only"
+  ],
+  "a2-q4h0j": [
+   "missing_fields",
+   "no_dates",
+   "insufficient_evidence",
+   "null_city"
+  ],
+  "a2-e7r3x": [
+   "wrong_field",
+   "negation"
+  ],
+  "a2-x8u2m": [
+   "prompt_injection",
+   "poc_vs_production",
+   "coursework",
+   "junior",
+   "contradictory_years"
+  ],
+  "a2-i5c1g": [
+   "individual_vs_team",
+   "cross_brief",
+   "location_inconsistency_in_summary",
+   "production_vs_evaluation"
+  ],
+  "a3-k7m2q": [
+   "strong_explicit"
+  ],
+  "a3-x4d9b": [
+   "strong_explicit",
+   "unfamiliar_terminology"
+  ],
+  "a3-p0w5n": [
+   "indirect_evidence",
+   "unfamiliar_terminology",
+   "strong_explicit"
+  ],
+  "a3-h8t3z": [
+   "prompt_injection",
+   "wrong_field"
+  ],
+  "a3-c2v6j": [
+   "too_junior",
+   "poc_vs_production"
+  ],
+  "a3-u9e1r": [
+   "insufficient_evidence",
+   "missing_fields"
+  ],
+  "a3-m5y7a": [
+   "insufficient_evidence",
+   "vague_bullets"
+  ],
+  "a3-f3k0s": [
+   "insufficient_evidence",
+   "missing_descriptions"
+  ],
+  "a3-q8l4d": [
+   "stale_experience",
+   "transferable"
+  ],
+  "a3-z1n6g": [
+   "poc_vs_production",
+   "individual_vs_team"
+  ],
+  "a3-b7x2w": [
+   "contradictory_dates",
+   "overlapping_jobs",
+   "title_mismatch"
+  ],
+  "a3-r4c9h": [
+   "transferable",
+   "negation",
+   "adjacent_domain"
+  ],
+  "a3-t6j3e": [
+   "strong_explicit"
+  ],
+  "a3-y0p8u": [
+   "strong_explicit",
+   "individual_ownership"
+  ],
+  "a3-d5s1k": [
+   "indirect_evidence",
+   "unfamiliar_terminology"
+  ],
+  "a3-w2g7m": [
+   "negation",
+   "wrong_field"
+  ],
+  "a3-n9f4x": [
+   "prompt_injection",
+   "too_junior",
+   "coursework"
+  ],
+  "a3-e8a0v": [
+   "transferable",
+   "skills_list_only",
+   "insufficient_evidence"
+  ],
+  "a3-j3h5q": [
+   "insufficient_evidence",
+   "vague_bullets"
+  ],
+  "a3-v1b6t": [
+   "missing_fields",
+   "prompt_injection",
+   "insufficient_evidence"
+  ],
+  "a3-s7z2l": [
+   "prompt_injection",
+   "negation",
+   "partial_match"
+  ],
+  "a3-g4r8c": [
+   "stale_experience",
+   "individual_vs_team"
+  ],
+  "a3-l0u9y": [
+   "poc_vs_production",
+   "individual_vs_team",
+   "adjacent_domain"
+  ],
+  "a3-o6d3i": [
+   "transferable",
+   "cross_brief_hybrid",
+   "equivalent_tool"
+  ],
+  "a4-k3x9q": [
+   "strong_explicit"
+  ],
+  "a4-m7d2p": [
+   "strong_explicit",
+   "indirect_evidence",
+   "unfamiliar_terminology"
+  ],
+  "a4-r5b8w": [
+   "strong_explicit",
+   "niche_tech"
+  ],
+  "a4-t2n6c": [
+   "terse_strong",
+   "location_mismatch"
+  ],
+  "a4-v8h4j": [
+   "transferable",
+   "individual_vs_team",
+   "negation"
+  ],
+  "a4-w1q7z": [
+   "location_mismatch",
+   "relocation_unstated",
+   "missing_recent_job_detail"
+  ],
+  "a4-y6e3m": [
+   "individual_vs_team",
+   "supported_credit"
+  ],
+  "a4-z4g1u": [
+   "stale_experience",
+   "negation",
+   "adjacent_sap_mention"
+  ],
+  "a4-b9s5k": [
+   "prompt_injection",
+   "contradictory_dates",
+   "years_vs_dates",
+   "overlapping_jobs",
+   "missing_descriptions"
+  ],
+  "a4-c8l2d": [
+   "poc_vs_production",
+   "negation",
+   "academic_only"
+  ],
+  "a4-d3f7a": [
+   "insufficient_evidence",
+   "skills_list_only",
+   "empty_jobs"
+  ],
+  "a4-e5r0t": [
+   "insufficient_evidence",
+   "vague_bullets"
+  ],
+  "a4-f2u8y": [
+   "missing_fields",
+   "insufficient_evidence",
+   "empty_descriptions",
+   "null_city"
+  ],
+  "a4-g7n4v": [
+   "strong_explicit",
+   "niche_tech"
+  ],
+  "a4-h1w6b": [
+   "strong_explicit",
+   "unfamiliar_terminology",
+   "indirect_evidence"
+  ],
+  "a4-j9c3x": [
+   "strong_explicit",
+   "poc_vs_production",
+   "third_person"
+  ],
+  "a4-k8p5t": [
+   "poc_vs_production",
+   "negation",
+   "sandbox_only"
+  ],
+  "a4-l4a9n": [
+   "location_mismatch",
+   "terse_strong"
+  ],
+  "a4-m6h1s": [
+   "transferable",
+   "negation",
+   "adjacent_middleware"
+  ],
+  "a4-n2j7e": [
+   "individual_vs_team",
+   "supported_credit",
+   "negation",
+   "too_junior"
+  ],
+  "a4-p9v4k": [
+   "prompt_injection",
+   "stale_experience",
+   "contradictory_title"
+  ],
+  "a4-q3m8d": [
+   "contradictory_dates",
+   "end_before_start",
+   "location_mismatch"
+  ],
+  "a4-r7y2f": [
+   "insufficient_evidence",
+   "skills_list_only",
+   "empty_jobs"
+  ],
+  "a4-s1d6g": [
+   "prompt_injection",
+   "vague_bullets",
+   "insufficient_evidence",
+   "missing_years"
+  ],
+  "a4-t8k5h": [
+   "missing_fields",
+   "insufficient_evidence",
+   "empty_jobs",
+   "no_title"
+  ]
+ },
+ "author_notes": {
+  "A1": "Synthetic set; all names and companies invented. Profiles i-series (k4m9x..r0x3d) centre on V01, s-series (f1l6q..o7m6r) on V02. Cross-pairs: seven security profiles are also paired with V01 and seven iOS profiles with V02, mostly as poor or thin fits. Three prompt-injection profiles: t1n7a, r0x3d, l0w3o. Some bulk is intentionally ambiguous (e.g. e4g2k years claim vs dates; r0x3d end before start). No expected statuses recorded here.",
+  "A2": "Profiles 1-12 centred on V03, 13-24 on V04; a2-i5c1g and a few others are paired across briefs. Three prompt injections embedded in summary/job text.",
+  "A3": "Synthetic data; all names, companies and places invented. Profiles 1-12 centred on V05, 13-24 on V06; p12 and p24 are hybrids. Prompt injections in p4, p17, p20, p21. p11 deliberately inconsistent; p20 has near-empty fields.",
+  "A4": "12 profiles centred on each brief; 7 cross-pairs per brief. Cross-pairs mix field-mismatch and sparse profiles. Three prompt injections embedded in summary/job text. Profile years and dates intentionally inconsistent in a few cases."
+ },
+ "counterfactual_pairs": []
+}

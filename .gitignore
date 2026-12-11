@@ -1,0 +1,34 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+outputs/*
+!outputs/.gitkeep
+# Frozen-configuration manifests are integrity records the freeze checks read: they must travel with the repository.
+!outputs/slice7/
+outputs/slice7/*
+!outputs/slice7/final_config_manifest.json
+!outputs/slice72/
+outputs/slice72/*
+!outputs/slice72/v2_runtime_manifest.json
+!outputs/slice73/
+outputs/slice73/*
+!outputs/slice73/v2_2_runtime_manifest.json
+!outputs/slice74/
+outputs/slice74/*
+!outputs/slice74/v2_3_runtime_manifest.json
+!outputs/slice74/v2_3_runtime_manifest.first_write.json
+!outputs/slice74/v2_3_1_runtime_manifest.json
+.uv-cache/
+.DS_Store
+.claude/
+*.db
+*.log
+.coverage
+__MACOSX/
+._*
+# per-batch authoring scratch notes (merged notes under authoring/private/ are kept)
+evaluation/*/authoring/a[0-9]/private/design_notes.json
+*.zip

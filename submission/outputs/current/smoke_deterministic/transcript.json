@@ -1,0 +1,288 @@
+{
+  "title": "Slice 8 final deterministic smoke test of V2.3.1 over HTTP; simulated recruiter responses are labelled",
+  "model": "from .env",
+  "result": "done",
+  "steps": [
+    {
+      "step": "run1: create session",
+      "session_id": "ses_a7081fffe8a4416d82d1c3c11c6a8d2b"
+    },
+    {
+      "step": "run1: start execution",
+      "http": 202,
+      "mode": "deterministic"
+    },
+    {
+      "step": "run1: execution finished",
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "status": "SUCCEEDED",
+      "steps": 3,
+      "stop_reason": "SUFFICIENT_QUALIFIED",
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 0.639
+      },
+      "wall_seconds": 1.1
+    },
+    {
+      "step": "run1: agent trace",
+      "steps": [
+        {
+          "action": "interpret_brief",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_exact",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_work_context",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "produce_shortlist",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "produce_shortlist",
+          "source": null
+        }
+      ],
+      "assessment_config": {
+        "algorithm_version": "assessment-v2.3",
+        "config_fingerprint": "9f9602e5c462dcb8",
+        "engine": "v2",
+        "evidence_policy": "evidence-policy-v2.3",
+        "mode": "deterministic",
+        "model_id": null,
+        "prompt_version": "candidate-evidence-v2.3",
+        "qualification_verification": {
+          "config": {
+            "max_candidates": 5,
+            "max_cost_usd": 0.1,
+            "max_history_chars": 7000,
+            "max_input_tokens": 60000,
+            "max_model_calls": 12,
+            "max_output_tokens": 12000,
+            "max_seconds": 90.0,
+            "max_unresolved": 3
+          },
+          "enabled": false
+        }
+      },
+      "assessment_stats": {
+        "cache_hits": 20,
+        "candidates": 20,
+        "escalated_requirements": 0,
+        "model_calls": 0,
+        "model_failures": [],
+        "model_resolved": 0
+      },
+      "verification": {
+        "enabled": false
+      },
+      "verification_records": []
+    },
+    {
+      "step": "run1: proposal",
+      "qualified": [
+        "P057",
+        "P151",
+        "P063",
+        "P069",
+        "P065"
+      ],
+      "provisional": [
+        "P231",
+        "P066",
+        "P187",
+        "P055",
+        "P059"
+      ],
+      "qualified_all_mandatory_met": true,
+      "provisional_have_unknown_mandatory": true
+    },
+    {
+      "step": "run1: session isolation",
+      "other_recruiter_http": 404
+    },
+    {
+      "step": "run1: explicit approval (SIMULATED recruiter) and idempotent retry",
+      "http": 200,
+      "save_status": "SAVED",
+      "shortlist_id": "shl_cf91c51b76e74fe69b4236197e69c059",
+      "retry_http": 200,
+      "retry_same_shortlist": true
+    },
+    {
+      "step": "run1: persisted shortlist",
+      "shortlists": 1,
+      "candidates": [
+        "P057",
+        "P151",
+        "P063",
+        "P069",
+        "P065"
+      ],
+      "saved_via": "mcp"
+    },
+    {
+      "step": "run2-budget: create session",
+      "session_id": "ses_dbeca89e1a754807b502feeaadb9b04c"
+    },
+    {
+      "step": "run2-budget: start execution",
+      "http": 202,
+      "mode": "deterministic"
+    },
+    {
+      "step": "run2-budget: execution finished",
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "status": "SUCCEEDED",
+      "steps": 3,
+      "stop_reason": "SUFFICIENT_QUALIFIED",
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 0.091
+      },
+      "wall_seconds": 0.6
+    },
+    {
+      "step": "run2-budget: agent trace",
+      "steps": [
+        {
+          "action": "interpret_brief",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_exact",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_work_context",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "produce_shortlist",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "produce_shortlist",
+          "source": null
+        }
+      ],
+      "assessment_config": {
+        "algorithm_version": "assessment-v2.3",
+        "config_fingerprint": "9f9602e5c462dcb8",
+        "engine": "v2",
+        "evidence_policy": "evidence-policy-v2.3",
+        "mode": "deterministic",
+        "model_id": null,
+        "prompt_version": "candidate-evidence-v2.3",
+        "qualification_verification": {
+          "config": {
+            "max_candidates": 5,
+            "max_cost_usd": 0.1,
+            "max_history_chars": 7000,
+            "max_input_tokens": 60000,
+            "max_model_calls": 12,
+            "max_output_tokens": 12000,
+            "max_seconds": 90.0,
+            "max_unresolved": 3
+          },
+          "enabled": false
+        }
+      },
+      "assessment_stats": {
+        "cache_hits": 20,
+        "candidates": 20,
+        "escalated_requirements": 0,
+        "model_calls": 0,
+        "model_failures": [],
+        "model_resolved": 0
+      },
+      "verification": {
+        "enabled": false
+      },
+      "verification_records": []
+    },
+    {
+      "step": "run2-budget: enforcement",
+      "model_calls": 0,
+      "limit": 2,
+      "within_limit": true,
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "stop_reason": "SUFFICIENT_QUALIFIED"
+    },
+    {
+      "step": "total provider spend (reported usage)",
+      "usd": 0.0,
+      "cap_usd": 0.05,
+      "within_cap": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "format": "JSON Lines, one object per (brief_id, profile_id, requirement_id), in the same order as annotation_template.jsonl",
+  "required_fields": {
+    "brief_id": "string, copied from the template",
+    "profile_id": "string, copied from the template",
+    "requirement_id": "string, copied from the template",
+    "status": "MET | NOT_MET | UNKNOWN",
+    "evidence": "array of {\"field_path\": string, \"exact_text\": string}; exact_text must occur verbatim in that profile field; may be empty only for UNKNOWN (or NOT_MET established only by absence is NOT allowed)",
+    "rationale": "string, 1-3 sentences",
+    "ambiguity": "none | low | high",
+    "ambiguity_note": "string, required when ambiguity is not none, else empty",
+    "annotator_id": "string, non-empty (a pseudonymous id for a human, or the model/tool name for an AI)",
+    "annotator_type": "HUMAN | INDEPENDENT_AI",
+    "annotated_at": "ISO-8601 timestamp"
+  },
+  "field_paths": ["title", "city", "years_experience", "summary", "skills.N", "jobs.N.title", "jobs.N.company", "jobs.N.start", "jobs.N.end", "jobs.N.description"],
+  "not_annotated": ["eligibility", "relevance"],
+  "eligibility_policy": "derived afterwards: any MANDATORY NOT_MET => EXCLUDED; else any MANDATORY UNKNOWN => PROVISIONAL; else QUALIFIED"
+}

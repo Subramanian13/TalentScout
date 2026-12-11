@@ -1,0 +1,100 @@
+{
+  "annotation_policy": {
+    "path": "evaluation/annotation_policy_v2.md",
+    "sha256": "e60fca8922192c7696670ed9a13178e3ec8b70c963ee50151b1c58d1ac2d551e"
+  },
+  "configuration": {
+    "agent": {
+      "default_limits": {
+        "max_assessments": 40,
+        "max_cost_usd": 2.0,
+        "max_input_tokens": 20000,
+        "max_model_calls": 8,
+        "max_output_tokens": 5000,
+        "max_profile_reads": 4,
+        "max_retries": 1,
+        "max_search_calls": 4,
+        "max_seconds": 120,
+        "max_steps": 12
+      }
+    },
+    "assessment": {
+      "algorithm_version": "assessment-v2.2",
+      "config_fingerprint": "10003475fc41658b",
+      "escalation_policy": "escalation-v2.1",
+      "evidence_policy": "evidence-policy-v2.2",
+      "modes": {
+        "deterministic": "no model; explicitly identified in traces",
+        "semantic": "live model configured"
+      },
+      "prompt_version": "candidate-evidence-v2.2",
+      "requirements_per_model_call": 8,
+      "retrieval_per_requirement": {
+        "max_context": 3,
+        "max_negative": 2,
+        "top_k": 4
+      },
+      "thresholds": {
+        "adjudication_support_semantic": 0.35,
+        "content_met_coverage": 0.67,
+        "relevance_floor_mandatory": 0.3,
+        "semantic_relevant": 0.4
+      }
+    },
+    "assessment_budget": {
+      "deadline": null,
+      "max_assessments": 100,
+      "max_candidates": 100,
+      "max_input_tokens": 0,
+      "max_model_calls": 1000,
+      "max_output_tokens": 0,
+      "max_parallel_assessments": 1,
+      "max_parallel_searches": 4,
+      "max_profiles_in_memory": 100,
+      "max_search_pages": 10
+    },
+    "model": {
+      "base_url_host": "api.openai.com",
+      "input_usd_per_million": 0.25,
+      "model_id": "gpt-5-mini",
+      "output_usd_per_million": 2.0,
+      "timeout_seconds": 30.0
+    },
+    "retrieval": {
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "hnsw": {
+        "ef_construction": 200,
+        "ef_search": 512,
+        "m": 32,
+        "max_elements": 1000
+      },
+      "strategy": "hybrid"
+    },
+    "runtime_default_assessment_engine": "v2"
+  },
+  "fresh_validation_predictions_generated": false,
+  "historical_v1_manifest": "outputs/slice7/final_config_manifest.json",
+  "purpose": "final V2.2 runtime configuration, frozen before fresh validation predictions",
+  "python": "3.14.4",
+  "source_sha256": {
+    "scripts/evaluate_challenge.py": "8d761253cdcb6e1437973c34f91330d0d971d784b7b1cef76206935ee2b28d56",
+    "scripts/evaluate_v2.py": "57bb03898cec88f6ecc48a77d29f65ab8d2094f1df757d9c522ab496da2922ce",
+    "src/talentscout/agent/graph.py": "3d973c53cab09face10e31381d040d35bec73ac8dc63488bf43ccecabd2f96c4",
+    "src/talentscout/application/agent_factory.py": "e0d7266552ab39310b0394d8dbec553e0be7d694588c2d4f15302a2c89690357",
+    "src/talentscout/application/settings.py": "5191f05dd767c3d4fc34efc0ff1a33605478fff8ec5f9e57ec79296fcdf506f1",
+    "src/talentscout/assessment_v2/__init__.py": "0b165358ed87d195949a341e361b7dc1d7056fa521757cef260dd1a04638d73c",
+    "src/talentscout/assessment_v2/adjudication.py": "d439d9815db6aabe74b63334fca7dd2202551cc31b963af5eab09270411c933b",
+    "src/talentscout/assessment_v2/engine.py": "fd7844f199adf09fd61692d74d923b7afbf5f04026667c603e8e534ccd3b6cf4",
+    "src/talentscout/assessment_v2/interpretation.py": "3be2b366d3c68ab15fb84902aa3dadcadfce41faf41dc990fd7439a7fd8ce8c5",
+    "src/talentscout/assessment_v2/lang.py": "e73c7b660e7e8a841e64f0ac6c032d678e0a86c4895fc5c62659be73addd6f85",
+    "src/talentscout/assessment_v2/policy.py": "2c71e47c6a878f36bf766b3d77f5535842691bc6bdb71e8d56acc9f4b2c49cb7",
+    "src/talentscout/assessment_v2/retrieval.py": "a551a72969dfced51377c3e8bc9ee6ad97c3b5768dbe37b676abc2a0b2a482f7",
+    "src/talentscout/domain/models.py": "58e8e9522fee3552b190fd67696d3f8be527d8c682221e4a7f816f9c564344f4",
+    "src/talentscout/infrastructure/models/openai_compatible.py": "4845e1da3d4fbbce431dff1c3da23471cb5931fbfd2a34da38493ecd94dbb1ec",
+    "src/talentscout/retrieval/semantic.py": "8dd97ef568bcd6db9cd3102317ad8be9e4d59952285b78fb4d4a3577ad7c6d9e"
+  },
+  "supersedes_v1_files": {
+    "src/talentscout/agent/graph.py": "historical copy: archive/v1_assessment/src/talentscout/agent/graph.py"
+  }
+}

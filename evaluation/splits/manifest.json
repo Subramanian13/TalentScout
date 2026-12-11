@@ -1,0 +1,9 @@
+{
+  "seed": 84017,
+  "method": "seeded stratified frame: design-pool candidates, hard-case pool P097-P149 and ordinary pool P150-P250; global candidate disjointness; no retrieval or final labels",
+  "development_pairs": 100,
+  "held_out_pairs": 50,
+  "prevalence_warning": "Stratified judged set does not represent natural candidate prevalence",
+  "development_sha256": "fc72eb8ff68a08e966641163a179fd194501a3256523652a70ba8a3799eec2d9",
+  "held_out_sha256": "99a7312b7e6e5c9c79008f7801c62599416dc757fa7210a6bb351416312ef24b"
+}

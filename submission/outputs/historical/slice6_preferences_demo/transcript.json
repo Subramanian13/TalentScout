@@ -1,0 +1,365 @@
+{
+  "title": "Slice 6: preference feedback that changes ranking and search (deterministic agent)",
+  "mode": "deterministic (no live LLM)",
+  "honest_note": "Same assessments; no data, labels or scores were edited to force a result.",
+  "steps": [
+    {
+      "step": "1. original proposal",
+      "brief": "B003",
+      "proposal_version": 1,
+      "requirement_version": 1,
+      "preference_version": 0,
+      "mandatory_requirements": [
+        [
+          "REQ-01",
+          "7+ years"
+        ],
+        [
+          "REQ-02",
+          "Kafka production experience"
+        ],
+        [
+          "REQ-03",
+          "Spark production experience"
+        ],
+        [
+          "REQ-04",
+          "Airflow production experience"
+        ],
+        [
+          "REQ-05",
+          "Python production experience"
+        ],
+        [
+          "REQ-07",
+          "data quality"
+        ],
+        [
+          "REQ-08",
+          "incident response"
+        ],
+        [
+          "REQ-09",
+          "hands-on platform"
+        ]
+      ],
+      "preferred_requirements": [
+        [
+          "REQ-06",
+          "Apache Iceberg experience"
+        ]
+      ],
+      "qualified": [
+        {
+          "rank": 1,
+          "profile_id": "P068",
+          "score": 0.440944,
+          "focus_evidence_strength": 0.6588,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 2,
+          "profile_id": "P059",
+          "score": 0.440735,
+          "focus_evidence_strength": 0.6627,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 3,
+          "profile_id": "P057",
+          "score": 0.440456,
+          "focus_evidence_strength": 0.6618,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 4,
+          "profile_id": "P061",
+          "score": 0.439985,
+          "focus_evidence_strength": 0.6564,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 5,
+          "profile_id": "P069",
+          "score": 0.439985,
+          "focus_evidence_strength": 0.6564,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        }
+      ],
+      "qualified_count_in_pool": 5,
+      "search_calls": 1
+    },
+    {
+      "step": "2A. recruiter feedback: emphasise Kafka evidence (ordering weight, not a requirement change)",
+      "http": 202,
+      "text": "Kafka production evidence matters more than the other criteria",
+      "kind": "PREFERENCE",
+      "preference_effect": {
+        "preference_applied": true,
+        "weights": {
+          "REQ-02": 3.0
+        },
+        "preference_version": 1,
+        "preference_fingerprint": "c833f602004ce7de",
+        "ignored": [],
+        "note": "existing assessments will be re-ranked under the new weights; mandatory requirements are unchanged"
+      },
+      "refinement": "REFINEMENT",
+      "inherited_usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 0.614
+      }
+    },
+    {
+      "step": "3A. updated proposal",
+      "proposal_version": 2,
+      "previous_proposal_status": "SUPERSEDED",
+      "preference_version": 1,
+      "preference_fingerprint": "c833f602004ce7de",
+      "preference_weights": {
+        "REQ-02": 3.0
+      },
+      "qualified": [
+        {
+          "rank": 1,
+          "profile_id": "P059",
+          "score": 0.458743,
+          "focus_evidence_strength": 0.6627,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 2,
+          "profile_id": "P057",
+          "score": 0.458399,
+          "focus_evidence_strength": 0.6618,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 3,
+          "profile_id": "P068",
+          "score": 0.458393,
+          "focus_evidence_strength": 0.6588,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 4,
+          "profile_id": "P061",
+          "score": 0.457323,
+          "focus_evidence_strength": 0.6564,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 5,
+          "profile_id": "P069",
+          "score": 0.457323,
+          "focus_evidence_strength": 0.6564,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        }
+      ],
+      "searches_total": 1,
+      "reads_total": 1
+    },
+    {
+      "step": "4A. explanation of the change",
+      "order_before": [
+        "P068",
+        "P059",
+        "P057",
+        "P061",
+        "P069"
+      ],
+      "order_after": [
+        "P059",
+        "P057",
+        "P068",
+        "P061",
+        "P069"
+      ],
+      "order_changed": true,
+      "scores_changed": true,
+      "entered_top5": [],
+      "left_top5": [],
+      "moved": [
+        {
+          "profile_id": "P059",
+          "rank_before": 2,
+          "rank_after": 1,
+          "score_before": 0.440735,
+          "score_after": 0.458743
+        },
+        {
+          "profile_id": "P057",
+          "rank_before": 3,
+          "rank_after": 2,
+          "score_before": 0.440456,
+          "score_after": 0.458399
+        },
+        {
+          "profile_id": "P068",
+          "rank_before": 1,
+          "rank_after": 3,
+          "score_before": 0.440944,
+          "score_after": 0.458393
+        },
+        {
+          "profile_id": "P061",
+          "rank_before": 4,
+          "rank_after": 4,
+          "score_before": 0.439985,
+          "score_after": 0.457323
+        },
+        {
+          "profile_id": "P069",
+          "rank_before": 5,
+          "rank_after": 5,
+          "score_before": 0.439985,
+          "score_after": 0.457323
+        }
+      ],
+      "explanation": "Kafka's weight is 3x, so candidates with stronger Kafka evidence outrank candidates that were ahead only on other criteria. Every listed candidate still satisfies every mandatory requirement: weights reorder, never re-qualify."
+    },
+    {
+      "step": "5A. mandatory requirements preserved",
+      "requirement_versions": [
+        1
+      ],
+      "classifications_unchanged": true,
+      "every_listed_candidate_meets_every_mandatory_requirement": true
+    },
+    {
+      "step": "2B. emphasise a PREFERRED requirement: the agent reconsiders SEARCH even with 5 qualified",
+      "preference_effect": {
+        "preference_applied": true,
+        "weights": {
+          "REQ-02": 3.0,
+          "REQ-06": 3.0
+        },
+        "preference_version": 2,
+        "preference_fingerprint": "82f5d4c6efdc084e",
+        "ignored": [],
+        "note": "existing assessments will be re-ranked under the new weights; mandatory requirements are unchanged"
+      },
+      "search_decisions": [
+        [
+          "search_semantic",
+          "Recruiter emphasised preference 'Apache Iceberg experience'; only 0 of 5 top candidates evidence it, so search for candidates that do."
+        ],
+        [
+          "search_candidates",
+          "Recruiter emphasised preference 'Apache Iceberg experience'; only 0 of 5 top candidates evidence it, so search for candidates that do."
+        ]
+      ],
+      "searches_before": 1,
+      "searches_after": 2,
+      "candidates_assessed_before": 20,
+      "candidates_assessed_after": 23,
+      "iceberg_evidence_among_top5": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "qualified_candidates_with_iceberg_evidence": 0,
+      "provisional_candidates_with_iceberg_evidence": 5,
+      "stored_proposal_candidates": 15,
+      "order_changed": false,
+      "qualified": [
+        {
+          "rank": 1,
+          "profile_id": "P059",
+          "score": 0.265574,
+          "focus_evidence_strength": 0.6627,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 2,
+          "profile_id": "P057",
+          "score": 0.265415,
+          "focus_evidence_strength": 0.6618,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 3,
+          "profile_id": "P068",
+          "score": 0.265412,
+          "focus_evidence_strength": 0.6588,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 4,
+          "profile_id": "P061",
+          "score": 0.264918,
+          "focus_evidence_strength": 0.6564,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        },
+        {
+          "rank": 5,
+          "profile_id": "P069",
+          "score": 0.264918,
+          "focus_evidence_strength": 0.6564,
+          "iceberg_status": "UNKNOWN",
+          "mandatory_met": 8
+        }
+      ],
+      "honest_outcome": "5 assessed candidate(s) evidence Iceberg but are only PROVISIONAL (unknown/unmet on a mandatory requirement). A preference weight can reorder qualified candidates; it can never promote someone past a mandatory requirement. Only a recruiter-approved requirement change could do that (see step 7)."
+    },
+    {
+      "step": "6. guard: a MANDATORY requirement can be emphasised but never de-emphasised",
+      "preference_effect": {
+        "preference_applied": false,
+        "weights": {
+          "REQ-02": 3.0,
+          "REQ-06": 3.0
+        },
+        "preference_version": 2,
+        "preference_fingerprint": "82f5d4c6efdc084e",
+        "ignored": [
+          {
+            "requirement_id": "REQ-02",
+            "reason": "a mandatory requirement can be emphasised but never de-emphasised; use a requirement change to relax it"
+          }
+        ],
+        "note": "feedback recorded but matched no PREFERRED requirement, so ranking weights are unchanged"
+      }
+    },
+    {
+      "step": "7. a mandatory CHANGE still needs explicit approval (existing mechanism unchanged)",
+      "http": 201,
+      "kind": "MANDATORY_CHANGE",
+      "status": "PENDING",
+      "effect_summary": "'Apache Iceberg experience' would change from PREFERRED to MANDATORY. 12 of 23 assessed candidates change eligibility under existing assessments; all assessments and the current proposal are invalidated on approval and candidates are reassessed against the new requirement version.",
+      "requirement_versions": [
+        1
+      ],
+      "session_state": "AWAITING_REQUIREMENT_APPROVAL"
+    },
+    {
+      "step": "8. recruiter rejects it; nothing changed",
+      "http": 200,
+      "requirement_version": 1
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+[
+  {
+    "id": "W03",
+    "category": "Machine learning platform engineering",
+    "text": "Tallgrass Inference is an Austin, Texas company that builds forecasting and ranking models for energy retailers and logistics operators. Our data scientists now outnumber our platform engineers four to one, and we are hiring an ML Platform Engineer to help close that gap. You will join the six-person platform group at our downtown Austin office, working on site three days a week with the other two flexible. We are not able to support fully remote arrangements or relocation support for this role, so we are looking for someone already living in the Austin area.\n\nThe platform group maintains the path that takes a model from a notebook to a live endpoint: training pipelines, a model registry, a Kubernetes-based serving tier and the GPU capacity underneath them. We want someone who has spent at least four years building or running machine learning infrastructure for a team or company, not as coursework, a bootcamp or personal projects, and who has done that kind of work at some point since January 2023. You will already have run Kubernetes in production, put models behind real-time inference endpoints taking live traffic, and designed and been accountable for the orchestration of a training or deployment pipeline from end to end. Most of our tooling is written in Python. Experience with Terraform or similar infrastructure as code is welcome, as is hands-on work with GPU training clusters and a record of supporting data scientists as internal customers through onboarding, documentation and office hours.",
+    "requirements": [
+      {
+        "id": "W03-R01",
+        "text": "The candidate is based in Austin, Texas.",
+        "classification": "MANDATORY",
+        "kind": "location",
+        "location": "Austin, TX",
+        "min_years": null,
+        "max_years": null,
+        "skill": null,
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R02",
+        "text": "The candidate has at least 4 years of experience building or operating machine learning platform infrastructure; coursework, bootcamps and personal projects do not count.",
+        "classification": "MANDATORY",
+        "kind": "experience",
+        "location": null,
+        "min_years": 4,
+        "max_years": null,
+        "skill": "ML platform engineering",
+        "accepted_equivalents": [
+          "MLOps",
+          "ML infrastructure"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R03",
+        "text": "The candidate has run Kubernetes in production.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Kubernetes",
+        "accepted_equivalents": [
+          "EKS",
+          "GKE",
+          "AKS",
+          "OpenShift"
+        ],
+        "production_required": true,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R04",
+        "text": "The candidate has deployed models for real-time inference serving live traffic in production.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Online model serving",
+        "accepted_equivalents": [
+          "KServe",
+          "Seldon Core",
+          "Triton Inference Server",
+          "BentoML",
+          "TorchServe"
+        ],
+        "production_required": true,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R05",
+        "text": "The candidate designed and was accountable for the orchestration of a model training or deployment pipeline end to end.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "ML pipeline orchestration",
+        "accepted_equivalents": [
+          "Kubeflow Pipelines",
+          "Argo Workflows",
+          "Airflow",
+          "Metaflow"
+        ],
+        "production_required": false,
+        "ownership_required": true,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R06",
+        "text": "The candidate has done machine learning platform work in a role that overlaps the period since January 2023.",
+        "classification": "MANDATORY",
+        "kind": "experience",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "ML platform engineering",
+        "accepted_equivalents": [
+          "MLOps",
+          "ML infrastructure"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": 2023,
+        "context": null
+      },
+      {
+        "id": "W03-R07",
+        "text": "The candidate knows Python.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Python",
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R08",
+        "text": "The candidate has used Terraform or a similar infrastructure-as-code tool.",
+        "classification": "PREFERRED",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Terraform",
+        "accepted_equivalents": [
+          "Pulumi",
+          "CloudFormation"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R09",
+        "text": "The candidate has worked hands-on with GPU training clusters.",
+        "classification": "PREFERRED",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "GPU cluster operation",
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W03-R10",
+        "text": "The candidate has supported data scientists as internal customers, for example through onboarding, documentation or office hours.",
+        "classification": "PREFERRED",
+        "kind": "work_context",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": null,
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": "supporting internal data science users of a platform"
+      }
+    ]
+  },
+  {
+    "id": "W04",
+    "category": "Payments backend engineering",
+    "text": "Grachtwerk Payments is an Amsterdam company that processes online card and bank payments for Dutch and European merchants, from checkout to settlement. We are growing the core processing team and are looking for a backend engineer to work on the services that authorise, book and reconcile every transaction. The team sits in our office near Amsterdam Centraal and works there at least three days a week; we cannot hire for fully remote work or sponsor relocation for this position, so you should already live in Amsterdam.\n\nWe would like to hear from engineers who have spent at least four years building backend systems that move money, for a payment provider, bank, marketplace or fintech; internships, coursework and personal projects do not count towards that, and some of your payments work should fall in 2024 or later. Our services are written in Java and Kotlin on PostgreSQL, and you will already have shipped production services in one of them. You will have implemented integrations with payment providers or schemes yourself, such as card acquirers, SEPA or iDEAL, and you will have owned the design of a ledger, settlement or reconciliation service, meaning you made the decisions about idempotency, double-entry bookkeeping or matching against external files. Event streaming with Kafka is helpful, as is experience in a PCI DSS environment and carrying the pager for payment flows.",
+    "requirements": [
+      {
+        "id": "W04-R01",
+        "text": "The candidate is based in Amsterdam, Netherlands.",
+        "classification": "MANDATORY",
+        "kind": "location",
+        "location": "Amsterdam, Netherlands",
+        "min_years": null,
+        "max_years": null,
+        "skill": null,
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R02",
+        "text": "The candidate has at least 4 years of experience building backend systems for payments or financial transaction processing; internships, coursework and personal projects do not count.",
+        "classification": "MANDATORY",
+        "kind": "experience",
+        "location": null,
+        "min_years": 4,
+        "max_years": null,
+        "skill": "Payments backend engineering",
+        "accepted_equivalents": [
+          "payment processing",
+          "card processing"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R03",
+        "text": "The candidate has shipped production backend services in Java or Kotlin.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Java",
+        "accepted_equivalents": [
+          "Kotlin"
+        ],
+        "production_required": true,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R04",
+        "text": "The candidate has implemented integrations with payment providers or payment schemes, such as card acquirers, SEPA or iDEAL.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Payment provider integration",
+        "accepted_equivalents": [
+          "PSP integration",
+          "card acquiring",
+          "SEPA",
+          "iDEAL"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R05",
+        "text": "The candidate owned the design of a ledger, settlement or reconciliation service.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Ledger and reconciliation design",
+        "accepted_equivalents": [
+          "double-entry ledger",
+          "settlement service"
+        ],
+        "production_required": false,
+        "ownership_required": true,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R06",
+        "text": "The candidate knows PostgreSQL.",
+        "classification": "MANDATORY",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "PostgreSQL",
+        "accepted_equivalents": [
+          "Aurora PostgreSQL"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R07",
+        "text": "The candidate has done payments backend work in a role that overlaps the period since 2024.",
+        "classification": "MANDATORY",
+        "kind": "experience",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Payments backend engineering",
+        "accepted_equivalents": [
+          "payment processing",
+          "card processing"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": 2024,
+        "context": null
+      },
+      {
+        "id": "W04-R08",
+        "text": "The candidate has used Kafka for event streaming.",
+        "classification": "PREFERRED",
+        "kind": "skill",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": "Kafka",
+        "accepted_equivalents": [
+          "Redpanda"
+        ],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": null
+      },
+      {
+        "id": "W04-R09",
+        "text": "The candidate has worked in a PCI DSS compliant environment.",
+        "classification": "PREFERRED",
+        "kind": "work_context",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": null,
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": "PCI DSS compliant payment environment"
+      },
+      {
+        "id": "W04-R10",
+        "text": "The candidate has been on call for payment flows and handled production incidents.",
+        "classification": "PREFERRED",
+        "kind": "work_context",
+        "location": null,
+        "min_years": null,
+        "max_years": null,
+        "skill": null,
+        "accepted_equivalents": [],
+        "production_required": false,
+        "ownership_required": false,
+        "since": null,
+        "context": "on-call incident response for payment systems"
+      }
+    ]
+  }
+]

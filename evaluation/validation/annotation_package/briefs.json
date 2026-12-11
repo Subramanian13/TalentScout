@@ -1,0 +1,1381 @@
+[
+ {
+  "id": "V01",
+  "category": "Mobile engineering",
+  "text": "Harbourfront Ledger, a Toronto fintech with a consumer money-management app, is hiring a Senior iOS Engineer to join our mobile guild. You will work from our Toronto office three days a week alongside designers, backend engineers and a product manager, shipping features to a few hundred thousand users. We are looking for someone with at least five years of professional iOS development (bootcamp work, coursework and personal apps do not count) who has shipped Swift apps to the App Store and has used SwiftUI in production since 2021. You should be comfortable reading Objective-C in our older modules, and you will own our release pipeline, so hands-on experience running Fastlane or similar CI for app releases matters. Experience with The Composable Architecture, VoiceOver and Dynamic Type support, or even a visionOS experiment would be a bonus. We value people who write tests and explain their decisions clearly.",
+  "requirements": [
+   {
+    "id": "V01-R01",
+    "text": "The candidate is based in Toronto, or is already living in the Toronto area and can work from the office.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Toronto",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R02",
+    "text": "At least five years of professional iOS development; bootcamp work, coursework and personal apps do not count.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 5,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R03",
+    "text": "Has shipped Swift apps to the App Store as part of paid work.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Swift",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R04",
+    "text": "Has used SwiftUI in a production app at any time since 2021.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "SwiftUI",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": "2021",
+    "context": null
+   },
+   {
+    "id": "V01-R05",
+    "text": "Familiar enough with Objective-C to read and make small changes in legacy modules.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Objective-C",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R06",
+    "text": "Has personally owned an app release pipeline, including builds, signing and store submission.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Fastlane",
+    "accepted_equivalents": [
+     "Bitrise",
+     "Xcode Cloud",
+     "GitHub Actions release workflows"
+    ],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R07",
+    "text": "Has worked in a cross-functional product team with designers and backend engineers on a consumer-facing app.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "cross-functional consumer product team"
+   },
+   {
+    "id": "V01-R08",
+    "text": "Experience with The Composable Architecture (TCA) in a real app.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "The Composable Architecture",
+    "accepted_equivalents": [
+     "TCA",
+     "swift-composable-architecture"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R09",
+    "text": "Has implemented VoiceOver and Dynamic Type support in an app.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "iOS accessibility",
+    "accepted_equivalents": [
+     "VoiceOver",
+     "Dynamic Type"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V01-R10",
+    "text": "Has built something for visionOS, even as an experiment.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "visionOS",
+    "accepted_equivalents": [
+     "Apple Vision Pro development"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V02",
+  "category": "Application security",
+  "text": "Emerald Quay Payments in Dublin is looking for an Application Security Engineer to embed with our product engineering squads. The role is based in Dublin with a hybrid pattern. You will run threat modelling sessions for new services, tune and triage SAST and DAST in our pipelines, and personally lead secure code reviews on payment-critical changes. We need at least four years in application security specifically; general software development or IT support will not count towards that. You should have designed or audited cloud IAM (AWS, Azure or GCP) in the last few years, and know the OWASP Top 10 and ASVS well enough to coach developers. Working inside a regulated environment is helpful. Bonus points for supply-chain security work such as SLSA provenance or sigstore signing, and for a recognised hands-on certificate such as OSCP or GWAPT, though lab-only practice is not a substitute for real engagements.",
+  "requirements": [
+   {
+    "id": "V02-R01",
+    "text": "The candidate is based in Dublin or the surrounding commuter area.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Dublin",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R02",
+    "text": "At least four years working in application security specifically; general development or IT support does not count.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 4,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R03",
+    "text": "Has run threat modelling sessions for real systems.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Threat modelling",
+    "accepted_equivalents": [
+     "STRIDE",
+     "PASTA",
+     "attack tree analysis"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R04",
+    "text": "Has operated SAST and DAST tooling in delivery pipelines and triaged the findings.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "SAST/DAST",
+    "accepted_equivalents": [
+     "Semgrep",
+     "CodeQL",
+     "Burp Suite",
+     "OWASP ZAP",
+     "Checkmarx"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R05",
+    "text": "Has personally led secure code reviews on production code.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Secure code review",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R06",
+    "text": "Has designed or audited cloud IAM policies on AWS, Azure or GCP since 2022.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Cloud IAM",
+    "accepted_equivalents": [
+     "AWS IAM",
+     "Azure Entra ID RBAC",
+     "GCP IAM"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": "2022",
+    "context": null
+   },
+   {
+    "id": "V02-R07",
+    "text": "Is familiar with the OWASP Top 10 and ASVS.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "OWASP Top 10",
+    "accepted_equivalents": [
+     "OWASP ASVS"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R08",
+    "text": "Has worked embedded with product engineering teams rather than only in a central audit function.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "embedded with product engineering squads"
+   },
+   {
+    "id": "V02-R09",
+    "text": "Has used SLSA provenance or sigstore signing to secure a build pipeline.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "sigstore",
+    "accepted_equivalents": [
+     "SLSA",
+     "cosign"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V02-R10",
+    "text": "Holds a hands-on security certification such as OSCP or GWAPT earned through real engagements; lab-only practice does not count.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Offensive security certification",
+    "accepted_equivalents": [
+     "OSCP",
+     "GWAPT"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V03",
+  "category": "Embedded firmware engineer",
+  "text": "We are a Munich-based maker of battery-powered industrial sensors and we are looking for an embedded firmware engineer to join our six-person firmware group at our Schwabing office. You will write C for Cortex-M targets, run our products on Zephyr (FreeRTOS or a comparable RTOS is fine if you have shipped with it recently) and take new boards from first power-on to a stable release. We expect at least four years of hands-on firmware work, and you should have personally owned a board bring-up, not just assisted with one. Our devices run for years on a coin cell, so you will profile and cut current draw. Firmware must have reached customers; prototypes, coursework and hobby projects do not count here. A working familiarity with oscilloscopes or logic analyzers helps, and so does exposure to MCUboot-style updates or embedded Rust. Hybrid, with the team on site most days.",
+  "requirements": [
+   {
+    "id": "V03-R01",
+    "text": "The candidate lives in Munich or can work on site in Munich.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Munich",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V03-R02",
+    "text": "The candidate has at least 4 years of professional embedded firmware development specifically.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 4,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V03-R03",
+    "text": "The candidate has written C for microcontroller targets in production firmware.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "C",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V03-R04",
+    "text": "The candidate has shipped firmware on Zephyr or a comparable RTOS such as FreeRTOS, with that work happening in 2022 or later.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Zephyr",
+    "accepted_equivalents": [
+     "FreeRTOS",
+     "ThreadX",
+     "Azure RTOS",
+     "embOS"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": "2022",
+    "context": null
+   },
+   {
+    "id": "V03-R05",
+    "text": "The candidate personally brought up at least one new board from first power-on (clocks, memory, peripherals), not merely assisting others.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "board bring-up",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V03-R06",
+    "text": "The candidate has measured and reduced current consumption of a battery-powered device.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "low-power optimization",
+    "accepted_equivalents": [
+     "power profiling",
+     "sleep-mode tuning"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V03-R07",
+    "text": "The firmware the candidate worked on was released in a product used by customers; prototypes, coursework and personal projects do not count.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "firmware in a commercially shipped product"
+   },
+   {
+    "id": "V03-R08",
+    "text": "The candidate is familiar with using an oscilloscope or logic analyzer to debug hardware signals.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "oscilloscope or logic analyzer",
+    "accepted_equivalents": [
+     "logic analyser",
+     "Saleae",
+     "scope"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V03-R09",
+    "text": "The candidate has worked with embedded Rust, for example the Embassy framework, since 2023.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Embassy embedded Rust",
+    "accepted_equivalents": [
+     "embedded Rust",
+     "RTIC"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": "2023",
+    "context": null
+   },
+   {
+    "id": "V03-R10",
+    "text": "The candidate has implemented secure bootloader or OTA update flows such as MCUboot.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "MCUboot",
+    "accepted_equivalents": [
+     "secure bootloader",
+     "OTA firmware update"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V04",
+  "category": "Healthcare interoperability engineer",
+  "text": "Our Boston health system is hiring an interoperability engineer to sit between clinical applications and the integration team. Day to day you will build and maintain interfaces in our integration engine (we run Mirth Connect, though Rhapsody, Cloverleaf or Iris experience transfers), translate ADT, orders and results feeds, and publish FHIR R4 resources for downstream apps. We need three or more years working with HL7 v2 specifically, and you should have owned clinical data mappings from source to target end to end. The work touches live patient data under HIPAA, so sandbox-only exposure, courses and certifications alone will not be enough. Knowing LOINC, SNOMED CT and ICD-10 at a working level is expected. We would love someone who has used FHIR Bulk Data exports since the 2022 rules or has tried Medplum. The role is on site in Boston three days a week.",
+  "requirements": [
+   {
+    "id": "V04-R01",
+    "text": "The candidate lives in the Boston area or can work on site in Boston.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Boston",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V04-R02",
+    "text": "The candidate has at least 3 years of experience working with HL7 v2 messaging specifically.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 3,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V04-R03",
+    "text": "The candidate has built or consumed FHIR R4 resources in a production setting.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "FHIR R4",
+    "accepted_equivalents": [
+     "FHIR",
+     "HL7 FHIR"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V04-R04",
+    "text": "The candidate has built interfaces in an integration engine such as Mirth Connect, Rhapsody, Cloverleaf or Iris.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Mirth Connect",
+    "accepted_equivalents": [
+     "Rhapsody",
+     "Cloverleaf",
+     "InterSystems Iris",
+     "Corepoint",
+     "HealthShare"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V04-R05",
+    "text": "The candidate personally designed and owned clinical data mappings from source to target systems.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "clinical data mapping",
+    "accepted_equivalents": [
+     "interface mapping",
+     "HL7 to FHIR mapping"
+    ],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V04-R06",
+    "text": "The candidate has a working familiarity with clinical code systems such as LOINC, SNOMED CT or ICD-10.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "clinical terminologies",
+    "accepted_equivalents": [
+     "LOINC",
+     "SNOMED CT",
+     "ICD-10"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V04-R07",
+    "text": "The candidate has worked with live patient data in a hospital or health system under HIPAA; sandbox-only use, courses and certifications do not count.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "live patient data in a hospital or health system"
+   },
+   {
+    "id": "V04-R08",
+    "text": "The candidate has used the FHIR Bulk Data export API, with that work happening in 2022 or later.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "FHIR Bulk Data",
+    "accepted_equivalents": [
+     "$export",
+     "Bulk FHIR"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": "2022",
+    "context": null
+   },
+   {
+    "id": "V04-R09",
+    "text": "The candidate has used Medplum or a comparable newer FHIR platform.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Medplum",
+    "accepted_equivalents": [
+     "Aidbox",
+     "Google Cloud Healthcare API",
+     "Azure Health Data Services"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V05",
+  "category": "Frontend design-systems engineering",
+  "text": "Northlight Commerce, a growing marketplace platform, is hiring a Frontend Design-Systems Engineer for our Amsterdam office. You will look after Atlas, the React component library that around a dozen product teams build on, so we are looking for someone who has done this before: at least four years of hands-on work on component libraries or design systems, not coursework, bootcamp builds or side projects. Strong TypeScript and React in production are expected, along with working knowledge of design tokens, with recent practice since 2022. You will personally own accessibility for the library, including audits against WCAG and the resulting fixes, and you should be comfortable in an internal platform team that serves several product squads. Some familiarity with Storybook or a comparable component workshop is enough; we will teach the rest. Bonus points for Web Components with Lit, and for visual regression testing. The team works from Amsterdam at least three days a week, so please be based locally.",
+  "requirements": [
+   {
+    "id": "V05-R01",
+    "text": "The candidate is based in Amsterdam or the surrounding area.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Amsterdam",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R02",
+    "text": "At least four years of hands-on work building or maintaining component libraries or design systems; coursework, bootcamp projects and personal side projects do not count.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 4,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R03",
+    "text": "Uses TypeScript in production frontend work.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "TypeScript",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R04",
+    "text": "Uses React in production.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "React",
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R05",
+    "text": "Has personally owned accessibility for a UI library, including WCAG audits and remediation.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Accessibility (WCAG)",
+    "accepted_equivalents": [
+     "WCAG audits",
+     "a11y"
+    ],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R06",
+    "text": "Has working familiarity with Storybook or a comparable component workshop tool.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Storybook",
+    "accepted_equivalents": [
+     "Histoire",
+     "Ladle",
+     "Styleguidist",
+     "component playground"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R07",
+    "text": "Has worked in an internal platform team whose library is consumed by several product teams.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "internal platform team serving multiple product teams"
+   },
+   {
+    "id": "V05-R08",
+    "text": "Has worked with design tokens (for example Style Dictionary or Tokens Studio) since 2022.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Design tokens",
+    "accepted_equivalents": [
+     "Style Dictionary",
+     "Tokens Studio",
+     "W3C design tokens"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": "2022",
+    "context": null
+   },
+   {
+    "id": "V05-R09",
+    "text": "Has built components with Web Components using Lit.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Lit",
+    "accepted_equivalents": [
+     "Web Components",
+     "Stencil"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V05-R10",
+    "text": "Has set up visual regression testing for a component library, for instance with Chromatic or Playwright snapshots.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Visual regression testing",
+    "accepted_equivalents": [
+     "Chromatic",
+     "Percy",
+     "Playwright screenshots"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V06",
+  "category": "Bioinformatics pipeline engineering",
+  "text": "Helix Reach Genomics, on the Cambridge (UK) biotech campus, needs a Bioinformatics Pipeline Engineer to keep our sequencing service moving. We process hundreds of whole-genome samples a week, and you will build and maintain the workflow layer behind them. We need at least three years working specifically on whole-genome sequencing pipelines in production; exploratory analysis, notebooks, or hand-run shell scripts without a workflow engine do not count. Day to day you will write Nextflow or Snakemake workflows, wire up variant calling with tools such as GATK or DeepVariant, and package everything in containers (basic familiarity with Docker or Singularity is fine). You will personally own the cloud batch setup, for example AWS Batch queues, instance choices and cost. Experience supporting a high-throughput sequencing service is important. Nice to have: nf-core and Seqera Platform work since 2022, and long-read workflows. The role is based on site in Cambridge, hybrid, three days a week.",
+  "requirements": [
+   {
+    "id": "V06-R01",
+    "text": "The candidate is based in Cambridge, UK, or nearby, and can work on site three days a week.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Cambridge, UK",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V06-R02",
+    "text": "At least three years working specifically on whole-genome sequencing pipelines in production; exploratory analysis and hand-run scripts without a workflow engine do not count.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 3,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V06-R03",
+    "text": "Writes production workflows in Nextflow or Snakemake.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Nextflow",
+    "accepted_equivalents": [
+     "Snakemake"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V06-R04",
+    "text": "Has personally owned cloud batch compute setup, such as queues, instance selection and cost.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "AWS Batch",
+    "accepted_equivalents": [
+     "Google Cloud Batch",
+     "Azure Batch",
+     "cloud batch compute"
+    ],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V06-R05",
+    "text": "Has basic familiarity with containers such as Docker or Singularity.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Docker",
+    "accepted_equivalents": [
+     "Singularity",
+     "Apptainer",
+     "Podman"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V06-R06",
+    "text": "Has run germline variant calling with GATK or DeepVariant in production.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Variant calling",
+    "accepted_equivalents": [
+     "GATK",
+     "DeepVariant",
+     "HaplotypeCaller"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V06-R07",
+    "text": "Has supported a high-throughput sequencing service processing many samples per week.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "high-throughput sequencing service"
+   },
+   {
+    "id": "V06-R08",
+    "text": "Has worked with nf-core modules or Seqera Platform since 2022.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "nf-core / Seqera Platform",
+    "accepted_equivalents": [
+     "nf-core",
+     "Seqera Platform",
+     "Wave containers",
+     "Tower"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": "2022",
+    "context": null
+   },
+   {
+    "id": "V06-R09",
+    "text": "Has built long-read (ONT or PacBio) analysis workflows.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Long-read workflows",
+    "accepted_equivalents": [
+     "ONT",
+     "Oxford Nanopore",
+     "PacBio"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V07",
+  "category": "Quantitative risk development",
+  "text": "Our Singapore trading-technology group is hiring a quantitative risk developer to work on the Monte Carlo and market-risk engines that price and stress our rates and credit books. You will write performance-critical C++ (17 or newer) and the Python tooling around it, and you will be expected to personally own the speed of the simulation core: profiling, vectorisation, memory layout, the lot. We want at least three years of market-risk work specifically (VaR, expected shortfall, FRTB-style stress), inside a bank or trading firm rather than in academia or side projects. Python familiarity is enough, but the C++ must have shipped to production. Anything touching GPUs, or differentiable models in JAX or Julia, is a bonus. The role is office-based in Singapore, with a hybrid pattern after probation.",
+  "requirements": [
+   {
+    "id": "V07-R01",
+    "text": "The candidate is based in Singapore or can work from the Singapore office.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Singapore",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R02",
+    "text": "At least six years of professional software development.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 6,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R03",
+    "text": "Has written C++17 or newer in production systems since 2021.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "C++",
+    "accepted_equivalents": [
+     "C++17",
+     "C++20",
+     "modern C++"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": "2021",
+    "context": null
+   },
+   {
+    "id": "V07-R04",
+    "text": "Is familiar with Python for tooling and analysis.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Python",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R05",
+    "text": "Has run Monte Carlo simulation in a live production risk or pricing system.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "Monte Carlo simulation",
+    "accepted_equivalents": [
+     "stochastic simulation",
+     "path simulation"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R06",
+    "text": "Has personally owned performance optimisation of a pricing or risk engine, such as profiling and vectorisation.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "numerical performance optimisation",
+    "accepted_equivalents": [
+     "profiling and vectorisation",
+     "SIMD optimisation"
+    ],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R07",
+    "text": "Has worked in a risk or trading technology team at a bank or trading firm; academic work and personal projects do not count.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "risk or trading technology team at a bank or trading firm"
+   },
+   {
+    "id": "V07-R08",
+    "text": "At least three years of market-risk work specifically, such as VaR, expected shortfall or FRTB stress.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 3,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R09",
+    "text": "Has used GPU computing such as CUDA for numerical workloads.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "GPU computing",
+    "accepted_equivalents": [
+     "CUDA",
+     "OpenCL"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V07-R10",
+    "text": "Has built differentiable risk models in JAX or Julia since 2023.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "JAX or Julia",
+    "accepted_equivalents": [
+     "Julia",
+     "JAX"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": "2023",
+    "context": null
+   }
+  ]
+ },
+ {
+  "id": "V08",
+  "category": "ERP integration engineering",
+  "text": "We are a Chicago-based distribution group in the middle of a multi-plant move to SAP S/4HANA, and we need an integration engineer to own the interfaces that connect it to everything else. Day to day that means building and supporting OData services, IDoc and BAPI flows, and the middleware that routes them. You should have at least five years of SAP integration work specifically, with S/4HANA experience dating from 2019 or later, and you must have taken interfaces live in a production landscape; sandbox and training-system builds do not count. A working grasp of IDocs and BAPIs is the baseline, while the OData and middleware work should be your own. ABAP, event-driven designs with SAP Event Mesh, and plant rollout experience are all welcome. This role is hybrid from our Chicago office.",
+  "requirements": [
+   {
+    "id": "V08-R01",
+    "text": "The candidate is based in the Chicago area and can work hybrid from the Chicago office.",
+    "classification": "MANDATORY",
+    "kind": "location",
+    "location": "Chicago",
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V08-R02",
+    "text": "At least five years of SAP integration work specifically.",
+    "classification": "MANDATORY",
+    "kind": "experience",
+    "location": null,
+    "min_years": 5,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V08-R03",
+    "text": "Has worked with SAP S/4HANA in production since 2019.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "SAP S/4HANA",
+    "accepted_equivalents": [
+     "S/4",
+     "SAP S4HANA"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": "2019",
+    "context": null
+   },
+   {
+    "id": "V08-R04",
+    "text": "Has personally built and owned OData services on SAP.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "OData services",
+    "accepted_equivalents": [
+     "SAP Gateway",
+     "SEGW",
+     "SAP API services"
+    ],
+    "production_required": true,
+    "ownership_required": true,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V08-R05",
+    "text": "Understands IDoc or BAPI interfaces at a working level.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "IDoc or BAPI",
+    "accepted_equivalents": [
+     "IDoc",
+     "BAPI",
+     "RFC"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V08-R06",
+    "text": "Has run integration flows on middleware such as SAP Integration Suite, MuleSoft or Boomi.",
+    "classification": "MANDATORY",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "integration middleware",
+    "accepted_equivalents": [
+     "SAP CPI",
+     "SAP Cloud Integration",
+     "SAP PI/PO",
+     "MuleSoft",
+     "Boomi"
+    ],
+    "production_required": true,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V08-R07",
+    "text": "Has taken at least one interface live in a production SAP landscape; sandbox, demo and training systems do not count.",
+    "classification": "MANDATORY",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "live production SAP landscape"
+   },
+   {
+    "id": "V08-R08",
+    "text": "Has used SAP Event Mesh or similar event-driven messaging with SAP since 2022.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "SAP Event Mesh",
+    "accepted_equivalents": [
+     "SAP Advanced Event Mesh",
+     "event-driven integration with SAP"
+    ],
+    "production_required": false,
+    "ownership_required": false,
+    "since": "2022",
+    "context": null
+   },
+   {
+    "id": "V08-R09",
+    "text": "Has written ABAP.",
+    "classification": "PREFERRED",
+    "kind": "skill",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": "ABAP",
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": null
+   },
+   {
+    "id": "V08-R10",
+    "text": "Has supported interface cut-over during a multi-plant ERP rollout.",
+    "classification": "PREFERRED",
+    "kind": "work_context",
+    "location": null,
+    "min_years": null,
+    "max_years": null,
+    "skill": null,
+    "accepted_equivalents": [],
+    "production_required": false,
+    "ownership_required": false,
+    "since": null,
+    "context": "multi-plant ERP rollout"
+   }
+  ]
+ }
+]

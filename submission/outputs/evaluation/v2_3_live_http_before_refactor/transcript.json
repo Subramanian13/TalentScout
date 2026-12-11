@@ -1,0 +1,413 @@
+{
+  "title": "Slice 7.4 LIVE V2.3 validation over HTTP; simulated recruiter responses are labelled",
+  "model": "from .env",
+  "result": "done",
+  "steps": [
+    {
+      "step": "run1: create session",
+      "session_id": "ses_8a109a02e22c487f91dcab77b35a197e"
+    },
+    {
+      "step": "run1: start LIVE execution",
+      "http": 202,
+      "mode": "live"
+    },
+    {
+      "step": "run1: execution finished",
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "status": "SUCCEEDED",
+      "steps": 2,
+      "stop_reason": "SUFFICIENT_QUALIFIED",
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 27,
+        "input_tokens": 15301,
+        "output_tokens": 2989,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.00980325,
+        "verification_candidates": 5,
+        "verification_accepted": 0,
+        "active_seconds": 47.909
+      },
+      "wall_seconds": 48.4
+    },
+    {
+      "step": "run1: agent trace",
+      "steps": [
+        {
+          "action": "interpret_brief",
+          "source": "live_model"
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "produce_shortlist",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "produce_shortlist",
+          "source": null
+        }
+      ],
+      "assessment_config": {
+        "algorithm_version": "assessment-v2.3",
+        "config_fingerprint": "9f9602e5c462dcb8",
+        "engine": "v2",
+        "evidence_policy": "evidence-policy-v2.3",
+        "mode": "semantic",
+        "model_id": "gpt-5-mini",
+        "prompt_version": "candidate-evidence-v2.3",
+        "qualification_verification": {
+          "config": {
+            "max_candidates": 5,
+            "max_cost_usd": 0.1,
+            "max_history_chars": 7000,
+            "max_input_tokens": 60000,
+            "max_model_calls": 12,
+            "max_output_tokens": 12000,
+            "max_seconds": 90.0,
+            "max_unresolved": 3
+          },
+          "enabled": true
+        }
+      },
+      "assessment_stats": {
+        "cache_hits": 0,
+        "candidates": 20,
+        "escalated_requirements": 20,
+        "model_calls": 25,
+        "model_failures": [
+          "MODEL_MET_EXPLICIT_NON_PRODUCTION"
+        ],
+        "model_resolved": 18
+      },
+      "verification": {
+        "accepted": 0,
+        "candidates": 5,
+        "enabled": true,
+        "model_calls": 5,
+        "rejected": 1
+      },
+      "verification_records": [
+        {
+          "profile_id": "P075",
+          "unresolved": [
+            "REQ-05"
+          ],
+          "proposed": [
+            "REQ-05"
+          ],
+          "accepted": [],
+          "rejected": {
+            "REQ-05": "MODEL_MET_EXPLICIT_NON_PRODUCTION"
+          },
+          "skipped": ""
+        },
+        {
+          "profile_id": "P187",
+          "unresolved": [
+            "REQ-01"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": ""
+        },
+        {
+          "profile_id": "P064",
+          "unresolved": [
+            "REQ-04"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": ""
+        },
+        {
+          "profile_id": "P059",
+          "unresolved": [
+            "REQ-01"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": ""
+        },
+        {
+          "profile_id": "P066",
+          "unresolved": [
+            "REQ-01"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": ""
+        }
+      ]
+    },
+    {
+      "step": "run1: proposal",
+      "qualified": [
+        "P057",
+        "P069",
+        "P063",
+        "P065",
+        "P074"
+      ],
+      "provisional": [
+        "P066",
+        "P187",
+        "P059",
+        "P075",
+        "P151",
+        "P064",
+        "P067",
+        "P076"
+      ],
+      "qualified_all_mandatory_met": true,
+      "provisional_have_unknown_mandatory": true
+    },
+    {
+      "step": "run1: session isolation",
+      "other_recruiter_http": 404
+    },
+    {
+      "step": "run1: explicit approval (SIMULATED recruiter) and idempotent retry",
+      "http": 200,
+      "save_status": "SAVED",
+      "shortlist_id": "shl_68c7607accbb4eaa83835c2293ddb94e",
+      "retry_http": 200,
+      "retry_same_shortlist": true
+    },
+    {
+      "step": "run1: persisted shortlist",
+      "shortlists": 1,
+      "candidates": [
+        "P057",
+        "P069",
+        "P063",
+        "P065",
+        "P074"
+      ],
+      "saved_via": "mcp"
+    },
+    {
+      "step": "run2-budget: create session",
+      "session_id": "ses_c8b7a68ac4ff4d7383275aebd35cb915"
+    },
+    {
+      "step": "run2-budget: start LIVE execution",
+      "http": 202,
+      "mode": "live"
+    },
+    {
+      "step": "run2-budget: execution finished",
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "status": "SUCCEEDED",
+      "steps": 4,
+      "stop_reason": "MAX_ASSESSMENTS",
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 40,
+        "model_calls": 2,
+        "input_tokens": 516,
+        "output_tokens": 452,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.001033,
+        "verification_candidates": 5,
+        "verification_accepted": 0,
+        "active_seconds": 6.078
+      },
+      "wall_seconds": 6.4
+    },
+    {
+      "step": "run2-budget: agent trace",
+      "steps": [
+        {
+          "action": "interpret_brief",
+          "source": "live_model"
+        },
+        {
+          "action": "search_semantic",
+          "source": "live_model"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_work_context",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "search_hybrid",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "search_candidates",
+          "source": null
+        },
+        {
+          "action": "assess_new_candidates",
+          "source": null
+        },
+        {
+          "action": "observe",
+          "source": null
+        },
+        {
+          "action": "produce_shortlist",
+          "source": "deterministic_fallback"
+        },
+        {
+          "action": "produce_shortlist",
+          "source": null
+        }
+      ],
+      "assessment_config": {
+        "algorithm_version": "assessment-v2.3",
+        "config_fingerprint": "9f9602e5c462dcb8",
+        "engine": "v2",
+        "evidence_policy": "evidence-policy-v2.3",
+        "mode": "semantic",
+        "model_id": "gpt-5-mini",
+        "prompt_version": "candidate-evidence-v2.3",
+        "qualification_verification": {
+          "config": {
+            "max_candidates": 5,
+            "max_cost_usd": 0.1,
+            "max_history_chars": 7000,
+            "max_input_tokens": 60000,
+            "max_model_calls": 12,
+            "max_output_tokens": 12000,
+            "max_seconds": 90.0,
+            "max_unresolved": 3
+          },
+          "enabled": true
+        }
+      },
+      "assessment_stats": {
+        "cache_hits": 0,
+        "candidates": 20,
+        "escalated_requirements": 20,
+        "model_calls": 0,
+        "model_failures": [
+          "MODEL_BUDGET_EXHAUSTED"
+        ],
+        "model_resolved": 0
+      },
+      "verification": {
+        "accepted": 0,
+        "candidates": 5,
+        "enabled": true,
+        "model_calls": 0,
+        "rejected": 0
+      },
+      "verification_records": [
+        {
+          "profile_id": "P133",
+          "unresolved": [
+            "REQ-05"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": "VERIFICATION_BUDGET_EXHAUSTED"
+        },
+        {
+          "profile_id": "P057",
+          "unresolved": [
+            "REQ-05"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": "VERIFICATION_BUDGET_EXHAUSTED"
+        },
+        {
+          "profile_id": "P065",
+          "unresolved": [
+            "REQ-05"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": "VERIFICATION_BUDGET_EXHAUSTED"
+        },
+        {
+          "profile_id": "P069",
+          "unresolved": [
+            "REQ-05"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": "VERIFICATION_BUDGET_EXHAUSTED"
+        },
+        {
+          "profile_id": "P063",
+          "unresolved": [
+            "REQ-05"
+          ],
+          "proposed": [],
+          "accepted": [],
+          "rejected": {},
+          "skipped": "VERIFICATION_BUDGET_EXHAUSTED"
+        }
+      ]
+    },
+    {
+      "step": "run2-budget: enforcement",
+      "model_calls": 2,
+      "limit": 2,
+      "within_limit": true,
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "stop_reason": "MAX_ASSESSMENTS"
+    },
+    {
+      "step": "total provider spend (reported usage)",
+      "usd": 0.01084,
+      "cap_usd": 0.05,
+      "within_cap": true
+    }
+  ]
+}

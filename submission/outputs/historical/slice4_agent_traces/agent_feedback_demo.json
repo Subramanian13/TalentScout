@@ -1,0 +1,1927 @@
+{
+  "session_id": "462f9b2a316142d29e76696680e5d39c",
+  "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+  "brief_text": "Must have production RabbitMQ and Azure ownership.",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "RabbitMQ production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "RabbitMQ",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null
+    },
+    {
+      "id": "REQ-02",
+      "text": "Azure production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Azure",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null
+    }
+  ],
+  "requirement_version": 1,
+  "unresolved_requirements": [],
+  "clarification_questions": [],
+  "clarification_responses": {},
+  "feedback": [
+    "Prioritize stronger production ownership"
+  ],
+  "current_action": {
+    "type": "produce_shortlist",
+    "rationale": "Stop at execution limit: MAX_SEARCH_CALLS.",
+    "query": null,
+    "candidate_ids": [],
+    "proposed_change": null,
+    "source": "deterministic_fallback"
+  },
+  "strategy_history": [
+    {
+      "strategy": "exact",
+      "query_fingerprint": "a85b2455af9ec03e03cccb9f95763c15560df87eb0900acc0ef6141d1fe113a7",
+      "retrieved": 20,
+      "new": 20,
+      "latency_ms": 37.921249866485596
+    },
+    {
+      "strategy": "work_context",
+      "query_fingerprint": "353686c9bb9ac7dcd2fd251bd4236aa3cd34e60b2f2423f019ce657478bef544",
+      "retrieved": 20,
+      "new": 1,
+      "latency_ms": 8.88716708868742
+    }
+  ],
+  "fingerprints": [
+    "a85b2455af9ec03e03cccb9f95763c15560df87eb0900acc0ef6141d1fe113a7",
+    "353686c9bb9ac7dcd2fd251bd4236aa3cd34e60b2f2423f019ce657478bef544"
+  ],
+  "retrieved_ids": [
+    "P076",
+    "P190",
+    "P205",
+    "P094",
+    "P200",
+    "P046",
+    "P075",
+    "P070",
+    "P022",
+    "P028",
+    "P040",
+    "P052",
+    "P010",
+    "P244",
+    "P064",
+    "P004",
+    "P140",
+    "P145",
+    "P115",
+    "P106",
+    "P118"
+  ],
+  "pending_ids": [],
+  "assessed_ids": [
+    "P076",
+    "P190",
+    "P205",
+    "P094",
+    "P200",
+    "P046",
+    "P075",
+    "P070",
+    "P022",
+    "P028",
+    "P040",
+    "P052",
+    "P010",
+    "P244",
+    "P064",
+    "P004",
+    "P140",
+    "P145",
+    "P115",
+    "P106",
+    "P118"
+  ],
+  "assessments": {
+    "P076": {
+      "assessment": {
+        "profile_id": "P076",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2911001475652059,
+        "REQ-02": 0.2984615882237753
+      },
+      "flags": {
+        "REQ-01": [
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-02": [
+          "PILOT_OR_UNDEPLOYED"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P190": {
+      "assessment": {
+        "profile_id": "P190",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27922890027364095,
+        "REQ-02": 0.2780409892400106
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P205": {
+      "assessment": {
+        "profile_id": "P205",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.34173306783040364,
+        "REQ-02": 0.3044968557357788
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P094": {
+      "assessment": {
+        "profile_id": "P094",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.4049893315633138,
+        "REQ-02": 0.39761358578999834
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P200": {
+      "assessment": {
+        "profile_id": "P200",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.36068441390991207,
+        "REQ-02": 0.38743031501770026
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P046": {
+      "assessment": {
+        "profile_id": "P046",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2751420720418294,
+        "REQ-02": 0.2815459140141805
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P075": {
+      "assessment": {
+        "profile_id": "P075",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.3426033778985341,
+        "REQ-02": 0.33873976667722067
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE",
+          "PILOT_OR_UNDEPLOYED"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE",
+          "PILOT_OR_UNDEPLOYED"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P070": {
+      "assessment": {
+        "profile_id": "P070",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.4303980422019959,
+        "REQ-02": 0.4288904762268067
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P022": {
+      "assessment": {
+        "profile_id": "P022",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.41619302590688073,
+        "REQ-02": 0.39831015904744466
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P028": {
+      "assessment": {
+        "profile_id": "P028",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.25553493857383724,
+        "REQ-02": 0.27789035320281985
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 0.0,
+      "failures": []
+    },
+    "P040": {
+      "assessment": {
+        "profile_id": "P040",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2559713912010193,
+        "REQ-02": 0.29000097036361694
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 366.37058295309544,
+      "failures": []
+    },
+    "P052": {
+      "assessment": {
+        "profile_id": "P052",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.30427019119262694,
+        "REQ-02": 0.2980677223205566
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 427.90541611611843,
+      "failures": []
+    },
+    "P010": {
+      "assessment": {
+        "profile_id": "P010",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.41619302590688073,
+        "REQ-02": 0.39831015904744466
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 56.07258388772607,
+      "failures": []
+    },
+    "P244": {
+      "assessment": {
+        "profile_id": "P244",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.23138584136962892,
+        "REQ-02": 0.2327450704574585
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 141.95879083126783,
+      "failures": []
+    },
+    "P064": {
+      "assessment": {
+        "profile_id": "P064",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.43278458595275887,
+        "REQ-02": 0.43339998483657843
+      },
+      "flags": {
+        "REQ-01": [
+          "CONTRADICTORY_PROFILE"
+        ],
+        "REQ-02": [
+          "CONTRADICTORY_PROFILE"
+        ]
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 325.54070791229606,
+      "failures": []
+    },
+    "P004": {
+      "assessment": {
+        "profile_id": "P004",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.41619302590688073,
+        "REQ-02": 0.39831015904744466
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 424.04525028541684,
+      "failures": []
+    },
+    "P140": {
+      "assessment": {
+        "profile_id": "P140",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.16353739658991495,
+        "REQ-02": 0.15804136435190835
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 168.76295767724514,
+      "failures": []
+    },
+    "P145": {
+      "assessment": {
+        "profile_id": "P145",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.17067765514055888,
+        "REQ-02": 0.1591304341952006
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 206.49562496691942,
+      "failures": []
+    },
+    "P115": {
+      "assessment": {
+        "profile_id": "P115",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.3731844139099121,
+        "REQ-02": 0.3999303150177002
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 385.19875006750226,
+      "failures": []
+    },
+    "P106": {
+      "assessment": {
+        "profile_id": "P106",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.18610106150309244,
+        "REQ-02": 0.17051478068033854
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 477.81612491235137,
+      "failures": []
+    },
+    "P118": {
+      "assessment": {
+        "profile_id": "P118",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "No sufficiently specific employment evidence for the full requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.3964305814107259,
+        "REQ-02": 0.3930697019894918
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 19.46304179728031,
+      "failures": []
+    }
+  },
+  "observation": {
+    "retrieved": 20,
+    "new": 1,
+    "duplicate_rate": 0.95,
+    "diagnostics": {
+      "strategy": "work_context",
+      "index_version": "eed588fd3a734beb8428e5d26f188e89",
+      "filtered_pool": 250,
+      "lexical_candidates": 50,
+      "semantic_candidates": 0,
+      "returned": 20,
+      "expanded_query": null,
+      "filter_mode": "hnsw"
+    },
+    "failure_distribution": {},
+    "unknown_distribution": {
+      "REQ-01": 21,
+      "REQ-02": 21
+    },
+    "evidence_coverage": null
+  },
+  "qualified": [],
+  "provisional": [
+    {
+      "profile_id": "P004",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P010",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P022",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P028",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P040",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P046",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P052",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P064",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P070",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P075",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P076",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P094",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P106",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P115",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P118",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P140",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P145",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P190",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P200",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P205",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P244",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    }
+  ],
+  "transferable": [],
+  "excluded_count": 0,
+  "limits": {
+    "max_steps": 12,
+    "max_search_calls": 2,
+    "max_profile_reads": 4,
+    "max_assessments": 30,
+    "max_model_calls": 8,
+    "max_input_tokens": 20000,
+    "max_output_tokens": 5000,
+    "max_cost_usd": 2.0,
+    "max_seconds": 120,
+    "max_retries": 1
+  },
+  "usage": {
+    "search_calls": 2,
+    "profile_reads": 2,
+    "unique_assessments": 21,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "steps": 3,
+  "status": "STOPPED",
+  "stop_reason": "MAX_SEARCH_CALLS",
+  "traces": [
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 0,
+      "timestamp": "2026-12-09T11:40:51.433101+00:00",
+      "action": "interpret_brief",
+      "rationale": "Structured brief interpretation validated.",
+      "observation": {
+        "unknown_distribution": {
+          "depth": 1
+        }
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "requirements": 2,
+        "questions": 0
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 1,
+      "timestamp": "2026-12-09T11:40:51.436563+00:00",
+      "action": "search_exact",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {
+        "unknown_distribution": {
+          "depth": 1
+        }
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "RabbitMQ production experience Azure production experience"
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 1,
+      "timestamp": "2026-12-09T11:40:51.476558+00:00",
+      "action": "search_candidates",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "exact",
+        "query_fingerprint": "a85b2455af9ec03e03cccb9f95763c15560df87eb0900acc0ef6141d1fe113a7",
+        "new": 20
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 37.92570810765028,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 1,
+      "timestamp": "2026-12-09T11:40:52.842718+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 20,
+        "missing": []
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 1364.7457910701632,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 1,
+      "timestamp": "2026-12-09T11:40:52.844829+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 20,
+          "REQ-02": 20
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 2,
+      "timestamp": "2026-12-09T11:40:52.845595+00:00",
+      "action": "search_work_context",
+      "rationale": "Recruiter feedback prioritizes demonstrated production depth.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 20,
+          "REQ-02": 20
+        },
+        "evidence_coverage": null
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "RabbitMQ production experience Azure production experience"
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 2,
+      "timestamp": "2026-12-09T11:40:52.856023+00:00",
+      "action": "search_candidates",
+      "rationale": "Recruiter feedback prioritizes demonstrated production depth.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "work_context",
+        "query_fingerprint": "353686c9bb9ac7dcd2fd251bd4236aa3cd34e60b2f2423f019ce657478bef544",
+        "new": 1
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 8.892625104635954,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 2,
+      "timestamp": "2026-12-09T11:40:52.889516+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 1,
+        "missing": []
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 32.166542019695044,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 2,
+      "timestamp": "2026-12-09T11:40:52.891152+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 21,
+          "REQ-02": 21
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 3,
+      "timestamp": "2026-12-09T11:40:52.891902+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Stop at execution limit: MAX_SEARCH_CALLS.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 21,
+          "REQ-02": 21
+        },
+        "evidence_coverage": null
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": null
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "462f9b2a316142d29e76696680e5d39c",
+      "execution_id": "9ee4355b61ee444cbd68551c329178d2",
+      "step": 3,
+      "timestamp": "2026-12-09T11:40:52.895077+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Only deterministically qualified candidates enter the proposed shortlist.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "eed588fd3a734beb8428e5d26f188e89",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 21,
+          "REQ-02": 21
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": "MAX_SEARCH_CALLS"
+    }
+  ],
+  "proposal": {
+    "qualified": [],
+    "provisional": [
+      {
+        "profile_id": "P004",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P010",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P022",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P028",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P040",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P046",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P052",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P064",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P070",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P075",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P076",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P094",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P106",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P115",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P118",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P140",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P145",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P190",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P200",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P205",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P244",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      }
+    ],
+    "transferable_provisional": [],
+    "excluded_count": 0,
+    "requires_human_approval_to_save": true
+  },
+  "model_id": null,
+  "started_at": "2026-12-09T11:40:21.350736+00:00",
+  "execution_mode": "deterministic_demo"
+}

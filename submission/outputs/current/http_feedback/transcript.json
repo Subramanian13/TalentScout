@@ -1,0 +1,241 @@
+{
+  "title": "Slice 5 feedback + mandatory requirement change (deterministic agent)",
+  "mode": "deterministic (no live LLM)",
+  "steps": [
+    {
+      "step": "1. initial proposal",
+      "version": 1,
+      "requirement_version": 1,
+      "qualified": [
+        "P057",
+        "P069",
+        "P063",
+        "P068",
+        "P059"
+      ],
+      "requirements": [
+        [
+          "REQ-01",
+          "7+ years",
+          "MANDATORY"
+        ],
+        [
+          "REQ-02",
+          "Kafka production experience",
+          "MANDATORY"
+        ],
+        [
+          "REQ-03",
+          "Spark production experience",
+          "MANDATORY"
+        ],
+        [
+          "REQ-04",
+          "Airflow production experience",
+          "MANDATORY"
+        ],
+        [
+          "REQ-05",
+          "Python production experience",
+          "MANDATORY"
+        ],
+        [
+          "REQ-06",
+          "Apache Iceberg experience",
+          "PREFERRED"
+        ],
+        [
+          "REQ-07",
+          "data quality",
+          "MANDATORY"
+        ],
+        [
+          "REQ-08",
+          "incident response",
+          "MANDATORY"
+        ],
+        [
+          "REQ-09",
+          "hands-on platform",
+          "MANDATORY"
+        ]
+      ]
+    },
+    {
+      "step": "2. preference feedback -> refinement execution (budget inherited, not reset)",
+      "http": 202,
+      "kind": "REFINEMENT",
+      "parent": "exe_0a4947968df245a28561dac8d3157da1",
+      "inherited_usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 0.618
+      },
+      "limits": {
+        "max_steps": 20,
+        "max_search_calls": 6,
+        "max_profile_reads": 4,
+        "max_assessments": 40,
+        "max_model_calls": 8,
+        "max_input_tokens": 20000,
+        "max_output_tokens": 5000,
+        "max_cost_usd": 2.0,
+        "max_seconds": 120.0,
+        "max_retries": 1
+      }
+    },
+    {
+      "step": "2b. refinement finished",
+      "new_proposal_version": 2,
+      "old_proposal_status": "SUPERSEDED",
+      "usage_after": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "active_seconds": 0.657
+      },
+      "stop_reason": "SUFFICIENT_QUALIFIED",
+      "qualified": [
+        "P057",
+        "P069",
+        "P063",
+        "P068",
+        "P059"
+      ]
+    },
+    {
+      "step": "3. mandatory change proposed; NOT applied; recruiter approval required",
+      "http": 201,
+      "operation": {
+        "operation": "PROMOTE_TO_MANDATORY",
+        "requirement_id": "REQ-06",
+        "requirement_text": "Apache Iceberg experience",
+        "from": "PREFERRED",
+        "to": "MANDATORY"
+      },
+      "effect": {
+        "weakens_mandatory_requirement": false,
+        "candidates_assessed": 20,
+        "eligibility_transitions": {},
+        "affected_candidates": [],
+        "summary": "'Apache Iceberg experience' would change from PREFERRED to MANDATORY. 0 of 20 assessed candidates change eligibility under existing assessments; all assessments and the current proposal are invalidated on approval and candidates are reassessed against the new requirement version.",
+        "requires_reassessment": true
+      },
+      "session_state": "AWAITING_REQUIREMENT_APPROVAL",
+      "requirement_versions": [
+        1
+      ]
+    },
+    {
+      "step": "3b. shortlist approval is blocked while a requirement change is pending",
+      "http": 409,
+      "error": "invalid_state_transition"
+    },
+    {
+      "step": "4. recruiter REJECTS the change: version unchanged, proposal still current",
+      "http": 200,
+      "state": "AWAITING_SHORTLIST_APPROVAL",
+      "requirement_version": 1
+    },
+    {
+      "step": "5. recruiter APPROVES a second identical proposal",
+      "http": 202,
+      "resulting_version": 2,
+      "reassessment_execution": "exe_60774683662e4140b072d4c5054cc45c"
+    },
+    {
+      "step": "6. new requirement version created; old proposal invalidated; candidates reassessed",
+      "requirement_versions": [
+        [
+          1,
+          "INTERPRETATION"
+        ],
+        [
+          2,
+          "APPROVED_CHANGE"
+        ]
+      ],
+      "iceberg_classification": {
+        "1": "PREFERRED",
+        "2": "MANDATORY"
+      },
+      "old_proposal_status": "INVALIDATED",
+      "new_proposal": [
+        3,
+        2
+      ],
+      "qualified_before": 5,
+      "qualified_after": 5,
+      "summary": {
+        "qualified": 5,
+        "provisional": 8,
+        "transferable_provisional": 0,
+        "excluded_count": 0,
+        "requires_human_approval_to_save": true,
+        "preference_version": 0,
+        "preference_fingerprint": null,
+        "preference_weights": {},
+        "rerank": null,
+        "usage": {
+          "search_calls": 1,
+          "profile_reads": 1,
+          "unique_assessments": 20,
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "estimated_input_tokens": 0,
+          "estimated_output_tokens": 0,
+          "estimated_cost_usd": 0.0,
+          "active_seconds": 0.993,
+          "reassessment_reads": 1,
+          "reassessments": 20
+        }
+      }
+    },
+    {
+      "step": "7. approving the invalidated proposal is rejected as stale",
+      "http": 409,
+      "error": "proposal is invalidated; approval is stale"
+    },
+    {
+      "step": "8. approve the new proposal; saved through MCP",
+      "http": 200,
+      "save_status": "SAVED",
+      "requirement_version": 2
+    },
+    {
+      "step": "9. audit trail",
+      "event_types": [
+        "AGENT_STEP",
+        "APPROVAL_CREATED",
+        "JOB_QUEUED",
+        "PROPOSAL_CREATED",
+        "REQUIREMENT_CHANGE_APPROVED",
+        "REQUIREMENT_CHANGE_PROPOSED",
+        "REQUIREMENT_CHANGE_REJECTED",
+        "SESSION_CREATED",
+        "SHORTLIST_SAVED",
+        "STATE_TRANSITION"
+      ],
+      "requirement_events": [
+        "'Apache Iceberg experience' would change from PREFERRED to MANDATORY. 0 of 20 assessed candidates change eligibility under existing assessments; all assessments and the current proposal are invalidated on approval and candidates are reassessed against the new requirement version.",
+        "change rejected",
+        "'Apache Iceberg experience' would change from PREFERRED to MANDATORY. 0 of 20 assessed candidates change eligibility under existing assessments; all assessments and the current proposal are invalidated on approval and candidates are reassessed against the new requirement version.",
+        "requirement version 2 created"
+      ]
+    }
+  ]
+}

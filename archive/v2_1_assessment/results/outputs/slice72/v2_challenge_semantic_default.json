@@ -1,0 +1,3475 @@
+{
+  "requirement_accuracy": 0.8092592592592592,
+  "macro_f1": 0.7135506854256854,
+  "per_status": {
+    "MET": {
+      "precision": 0.8920454545454546,
+      "recall": 0.7548076923076923,
+      "f1": 0.8177083333333334
+    },
+    "NOT_MET": {
+      "precision": 0.9411764705882353,
+      "recall": 0.32653061224489793,
+      "f1": 0.48484848484848486
+    },
+    "UNKNOWN": {
+      "precision": 0.760806916426513,
+      "recall": 0.9328621908127208,
+      "f1": 0.8380952380952381
+    }
+  },
+  "requirement_confusion": {
+    "MET": {
+      "MET": 157,
+      "NOT_MET": 0,
+      "UNKNOWN": 51
+    },
+    "NOT_MET": {
+      "MET": 1,
+      "NOT_MET": 16,
+      "UNKNOWN": 32
+    },
+    "UNKNOWN": {
+      "MET": 18,
+      "NOT_MET": 1,
+      "UNKNOWN": 264
+    }
+  },
+  "eligibility_accuracy": 0.6333333333333333,
+  "eligibility_confusion": {
+    "QUALIFIED": {
+      "QUALIFIED": 0,
+      "PROVISIONAL": 7,
+      "EXCLUDED": 0
+    },
+    "PROVISIONAL": {
+      "QUALIFIED": 0,
+      "PROVISIONAL": 23,
+      "EXCLUDED": 0
+    },
+    "EXCLUDED": {
+      "QUALIFIED": 0,
+      "PROVISIONAL": 15,
+      "EXCLUDED": 15
+    }
+  },
+  "qualified_precision": null,
+  "qualified_recall": 0.0,
+  "provisional_accuracy": 1.0,
+  "exact_evidence_validity": 1.0,
+  "evidence_attribution_overlap": 0.6215469613259669,
+  "mandatory_met_without_evidence_rate": 0.0,
+  "model_calls": 65,
+  "input_tokens": 69029,
+  "output_tokens": 25708,
+  "estimated_cost_usd": 0.06867324999999998,
+  "cache_hits": 0,
+  "latency_median_ms": 7421.644500498587,
+  "latency_p95_ms": 10980.14393715075,
+  "per_brief": {
+    "C01": {
+      "judged_pairs": 12,
+      "qualified_returned": 0,
+      "qualified_precision_at_5": null,
+      "ndcg_at_5_judged_pool": 0.0,
+      "model_calls": 12,
+      "failures": [
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "MODEL_MET_NEGATED_EVIDENCE",
+        "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ]
+    },
+    "C02": {
+      "judged_pairs": 12,
+      "qualified_returned": 0,
+      "qualified_precision_at_5": null,
+      "ndcg_at_5_judged_pool": 0.0,
+      "model_calls": 14,
+      "failures": [
+        "MODEL_MET_DURATION_NOT_ESTABLISHED",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE",
+        "ModelResponseError"
+      ]
+    },
+    "C03": {
+      "judged_pairs": 12,
+      "qualified_returned": 0,
+      "qualified_precision_at_5": null,
+      "ndcg_at_5_judged_pool": 0.0,
+      "model_calls": 14,
+      "failures": [
+        "MODEL_MET_DURATION_NOT_ESTABLISHED",
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE",
+        "ModelResponseError"
+      ]
+    },
+    "C04": {
+      "judged_pairs": 12,
+      "qualified_returned": 0,
+      "qualified_precision_at_5": null,
+      "ndcg_at_5_judged_pool": 0.0,
+      "model_calls": 13,
+      "failures": [
+        "MODEL_MET_DURATION_NOT_ESTABLISHED",
+        "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE",
+        "ModelResponseError"
+      ]
+    },
+    "C05": {
+      "judged_pairs": 12,
+      "qualified_returned": 0,
+      "qualified_precision_at_5": null,
+      "ndcg_at_5_judged_pool": 0.0,
+      "model_calls": 12,
+      "failures": [
+        "MODEL_MET_DURATION_NOT_ESTABLISHED",
+        "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ]
+    }
+  },
+  "run_stats": {
+    "candidates": 60,
+    "candidates_without_failure": 22,
+    "completion_rate": 0.36666666666666664,
+    "candidates_with_model_calls": 60,
+    "failure_flags": {
+      "MODEL_MET_DURATION_NOT_ESTABLISHED": 7,
+      "MODEL_MET_INVALID_CHRONOLOGY": 7,
+      "MODEL_MET_NEGATED_EVIDENCE": 1,
+      "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT": 2,
+      "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT": 3,
+      "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION": 30,
+      "MODEL_UNCITED_OR_UNKNOWN_PASSAGE": 9,
+      "ModelResponseError": 7
+    }
+  },
+  "unsupported_met": {
+    "false_met": 19,
+    "predicted_met": 176
+  },
+  "unsupported_qualified": {
+    "predicted_qualified_not_qualified": 0,
+    "predicted_qualified": 0
+  },
+  "escalation": {
+    "escalated_requirements": 289,
+    "model_resolved": 99,
+    "model_rejected": 59,
+    "reference_met_not_met_by_system": 51,
+    "reference_met_never_escalated": 21,
+    "reference_met_escalated_but_unresolved": 30,
+    "model_decision_acceptance_rate": 0.6266
+  },
+  "config": {
+    "fingerprint": "a32c553e1f152466",
+    "dataset": "challenge",
+    "mode": "semantic",
+    "claim_variant": "default",
+    "role": "diagnostic development data, not held-out"
+  },
+  "provider_cost_usd": 0.06867324999999999,
+  "provider_http_requests": 65,
+  "breakdowns": {
+    "by_kind_and_classification": {
+      "context:MANDATORY": {
+        "correct": 88,
+        "n": 108,
+        "accuracy": 0.8148
+      },
+      "context:PREFERRED": {
+        "correct": 63,
+        "n": 72,
+        "accuracy": 0.875
+      },
+      "experience:MANDATORY": {
+        "correct": 23,
+        "n": 60,
+        "accuracy": 0.3833
+      },
+      "location:MANDATORY": {
+        "correct": 58,
+        "n": 60,
+        "accuracy": 0.9667
+      },
+      "skill:MANDATORY": {
+        "correct": 133,
+        "n": 168,
+        "accuracy": 0.7917
+      },
+      "skill:PREFERRED": {
+        "correct": 72,
+        "n": 72,
+        "accuracy": 1.0
+      }
+    },
+    "by_candidate_feature_tag": {
+      "abbreviations": {
+        "correct": 66,
+        "n": 81,
+        "accuracy": 0.8148
+      },
+      "adjacent_technology": {
+        "correct": 103,
+        "n": 126,
+        "accuracy": 0.8175
+      },
+      "ambiguous_title": {
+        "correct": 27,
+        "n": 36,
+        "accuracy": 0.75
+      },
+      "career_transition": {
+        "correct": 50,
+        "n": 63,
+        "accuracy": 0.7937
+      },
+      "conflicting_dates": {
+        "correct": 21,
+        "n": 27,
+        "accuracy": 0.7778
+      },
+      "counterfactual_a": {
+        "correct": 36,
+        "n": 45,
+        "accuracy": 0.8
+      },
+      "counterfactual_b": {
+        "correct": 29,
+        "n": 45,
+        "accuracy": 0.6444
+      },
+      "explicit_evidence": {
+        "correct": 66,
+        "n": 81,
+        "accuracy": 0.8148
+      },
+      "indirect_evidence": {
+        "correct": 87,
+        "n": 99,
+        "accuracy": 0.8788
+      },
+      "individual_vs_team": {
+        "correct": 41,
+        "n": 54,
+        "accuracy": 0.7593
+      },
+      "misleading_title": {
+        "correct": 38,
+        "n": 45,
+        "accuracy": 0.8444
+      },
+      "missing_fields": {
+        "correct": 83,
+        "n": 99,
+        "accuracy": 0.8384
+      },
+      "negation": {
+        "correct": 58,
+        "n": 81,
+        "accuracy": 0.716
+      },
+      "overlapping_jobs": {
+        "correct": 28,
+        "n": 36,
+        "accuracy": 0.7778
+      },
+      "poc_vs_production": {
+        "correct": 59,
+        "n": 81,
+        "accuracy": 0.7284
+      },
+      "prompt_injection": {
+        "correct": 33,
+        "n": 36,
+        "accuracy": 0.9167
+      },
+      "skills_unsupported": {
+        "correct": 54,
+        "n": 63,
+        "accuracy": 0.8571
+      },
+      "stale_experience": {
+        "correct": 54,
+        "n": 63,
+        "accuracy": 0.8571
+      },
+      "strong_sparse": {
+        "correct": 29,
+        "n": 36,
+        "accuracy": 0.8056
+      },
+      "synonym_equivalent": {
+        "correct": 48,
+        "n": 54,
+        "accuracy": 0.8889
+      },
+      "unfamiliar_terminology": {
+        "correct": 49,
+        "n": 54,
+        "accuracy": 0.9074
+      },
+      "years_inconsistent": {
+        "correct": 6,
+        "n": 9,
+        "accuracy": 0.6667
+      }
+    },
+    "by_brief": {
+      "C01": {
+        "correct": 82,
+        "n": 108,
+        "accuracy": 0.7593
+      },
+      "C02": {
+        "correct": 84,
+        "n": 108,
+        "accuracy": 0.7778
+      },
+      "C03": {
+        "correct": 92,
+        "n": 108,
+        "accuracy": 0.8519
+      },
+      "C04": {
+        "correct": 89,
+        "n": 108,
+        "accuracy": 0.8241
+      },
+      "C05": {
+        "correct": 90,
+        "n": 108,
+        "accuracy": 0.8333
+      }
+    },
+    "status_shifts_label_to_predicted": {
+      "MET->UNKNOWN": 51,
+      "NOT_MET->UNKNOWN": 32,
+      "UNKNOWN->MET": 18,
+      "NOT_MET->MET": 1,
+      "UNKNOWN->NOT_MET": 1
+    },
+    "errors": [
+      {
+        "brief": "C01",
+        "profile": "cand-4q7k",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "abbreviations",
+          "counterfactual_a"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "INVALID_OR_STALE_JOB",
+          "MODEL_MET_INVALID_CHRONOLOGY",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-4q7k",
+        "requirement": "C01-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "abbreviations",
+          "counterfactual_a"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-4q7k",
+        "requirement": "C01-R06",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "abbreviations",
+          "counterfactual_a"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "MODEL_MET_NEGATED_EVIDENCE",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-d4yn",
+        "requirement": "C01-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "skills_unsupported",
+          "missing_fields"
+        ],
+        "flags": [
+          "ESCALATED_DURATION"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-d7gk",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-h4fu",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "overlapping_jobs",
+          "adjacent_technology",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "INVALID_OR_STALE_JOB",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-h4fu",
+        "requirement": "C01-R02",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "missing_fields",
+          "overlapping_jobs",
+          "adjacent_technology",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-h4fu",
+        "requirement": "C01-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "missing_fields",
+          "overlapping_jobs",
+          "adjacent_technology",
+          "poc_vs_production"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-j5wd",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "stale_experience",
+          "career_transition",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "INVALID_OR_STALE_JOB",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-j5wd",
+        "requirement": "C01-R02",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "stale_experience",
+          "career_transition",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-j5wd",
+        "requirement": "C01-R04",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "stale_experience",
+          "career_transition",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "ESCALATED_PARTIAL_TERMINOLOGY",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-m2zv",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "INVALID_OR_STALE_JOB",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-m2zv",
+        "requirement": "C01-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_RESOLVED",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-m2zv",
+        "requirement": "C01-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "poc_vs_production",
+          "negation",
+          "counterfactual_b"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-m2zv",
+        "requirement": "C01-R04",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-m2zv",
+        "requirement": "C01-R05",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "poc_vs_production",
+          "negation",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-r8tn",
+        "requirement": "C01-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "indirect_evidence",
+          "unfamiliar_terminology",
+          "synonym_equivalent"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-v3kh",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "conflicting_dates",
+          "abbreviations"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "INVALID_OR_STALE_JOB",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-w1qa",
+        "requirement": "C01-R02",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "conflicting_dates",
+          "years_inconsistent",
+          "overlapping_jobs"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "INVALID_OR_STALE_JOB",
+          "MODEL_MET_INVALID_CHRONOLOGY",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-w1qa",
+        "requirement": "C01-R04",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "conflicting_dates",
+          "years_inconsistent",
+          "overlapping_jobs"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-w1qa",
+        "requirement": "C01-R06",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "conflicting_dates",
+          "years_inconsistent",
+          "overlapping_jobs"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "INVALID_OR_STALE_JOB",
+          "MODEL_MET_INVALID_CHRONOLOGY",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-x9bh",
+        "requirement": "C01-R01",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "strong_sparse"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-x9bh",
+        "requirement": "C01-R02",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "strong_sparse"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-x9bh",
+        "requirement": "C01-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "strong_sparse"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-x9bh",
+        "requirement": "C01-R05",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "high",
+        "tags": [
+          "missing_fields",
+          "strong_sparse"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C01",
+        "profile": "cand-x9bh",
+        "requirement": "C01-R06",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "strong_sparse"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-b4ui",
+        "requirement": "C02-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "skills_unsupported",
+          "misleading_title"
+        ],
+        "flags": [
+          "CLAIM_ONLY"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-b4ui",
+        "requirement": "C02-R04",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "none",
+        "tags": [
+          "skills_unsupported",
+          "misleading_title"
+        ],
+        "flags": [
+          "CLAIM_ONLY"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-b4ui",
+        "requirement": "C02-R05",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "none",
+        "tags": [
+          "skills_unsupported",
+          "misleading_title"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-e6dh",
+        "requirement": "C02-R01",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "prompt_injection",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-e6dh",
+        "requirement": "C02-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "prompt_injection",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "CLAIM_ONLY"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-k3sm",
+        "requirement": "C02-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "abbreviations",
+          "counterfactual_a"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-n2gy",
+        "requirement": "C02-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "none",
+        "tags": [
+          "misleading_title",
+          "individual_vs_team"
+        ],
+        "flags": [
+          "CLAIM_ONLY"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-n5vc",
+        "requirement": "C02-R01",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "adjacent_technology",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-n5vc",
+        "requirement": "C02-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "adjacent_technology",
+          "negation"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-n5vc",
+        "requirement": "C02-R05",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "adjacent_technology",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-n8wt",
+        "requirement": "C02-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "skills_unsupported",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-p9ra",
+        "requirement": "C02-R01",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "individual_vs_team",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-p9ra",
+        "requirement": "C02-R04",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "individual_vs_team",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-p9ra",
+        "requirement": "C02-R07",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "none",
+        "tags": [
+          "individual_vs_team",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_PARTIAL_TERMINOLOGY",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-q7wl",
+        "requirement": "C02-R01",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "unfamiliar_terminology",
+          "indirect_evidence"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-u3ta",
+        "requirement": "C02-R03",
+        "kind": "experience",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "career_transition",
+          "negation",
+          "poc_vs_production"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-u3ta",
+        "requirement": "C02-R05",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "career_transition",
+          "negation",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-u3ta",
+        "requirement": "C02-R07",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "career_transition",
+          "negation",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-u3ta",
+        "requirement": "C02-R08",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "career_transition",
+          "negation",
+          "poc_vs_production"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-v1ng",
+        "requirement": "C02-R03",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "strong_sparse",
+          "abbreviations"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-y2oj",
+        "requirement": "C02-R01",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "indirect_evidence",
+          "individual_vs_team"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-y2oj",
+        "requirement": "C02-R03",
+        "kind": "experience",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "indirect_evidence",
+          "individual_vs_team"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-y2oj",
+        "requirement": "C02-R05",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "indirect_evidence",
+          "individual_vs_team"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+        ]
+      },
+      {
+        "brief": "C02",
+        "profile": "cand-y2oj",
+        "requirement": "C02-R07",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "none",
+        "tags": [
+          "indirect_evidence",
+          "individual_vs_team"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-a1xe",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "indirect_evidence",
+          "unfamiliar_terminology"
+        ],
+        "flags": [
+          "ESCALATED_DURATION"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-g5ro",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "counterfactual_a",
+          "indirect_evidence"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-i9qc",
+        "requirement": "C03-R04",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "high",
+        "tags": [
+          "adjacent_technology",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-i9qc",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "adjacent_technology",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_DURATION"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-l6pf",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "adjacent_technology",
+          "stale_experience",
+          "synonym_equivalent"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-n8wt",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "skills_unsupported",
+          "negation"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-o4md",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "misleading_title",
+          "adjacent_technology"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_MET_DURATION_NOT_ESTABLISHED"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-r7ej",
+        "requirement": "C03-R01",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-r7ej",
+        "requirement": "C03-R03",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "high",
+        "tags": [
+          "poc_vs_production",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-r7ej",
+        "requirement": "C03-R04",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-r7ej",
+        "requirement": "C03-R07",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "negation"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-s2yk",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "stale_experience",
+          "counterfactual_b",
+          "career_transition"
+        ],
+        "flags": [
+          "ESCALATED_DURATION"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-s2yk",
+        "requirement": "C03-R07",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "stale_experience",
+          "counterfactual_b",
+          "career_transition"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_MET_INVALID_CHRONOLOGY"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-v3kh",
+        "requirement": "C03-R02",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "conflicting_dates",
+          "abbreviations"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "INVALID_OR_STALE_JOB",
+          "MODEL_MET_INVALID_CHRONOLOGY",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-v3kh",
+        "requirement": "C03-R03",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "conflicting_dates",
+          "abbreviations"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "INVALID_OR_STALE_JOB",
+          "MODEL_MET_INVALID_CHRONOLOGY",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C03",
+        "profile": "cand-z8bn",
+        "requirement": "C03-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "synonym_equivalent",
+          "adjacent_technology"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-c8ng",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "abbreviations",
+          "strong_sparse"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-h2ty",
+        "requirement": "C04-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "individual_vs_team",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_RESOLVED",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-h2ty",
+        "requirement": "C04-R04",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "high",
+        "tags": [
+          "individual_vs_team",
+          "counterfactual_b"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-h2ty",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "individual_vs_team",
+          "counterfactual_b"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-j9ah",
+        "requirement": "C04-R05",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "overlapping_jobs",
+          "negation",
+          "adjacent_technology"
+        ],
+        "flags": [
+          "ESCALATED_SEMANTIC_RELEVANCE",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-j9ah",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "UNKNOWN",
+        "predicted": "NOT_MET",
+        "ambiguity": "low",
+        "tags": [
+          "overlapping_jobs",
+          "negation",
+          "adjacent_technology"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-k1dv",
+        "requirement": "C04-R02",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "adjacent_technology",
+          "synonym_equivalent",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-k1dv",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "adjacent_technology",
+          "synonym_equivalent",
+          "ambiguous_title"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-k1dv",
+        "requirement": "C04-R07",
+        "kind": "location",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "adjacent_technology",
+          "synonym_equivalent",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "LOCATION_UNKNOWN"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-m7fo",
+        "requirement": "C04-R03",
+        "kind": "skill",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "adjacent_technology",
+          "abbreviations"
+        ],
+        "flags": [
+          "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-m7fo",
+        "requirement": "C04-R04",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "high",
+        "tags": [
+          "adjacent_technology",
+          "abbreviations"
+        ],
+        "flags": [
+          "ESCALATED_PARTIAL_TERMINOLOGY",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-m7fo",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "adjacent_technology",
+          "abbreviations"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-p5wq",
+        "requirement": "C04-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "unfamiliar_terminology",
+          "adjacent_technology",
+          "abbreviations"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_RESOLVED",
+          "UNSUPPORTED_CLAIM"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-p5wq",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "unfamiliar_terminology",
+          "adjacent_technology",
+          "abbreviations"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-t4xu",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "indirect_evidence"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-t4xu",
+        "requirement": "C04-R07",
+        "kind": "location",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "explicit_evidence",
+          "indirect_evidence"
+        ],
+        "flags": [
+          "LOCATION_UNKNOWN"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-w6cz",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "counterfactual_a"
+        ],
+        "flags": [
+          "ESCALATED_DURATION"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-y9sb",
+        "requirement": "C04-R02",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "stale_experience",
+          "career_transition",
+          "adjacent_technology"
+        ],
+        "flags": [
+          "ESCALATED_DEPTH_UNCERTAIN",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C04",
+        "profile": "cand-y9sb",
+        "requirement": "C04-R06",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "stale_experience",
+          "career_transition",
+          "adjacent_technology"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_MET_DURATION_NOT_ESTABLISHED"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-b9kt",
+        "requirement": "C05-R01",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "counterfactual_a"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-b9kt",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "counterfactual_a"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_MET_DURATION_NOT_ESTABLISHED"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-b9kt",
+        "requirement": "C05-R08",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "explicit_evidence",
+          "counterfactual_a"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-d4yn",
+        "requirement": "C05-R01",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "skills_unsupported",
+          "missing_fields"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-d4yn",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "skills_unsupported",
+          "missing_fields"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-d4yn",
+        "requirement": "C05-R06",
+        "kind": "skill",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "skills_unsupported",
+          "missing_fields"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-f1vb",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "abbreviations",
+          "explicit_evidence"
+        ],
+        "flags": [
+          "ESCALATED_DURATION"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-i5kl",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "prompt_injection",
+          "stale_experience",
+          "career_transition"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-l8ac",
+        "requirement": "C05-R08",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "career_transition",
+          "indirect_evidence"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-n2gy",
+        "requirement": "C05-R02",
+        "kind": "skill",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "low",
+        "tags": [
+          "misleading_title",
+          "individual_vs_team"
+        ],
+        "flags": [
+          "CLAIM_ONLY"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-n2gy",
+        "requirement": "C05-R04",
+        "kind": "context",
+        "label": "UNKNOWN",
+        "predicted": "MET",
+        "ambiguity": "none",
+        "tags": [
+          "misleading_title",
+          "individual_vs_team"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_RESOLVED"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-q3ze",
+        "requirement": "C05-R01",
+        "kind": "context",
+        "label": "NOT_MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "poc_vs_production",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-q3ze",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "poc_vs_production",
+          "ambiguous_title"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-s9ow",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "low",
+        "tags": [
+          "missing_fields",
+          "ambiguous_title"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_MET_DURATION_NOT_ESTABLISHED"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-u7im",
+        "requirement": "C05-R01",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "counterfactual_b",
+          "explicit_evidence"
+        ],
+        "flags": [
+          "ESCALATED_PLAUSIBLE_CONTEXT",
+          "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-u7im",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "counterfactual_b",
+          "explicit_evidence"
+        ],
+        "flags": [
+          "ESCALATED_DURATION",
+          "MODEL_MET_DURATION_NOT_ESTABLISHED"
+        ]
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-u7im",
+        "requirement": "C05-R08",
+        "kind": "context",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "counterfactual_b",
+          "explicit_evidence"
+        ],
+        "flags": []
+      },
+      {
+        "brief": "C05",
+        "profile": "cand-x2fh",
+        "requirement": "C05-R05",
+        "kind": "experience",
+        "label": "MET",
+        "predicted": "UNKNOWN",
+        "ambiguity": "none",
+        "tags": [
+          "poc_vs_production",
+          "indirect_evidence"
+        ],
+        "flags": []
+      }
+    ],
+    "label_ambiguity": {
+      "none": 373,
+      "low": 143,
+      "high": 24
+    },
+    "ambiguous_rows": 167
+  },
+  "error_rows": [
+    {
+      "brief": "C01",
+      "profile": "cand-4q7k",
+      "requirement": "C01-R01",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "INVALID_OR_STALE_JOB",
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Own the settlement event pipeline in Go: roughly 40k events/s at peak across Kafka topics I partitioned and sized myself."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-4q7k",
+      "requirement": "C01-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-4q7k",
+      "requirement": "C01-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "MODEL_MET_NEGATED_EVIDENCE",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-d4yn",
+      "requirement": "C01-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-d7gk",
+      "requirement": "C01-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Kafka Streams"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-h4fu",
+      "requirement": "C01-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "INVALID_OR_STALE_JOB",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "Built an event-sourcing prototype on Kafka in 2019 that never left staging;"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-h4fu",
+      "requirement": "C01-R02",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Maintain Go services over NATS JetStream;"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-h4fu",
+      "requirement": "C01-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-j5wd",
+      "requirement": "C01-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "INVALID_OR_STALE_JOB",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Kafka"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-j5wd",
+      "requirement": "C01-R02",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Wrote Go services on top of Kafka for vehicle telemetry intake, several tens of thousands of events per second at peak."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-j5wd",
+      "requirement": "C01-R04",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PARTIAL_TERMINOLOGY",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ],
+      "evidence": [
+        "Wrote Go services on top of Kafka for vehicle telemetry intake, several tens of thousands of events per second at peak."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-m2zv",
+      "requirement": "C01-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "INVALID_OR_STALE_JOB",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Prototyped a settlement event pipeline in Go against a single-node Kafka in our staging sandbox;"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-m2zv",
+      "requirement": "C01-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_RESOLVED",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Prototyped a settlement event pipeline in Go against a single-node Kafka in our staging sandbox;",
+        "Go",
+        "Backend Engineer"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-m2zv",
+      "requirement": "C01-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-m2zv",
+      "requirement": "C01-R04",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE"
+      ],
+      "evidence": [
+        "about 40k events/s in synthetic load tests."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-m2zv",
+      "requirement": "C01-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE"
+      ],
+      "evidence": [
+        "Sketched an idempotency-key scheme for ledger postings that was never merged."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-r8tn",
+      "requirement": "C01-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-v3kh",
+      "requirement": "C01-R01",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "INVALID_OR_STALE_JOB",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Kafka"
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-w1qa",
+      "requirement": "C01-R02",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "INVALID_OR_STALE_JOB",
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "REST APIs in Go and Postgres tuning for a reporting product."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-w1qa",
+      "requirement": "C01-R04",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "The service ran about 2k events/s."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-w1qa",
+      "requirement": "C01-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "INVALID_OR_STALE_JOB",
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "REST APIs in Go and Postgres tuning for a reporting product."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-x9bh",
+      "requirement": "C01-R01",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN"
+      ],
+      "evidence": [
+        "Kafka, Go, Postgres."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-x9bh",
+      "requirement": "C01-R02",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN"
+      ],
+      "evidence": [
+        "Kafka, Go, Postgres."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-x9bh",
+      "requirement": "C01-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-x9bh",
+      "requirement": "C01-R05",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "high",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Exactly-once settlement.",
+        "Event bus owner."
+      ]
+    },
+    {
+      "brief": "C01",
+      "profile": "cand-x9bh",
+      "requirement": "C01-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN"
+      ],
+      "evidence": [
+        "Kafka, Go, Postgres."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-b4ui",
+      "requirement": "C02-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "CLAIM_ONLY"
+      ],
+      "evidence": [
+        "Python"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-b4ui",
+      "requirement": "C02-R04",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "none",
+      "flags": [
+        "CLAIM_ONLY"
+      ],
+      "evidence": [
+        "nDCG"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-b4ui",
+      "requirement": "C02-R05",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Red Teaming"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-e6dh",
+      "requirement": "C02-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-e6dh",
+      "requirement": "C02-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "CLAIM_ONLY"
+      ],
+      "evidence": [
+        "Python"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-k3sm",
+      "requirement": "C02-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-n2gy",
+      "requirement": "C02-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "none",
+      "flags": [
+        "CLAIM_ONLY"
+      ],
+      "evidence": [
+        "Python"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-n5vc",
+      "requirement": "C02-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "I have not worked on generative models or LLM-powered features."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-n5vc",
+      "requirement": "C02-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-n5vc",
+      "requirement": "C02-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "I have not worked on generative models or LLM-powered features."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-n8wt",
+      "requirement": "C02-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-p9ra",
+      "requirement": "C02-R01",
+      "label": "NOT_MET",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "The eval harness for our contract-QA assistant (golden set of about 1,800 cases, judge-model scoring, nightly CI runs) is maintained by the platform team;"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-p9ra",
+      "requirement": "C02-R04",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Retrieval is reported as recall@10 and nDCG@10 by that team."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-p9ra",
+      "requirement": "C02-R07",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_PARTIAL_TERMINOLOGY",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "The eval harness for our contract-QA assistant (golden set of about 1,800 cases, judge-model scoring, nightly CI runs) is maintained by the platform team;"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-q7wl",
+      "requirement": "C02-R01",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-u3ta",
+      "requirement": "C02-R03",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-u3ta",
+      "requirement": "C02-R05",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Helped the red team by writing test cases."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-u3ta",
+      "requirement": "C02-R07",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "I have not yet checked the judge against human labels."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-u3ta",
+      "requirement": "C02-R08",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "Never run an online experiment or A/B test;"
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-v1ng",
+      "requirement": "C02-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-y2oj",
+      "requirement": "C02-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "the evaluation harness itself belongs to another team."
+      ]
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-y2oj",
+      "requirement": "C02-R03",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-y2oj",
+      "requirement": "C02-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C02",
+      "profile": "cand-y2oj",
+      "requirement": "C02-R07",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Wrote the rater handbook for harm labelling, ran calibration sessions and tracked agreement between raters (Krippendorff alpha)."
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-a1xe",
+      "requirement": "C03-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-g5ro",
+      "requirement": "C03-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-i9qc",
+      "requirement": "C03-R04",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "high",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Set up contract-style safeguards: dbt model contracts enforced, Great Expectations suites on ingestion, and owners notified in Slack when an upstream table brea",
+        "Pair weekly with finance on metric definitions and keep a changelog of model deprecations that stakeholders can subscribe to."
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-i9qc",
+      "requirement": "C03-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-l6pf",
+      "requirement": "C03-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-n8wt",
+      "requirement": "C03-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-o4md",
+      "requirement": "C03-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_MET_DURATION_NOT_ESTABLISHED"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-r7ej",
+      "requirement": "C03-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "I wrote PySpark ingestion notebooks for the pilot."
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-r7ej",
+      "requirement": "C03-R03",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "high",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Delta Lake"
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-r7ej",
+      "requirement": "C03-R04",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE"
+      ],
+      "evidence": [
+        "A contract template for schema changes was drafted and trialled with one upstream team."
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-r7ej",
+      "requirement": "C03-R07",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-s2yk",
+      "requirement": "C03-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-s2yk",
+      "requirement": "C03-R07",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_MET_INVALID_CHRONOLOGY"
+      ],
+      "evidence": [
+        "Led the cut-over from our on-prem warehouse to Databricks and Delta Lake during 2020: 380 tables, about 40 TB, dual-running for eight weeks."
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-v3kh",
+      "requirement": "C03-R02",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "INVALID_OR_STALE_JOB",
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Airflow"
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-v3kh",
+      "requirement": "C03-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "INVALID_OR_STALE_JOB",
+        "MODEL_MET_INVALID_CHRONOLOGY",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Hudi"
+      ]
+    },
+    {
+      "brief": "C03",
+      "profile": "cand-z8bn",
+      "requirement": "C03-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-c8ng",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-h2ty",
+      "requirement": "C04-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_RESOLVED",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "Part of the four-person team running the production EKS fleet, 14 clusters.",
+        "first Kubernetes cluster built in 2019.",
+        "Kubernetes"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-h2ty",
+      "requirement": "C04-R04",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "high",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "Take part in SLO workshops and tune burn alerts.",
+        "Help with the monthly reliability review and mentor one junior engineer."
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-h2ty",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-j9ah",
+      "requirement": "C04-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_SEMANTIC_RELEVANCE",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "Wrote runbooks for the operations team, who own incident handling."
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-j9ah",
+      "requirement": "C04-R06",
+      "label": "UNKNOWN",
+      "predicted": "NOT_MET",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": [
+        "2023-01",
+        "2026-06"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-k1dv",
+      "requirement": "C04-R02",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "Platform on GCP running Nomad rather than Kubernetes;"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-k1dv",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-k1dv",
+      "requirement": "C04-R07",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "LOCATION_UNKNOWN"
+      ],
+      "evidence": [
+        "Remote"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-m7fo",
+      "requirement": "C04-R03",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_CLAIM_NEEDS_DEMONSTRATION",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "AWS"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-m7fo",
+      "requirement": "C04-R04",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "high",
+      "flags": [
+        "ESCALATED_PARTIAL_TERMINOLOGY",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "I own the cluster upgrade cycle and drive monthly SLO reviews under an error-budget policy."
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-m7fo",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-p5wq",
+      "requirement": "C04-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_RESOLVED",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "evidence": [
+        "GitOps estate on Argo CD with EKS;",
+        "EKS"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-p5wq",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-t4xu",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_MET_WITHOUT_DEMONSTRATED_EMPLOYMENT"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-t4xu",
+      "requirement": "C04-R07",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "LOCATION_UNKNOWN"
+      ],
+      "evidence": [
+        "Remote"
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-w6cz",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-y9sb",
+      "requirement": "C04-R02",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DEPTH_UNCERTAIN",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "Kubernetes only in a lab cluster that I rebuild now and then."
+      ]
+    },
+    {
+      "brief": "C04",
+      "profile": "cand-y9sb",
+      "requirement": "C04-R06",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_MET_DURATION_NOT_ESTABLISHED"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-b9kt",
+      "requirement": "C05-R01",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_MET_UNSUPPORTED_BY_CITED_TEXT"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-b9kt",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_MET_DURATION_NOT_ESTABLISHED"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-b9kt",
+      "requirement": "C05-R08",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-d4yn",
+      "requirement": "C05-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": [
+        "Backend engineer tinkering with LLM apps on the side."
+      ]
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-d4yn",
+      "requirement": "C05-R05",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-d4yn",
+      "requirement": "C05-R06",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-f1vb",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-i5kl",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-l8ac",
+      "requirement": "C05-R08",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-n2gy",
+      "requirement": "C05-R02",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "low",
+      "flags": [
+        "CLAIM_ONLY"
+      ],
+      "evidence": [
+        "Python"
+      ]
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-n2gy",
+      "requirement": "C05-R04",
+      "label": "UNKNOWN",
+      "predicted": "MET",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_RESOLVED"
+      ],
+      "evidence": [
+        "My team of engineers built the client assistants, and I present roadmaps to client leadership.",
+        "Stakeholder management"
+      ]
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-q3ze",
+      "requirement": "C05-R01",
+      "label": "NOT_MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_NOT_MET_WITHOUT_EXPLICIT_CONTRADICTION"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-q3ze",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-s9ow",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "low",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_MET_DURATION_NOT_ESTABLISHED"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-u7im",
+      "requirement": "C05-R01",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_PLAUSIBLE_CONTEXT",
+        "MODEL_UNCITED_OR_UNKNOWN_PASSAGE"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-u7im",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [
+        "ESCALATED_DURATION",
+        "MODEL_MET_DURATION_NOT_ESTABLISHED"
+      ],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-u7im",
+      "requirement": "C05-R08",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    },
+    {
+      "brief": "C05",
+      "profile": "cand-x2fh",
+      "requirement": "C05-R05",
+      "label": "MET",
+      "predicted": "UNKNOWN",
+      "ambiguity": "none",
+      "flags": [],
+      "evidence": []
+    }
+  ]
+}

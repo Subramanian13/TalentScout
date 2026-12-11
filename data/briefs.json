@@ -1,0 +1,8 @@
+[
+  {"id":"B001","category":"clear","text":"Senior backend engineer in Bengaluru with 5–8 years of experience, strong Java and Kafka, and demonstrated scalable distributed systems experience. Product engineering experience preferred."},
+  {"id":"B002","category":"vague","text":"An experienced engineer who can help build and improve AI-powered products and work closely with customers."},
+  {"id":"B003","category":"complex","text":"Senior data platform engineer with 7+ years in engineering. Must have production Python, Spark, Kafka and Airflow experience, ownership of data quality and incident response, and hands-on platform work since 2023. Experience with Apache Iceberg and mentoring is preferred."},
+  {"id":"B004","category":"hard-to-fill","text":"Bengaluru-based senior data platform engineer with 8+ years of experience. Must have personally owned a production multi-tenant streaming platform using Kafka, Spark, Airflow, Kubernetes and Apache Iceberg, with on-call ownership since 2022. Customer-facing product experience preferred."},
+  {"id":"B005","category":"transferable-skills","text":"Backend platform engineer with production event-stream processing and distributed service ownership. Must demonstrate JVM development and operational experience with a production message broker. Kafka and Java are preferred; equivalent broker and JVM technologies may demonstrate transferable capability."
+  }
+]

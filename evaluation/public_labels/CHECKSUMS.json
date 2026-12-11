@@ -1,0 +1,27 @@
+{
+  "original_development.jsonl": {
+    "sha256": "f38757768fc809eb05686a81ffd7ed180f760d05052d7cd76ee0530eb1d39179",
+    "rows": 740,
+    "frozen_checksum_source": "evaluation/ai_freeze.json public_sha256"
+  },
+  "original_held_out.jsonl": {
+    "sha256": "06118f70a2cb24a63c636b9c75b5223df19b6b7fdfcd03296719315e2e1e797c",
+    "rows": 370,
+    "frozen_checksum_source": "evaluation/ai_freeze.json sealed_member_sha256"
+  },
+  "challenge.jsonl": {
+    "sha256": "c60173c23eba2f591c7fb0f3dd52608171dda7013fd647b586945d8b942905c7",
+    "rows": 540,
+    "frozen_checksum_source": "evaluation/challenge/FREEZE.json labels_plaintext_sha256"
+  },
+  "validation.jsonl": {
+    "sha256": "9a9c11f33dce772a2bfd6b81b48b959e3ad1c45c7a8c902329576597c90fbdf0",
+    "rows": 1482,
+    "frozen_checksum_source": "evaluation/validation/FREEZE.json labels_plaintext_sha256"
+  },
+  "validation2.jsonl": {
+    "sha256": "7ce495179d1391763c8c727269d3cb9a72d16627f4e2fe50fb7faea722a3a58b",
+    "rows": 1444,
+    "frozen_checksum_source": "evaluation/validation2/FREEZE.json labels_plaintext_sha256"
+  }
+}

@@ -1,0 +1,5 @@
+"""Generic evidence assessment (V2, Slice 7.2). Contains no brief, requirement, candidate or benchmark identifiers."""
+ALGORITHM_VERSION = "assessment-v2.2"
+PROMPT_VERSION = "candidate-evidence-v2.2"
+EVIDENCE_POLICY_VERSION = "evidence-policy-v2.2"
+ESCALATION_POLICY_VERSION = "escalation-v2.1"

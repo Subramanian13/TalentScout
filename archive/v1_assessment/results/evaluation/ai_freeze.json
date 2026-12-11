@@ -1,0 +1,40 @@
+{
+  "freeze_kind": "AI_ADJUDICATED_NOT_HUMAN_REVIEWED",
+  "dataset_version": "1.2.0",
+  "validation": {
+    "development": {
+      "rows": 740,
+      "pairs": 100,
+      "validated_references": 417
+    },
+    "held_out": {
+      "rows": 370,
+      "pairs": 50,
+      "validated_references": 185
+    }
+  },
+  "public_sha256": {
+    "data/profiles.json": "a20a976825ba371c151938e34ba04970abb9dbd90010a3c1a3bf60e32849b024",
+    "data/briefs.json": "24589b65514f482be224236b89ce74cbb36e11b745473f438a48fbbf5483115c",
+    "data/generation_manifest.json": "3f9f46bb102cc86a234786bb32185bbbdacefe73705a926b9f73d503d2d8926f",
+    "evaluation/rubric.md": "a5efa52ae7da35808aa142ab51231b19f8a3466d4c3df7ea8747b89d263e0647",
+    "evaluation/splits/development.json": "fc72eb8ff68a08e966641163a179fd194501a3256523652a70ba8a3799eec2d9",
+    "evaluation/splits/held_out.json": "99a7312b7e6e5c9c79008f7801c62599416dc757fa7210a6bb351416312ef24b",
+    "evaluation/splits/manifest.json": "c8c444104bf102d389b523114913608c8eff39ac2ce6d514eca82763734f7c1e",
+    "evaluation/labels/ai_adjudicated/development.jsonl": "f38757768fc809eb05686a81ffd7ed180f760d05052d7cd76ee0530eb1d39179",
+    "evaluation/labels/ai_adjudicated/adjudication_summary.json": "022850b7fe4830e5b20dc21982a45c8b71f56c4a2c3e7bea917751881892353b"
+  },
+  "sealed_sha256": "c3665068df01f0d0d3713b5f5590c9add36ecc73afbe8aa1a3853a387ed762f5",
+  "sealed_plaintext_sha256": "26e565d5ec671fa624b72c72c2e09b3e3275b181191f4b6dba92196791aab7ec",
+  "sealed_member_sha256": {
+    "evaluation/labels/ai_adjudicated/held_out.jsonl": "06118f70a2cb24a63c636b9c75b5223df19b6b7fdfcd03296719315e2e1e797c",
+    "evaluation/annotation/held_out_draft.jsonl": "9697dec5732ddabb675eb634cbc070db3f7a0ee1ab57c3273c246d5ff7442131",
+    "evaluation/annotation/held_out_review.html": "1c5d7ccfd9f7fc6b493b79b0cfc7dc34fbeafa5bbbd6f3590d36d7620c653faa",
+    "evaluation/annotation/imported_audit/held_out_audited.jsonl": "3c4c54aca25ea5fc613d57153b3abd700d65fa790ab6876a901a8743ac2114ee",
+    "talentscout_ai_annotation_audit.zip": "4651a49c52ba02d90d1d18de5f68bf329dd4d12339a0ed752683d10832a54241",
+    "talentscout_annotation_review.zip": "435c67c3e8a1c97c84c3a2c85ac847c171251f6d6a7ed9163aae51250a7548a7"
+  },
+  "key_location": "/private/tmp/talentscout_ai_heldout.key",
+  "held_out_access": "Encrypted bundle; key outside repository; never mount key in implementation/tuning process",
+  "hand_label_deviation": "AI adjudication does not satisfy HireSense hand-labelling requirement"
+}

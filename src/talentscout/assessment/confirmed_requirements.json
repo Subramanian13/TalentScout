@@ -1,0 +1,377 @@
+{
+  "B001": [
+    {
+      "id": "B001-R01",
+      "text": "Bengaluru location",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "location",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "B001-R02",
+      "text": "5\u20138 years experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "experience",
+      "min_years": 5,
+      "max_years": 8
+    },
+    {
+      "id": "B001-R03",
+      "text": "Strong production Java",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Java",
+      "required_depth": "production_ownership",
+      "production_required": true
+    },
+    {
+      "id": "B001-R04",
+      "text": "Strong production Kafka",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kafka",
+      "required_depth": "production_ownership",
+      "production_required": true,
+      "accepted_aliases": [
+        "Apache Kafka"
+      ]
+    },
+    {
+      "id": "B001-R05",
+      "text": "Scalable distributed systems experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "scalable distributed systems",
+      "required_depth": "production_ownership",
+      "production_required": true
+    },
+    {
+      "id": "B001-R06",
+      "text": "Product engineering",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "context",
+      "work_context": "product engineering"
+    }
+  ],
+  "B002": [
+    {
+      "id": "B002-R01",
+      "text": "5+ years software engineering (fixed clarification)",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "experience",
+      "min_years": 5
+    },
+    {
+      "id": "B002-R02",
+      "text": "Production AI-powered product delivery (fixed clarification)",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "AI-powered product delivery",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B002-R03",
+      "text": "Direct customer collaboration (fixed clarification)",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "direct customer collaboration"
+    },
+    {
+      "id": "B002-R04",
+      "text": "Python",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Python"
+    },
+    {
+      "id": "B002-R05",
+      "text": "Model evaluation",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "context",
+      "work_context": "model evaluation"
+    }
+  ],
+  "B003": [
+    {
+      "id": "B003-R01",
+      "text": "7+ years engineering",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "experience",
+      "min_years": 7
+    },
+    {
+      "id": "B003-R02",
+      "text": "Production Python",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Python",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B003-R03",
+      "text": "Production Spark",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Spark",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B003-R04",
+      "text": "Production Kafka",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kafka",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B003-R05",
+      "text": "Production Airflow",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Airflow",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B003-R06",
+      "text": "Data quality ownership",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "data quality ownership",
+      "required_depth": "ownership",
+      "production_required": false
+    },
+    {
+      "id": "B003-R07",
+      "text": "Incident response ownership",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "incident response ownership",
+      "required_depth": "ownership",
+      "production_required": false
+    },
+    {
+      "id": "B003-R08",
+      "text": "Hands-on platform work since 2023",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "hands-on platform work",
+      "required_depth": "production",
+      "production_required": true,
+      "recency_after": "2023-01-01"
+    },
+    {
+      "id": "B003-R09",
+      "text": "Apache Iceberg",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Apache Iceberg",
+      "accepted_aliases": [
+        "Iceberg"
+      ]
+    },
+    {
+      "id": "B003-R10",
+      "text": "Mentoring",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "context",
+      "work_context": "mentoring"
+    }
+  ],
+  "B004": [
+    {
+      "id": "B004-R01",
+      "text": "Bengaluru location",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "location",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "B004-R02",
+      "text": "8+ years experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "experience",
+      "min_years": 8
+    },
+    {
+      "id": "B004-R03",
+      "text": "Personally owned production multi-tenant streaming platform",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "personally owned production multi-tenant streaming platform",
+      "required_depth": "architecture",
+      "production_required": false
+    },
+    {
+      "id": "B004-R04",
+      "text": "Production Kafka",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kafka",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B004-R05",
+      "text": "Production Spark",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Spark",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B004-R06",
+      "text": "Production Airflow",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Airflow",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B004-R07",
+      "text": "Production Kubernetes",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kubernetes",
+      "required_depth": "production",
+      "production_required": true,
+      "accepted_aliases": [
+        "K8s"
+      ]
+    },
+    {
+      "id": "B004-R08",
+      "text": "Production Apache Iceberg",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Apache Iceberg",
+      "required_depth": "production",
+      "production_required": true,
+      "accepted_aliases": [
+        "Iceberg"
+      ]
+    },
+    {
+      "id": "B004-R09",
+      "text": "On-call ownership since 2022",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "on-call ownership",
+      "required_depth": "ownership",
+      "production_required": false,
+      "recency_after": "2022-01-01"
+    },
+    {
+      "id": "B004-R10",
+      "text": "Customer-facing product experience",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "context",
+      "work_context": "customer-facing product"
+    }
+  ],
+  "B005": [
+    {
+      "id": "B005-R01",
+      "text": "Production event-stream processing",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "production event-stream processing",
+      "required_depth": "production",
+      "production_required": true
+    },
+    {
+      "id": "B005-R02",
+      "text": "Distributed service ownership",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "context",
+      "work_context": "distributed service ownership",
+      "required_depth": "ownership",
+      "production_required": false
+    },
+    {
+      "id": "B005-R03",
+      "text": "JVM development",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "JVM development",
+      "required_depth": "implementation",
+      "production_required": false,
+      "accepted_alternatives": [
+        "Java",
+        "Kotlin",
+        "Scala"
+      ]
+    },
+    {
+      "id": "B005-R04",
+      "text": "Operational production message broker experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "production message broker",
+      "required_depth": "production_operation",
+      "production_required": true,
+      "accepted_alternatives": [
+        "Kafka",
+        "Pulsar",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "id": "B005-R05",
+      "text": "Kafka",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Kafka"
+    },
+    {
+      "id": "B005-R06",
+      "text": "Java",
+      "classification": "PREFERRED",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Java"
+    }
+  ]
+}

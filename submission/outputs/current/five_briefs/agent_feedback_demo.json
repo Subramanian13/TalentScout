@@ -1,0 +1,3678 @@
+{
+  "session_id": "f92ece820ade467c955860c290ad9d9b",
+  "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+  "brief_text": "Must have production RabbitMQ and Azure ownership.",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "RabbitMQ production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "RabbitMQ",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    },
+    {
+      "id": "REQ-02",
+      "text": "Azure production experience",
+      "classification": "MANDATORY",
+      "version": 1,
+      "kind": "skill",
+      "required_skill": "Azure",
+      "accepted_aliases": [],
+      "accepted_alternatives": [],
+      "min_years": null,
+      "max_years": null,
+      "required_depth": null,
+      "recency_after": null,
+      "production_required": true,
+      "location": null,
+      "work_context": null,
+      "ownership_required": null,
+      "exclusions": null,
+      "evidence_expectation": null
+    }
+  ],
+  "requirement_version": 1,
+  "unresolved_requirements": [],
+  "clarification_questions": [],
+  "clarification_responses": {},
+  "feedback": [
+    "Prioritize stronger production ownership"
+  ],
+  "current_action": {
+    "type": "produce_shortlist",
+    "rationale": "Stop at execution limit: MAX_ASSESSMENTS.",
+    "query": null,
+    "candidate_ids": [],
+    "proposed_change": null,
+    "source": "deterministic_fallback"
+  },
+  "strategy_history": [
+    {
+      "strategy": "exact",
+      "query_fingerprint": "a85b2455af9ec03e03cccb9f95763c15560df87eb0900acc0ef6141d1fe113a7",
+      "retrieved": 20,
+      "new": 20,
+      "latency_ms": 8.993124996777624
+    },
+    {
+      "strategy": "work_context",
+      "query_fingerprint": "353686c9bb9ac7dcd2fd251bd4236aa3cd34e60b2f2423f019ce657478bef544",
+      "retrieved": 20,
+      "new": 1,
+      "latency_ms": 2.729916996031534
+    },
+    {
+      "strategy": "semantic",
+      "query_fingerprint": "77fa45b65c2cb3d9229bc1a5b2d694762d3a0ae134fcdf4974ff6be1e2bb35ab",
+      "retrieved": 20,
+      "new": 18,
+      "latency_ms": 322.7629169996362
+    },
+    {
+      "strategy": "hybrid",
+      "query_fingerprint": "cb23434ad816ac9961fa8ea681b7e78e0d692f9e9e9bf1fccedd9958cfce4b59",
+      "retrieved": 20,
+      "new": 7,
+      "latency_ms": 14.273542001319584
+    }
+  ],
+  "fingerprints": [
+    "a85b2455af9ec03e03cccb9f95763c15560df87eb0900acc0ef6141d1fe113a7",
+    "353686c9bb9ac7dcd2fd251bd4236aa3cd34e60b2f2423f019ce657478bef544",
+    "77fa45b65c2cb3d9229bc1a5b2d694762d3a0ae134fcdf4974ff6be1e2bb35ab",
+    "cb23434ad816ac9961fa8ea681b7e78e0d692f9e9e9bf1fccedd9958cfce4b59"
+  ],
+  "retrieved_ids": [
+    "P076",
+    "P190",
+    "P205",
+    "P094",
+    "P200",
+    "P046",
+    "P075",
+    "P070",
+    "P022",
+    "P028",
+    "P040",
+    "P052",
+    "P010",
+    "P244",
+    "P064",
+    "P004",
+    "P140",
+    "P145",
+    "P115",
+    "P106",
+    "P118",
+    "P170",
+    "P121",
+    "P087",
+    "P092",
+    "P230",
+    "P211",
+    "P095",
+    "P193",
+    "P077",
+    "P236",
+    "P091",
+    "P225",
+    "P081",
+    "P090",
+    "P116",
+    "P099",
+    "P158",
+    "P180",
+    "P148",
+    "P238",
+    "P196",
+    "P202",
+    "P229",
+    "P112",
+    "P100"
+  ],
+  "pending_ids": [],
+  "assessed_ids": [
+    "P076",
+    "P190",
+    "P205",
+    "P094",
+    "P200",
+    "P046",
+    "P075",
+    "P070",
+    "P022",
+    "P028",
+    "P040",
+    "P052",
+    "P010",
+    "P244",
+    "P064",
+    "P004",
+    "P140",
+    "P145",
+    "P115",
+    "P106",
+    "P118",
+    "P170",
+    "P121",
+    "P087",
+    "P092",
+    "P230",
+    "P211",
+    "P095",
+    "P193",
+    "P077",
+    "P236",
+    "P091",
+    "P225",
+    "P081",
+    "P090",
+    "P116",
+    "P099",
+    "P158",
+    "P180",
+    "P148"
+  ],
+  "assessments": {
+    "P076": {
+      "assessment": {
+        "profile_id": "P076",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26639562547206874,
+        "REQ-02": 0.27987032681703566
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 459.44620800582925,
+      "failures": []
+    },
+    "P190": {
+      "assessment": {
+        "profile_id": "P190",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2535664767026901,
+        "REQ-02": 0.2328472942113876
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 472.04491600132314,
+      "failures": []
+    },
+    "P205": {
+      "assessment": {
+        "profile_id": "P205",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.28685435056686404,
+        "REQ-02": 0.27987032681703566
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 483.80120799993165,
+      "failures": []
+    },
+    "P094": {
+      "assessment": {
+        "profile_id": "P094",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26045552790164944,
+        "REQ-02": 0.22102036923170088
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 489.3479159945855,
+      "failures": []
+    },
+    "P200": {
+      "assessment": {
+        "profile_id": "P200",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2715431898832321,
+        "REQ-02": 0.28956204354763027
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 9.042792000400368,
+      "failures": []
+    },
+    "P046": {
+      "assessment": {
+        "profile_id": "P046",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26694756150245663,
+        "REQ-02": 0.24577409625053404
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 18.75229199504247,
+      "failures": []
+    },
+    "P075": {
+      "assessment": {
+        "profile_id": "P075",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.25367265194654465,
+        "REQ-02": 0.24126708805561065
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 23.584750000736676,
+      "failures": []
+    },
+    "P070": {
+      "assessment": {
+        "profile_id": "P070",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.25683875828981395,
+        "REQ-02": 0.2328472942113876
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 31.024957999761682,
+      "failures": []
+    },
+    "P022": {
+      "assessment": {
+        "profile_id": "P022",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2878921329975128,
+        "REQ-02": 0.24872689247131347
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 11.980499999481253,
+      "failures": []
+    },
+    "P028": {
+      "assessment": {
+        "profile_id": "P028",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27164242863655086,
+        "REQ-02": 0.24958676695823667
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 19.40754100360209,
+      "failures": []
+    },
+    "P040": {
+      "assessment": {
+        "profile_id": "P040",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26694756150245663,
+        "REQ-02": 0.26820758283138274
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 28.876750002382323,
+      "failures": []
+    },
+    "P052": {
+      "assessment": {
+        "profile_id": "P052",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.28891128599643706,
+        "REQ-02": 0.2609202831983566
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 36.53745799965691,
+      "failures": []
+    },
+    "P010": {
+      "assessment": {
+        "profile_id": "P010",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2741134256124496,
+        "REQ-02": 0.24872689247131347
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 7.883458994911052,
+      "failures": []
+    },
+    "P244": {
+      "assessment": {
+        "profile_id": "P244",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2517446517944336,
+        "REQ-02": 0.2350175864994526
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 12.776583003869746,
+      "failures": []
+    },
+    "P064": {
+      "assessment": {
+        "profile_id": "P064",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2596366360783577,
+        "REQ-02": 0.2354156211018562
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 16.552499997487757,
+      "failures": []
+    },
+    "P004": {
+      "assessment": {
+        "profile_id": "P004",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2741134256124496,
+        "REQ-02": 0.24872689247131347
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 22.1582500016666,
+      "failures": []
+    },
+    "P140": {
+      "assessment": {
+        "profile_id": "P140",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P140",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 79,
+                "char_end": 175,
+                "employment_record_index": 0,
+                "start": "2016-08",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.29117431342601774,
+        "REQ-02": 0.23967371881008148
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 4.654458003642503,
+      "failures": []
+    },
+    "P145": {
+      "assessment": {
+        "profile_id": "P145",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P145",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 71,
+                "char_end": 167,
+                "employment_record_index": 0,
+                "start": "2016-02",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.29117431342601774,
+        "REQ-02": 0.23967371881008148
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 7.787124995957129,
+      "failures": []
+    },
+    "P115": {
+      "assessment": {
+        "profile_id": "P115",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2715431898832321,
+        "REQ-02": 0.28956204354763027
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 26.705750002292916,
+      "failures": []
+    },
+    "P106": {
+      "assessment": {
+        "profile_id": "P106",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P106",
+                "field_path": "jobs.0.description",
+                "exact_text": "No event-stream processing, JVM development or production message broker operation in this role.",
+                "profile_version": 1,
+                "char_start": 70,
+                "char_end": 166,
+                "employment_record_index": 0,
+                "start": "2022-99",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.29117431342601774,
+        "REQ-02": 0.23967371881008148
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 32.503082999028265,
+      "failures": []
+    },
+    "P118": {
+      "assessment": {
+        "profile_id": "P118",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.24666868448257445,
+        "REQ-02": 0.21501568406820298
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 31.96891600236995,
+      "failures": []
+    },
+    "P170": {
+      "assessment": {
+        "profile_id": "P170",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27060509473085403,
+        "REQ-02": 0.2712700068950653
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 37.9331669973908,
+      "failures": []
+    },
+    "P121": {
+      "assessment": {
+        "profile_id": "P121",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27094226032495494,
+        "REQ-02": 0.2671462163329124
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 63.71766699885484,
+      "failures": []
+    },
+    "P087": {
+      "assessment": {
+        "profile_id": "P087",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27774777114391325,
+        "REQ-02": 0.2527238547801971
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 110.85666700091679,
+      "failures": []
+    },
+    "P092": {
+      "assessment": {
+        "profile_id": "P092",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26428002715110777,
+        "REQ-02": 0.23538863137364385
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 125.8131670037983,
+      "failures": []
+    },
+    "P230": {
+      "assessment": {
+        "profile_id": "P230",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "profile_id": "P230",
+                "field_path": "jobs.0.description",
+                "exact_text": "Owned production rollout for account onboarding in health software, working with TypeScript, GraphQL.",
+                "profile_version": 1,
+                "char_start": 0,
+                "char_end": 101,
+                "employment_record_index": 0,
+                "start": "2017-06",
+                "end": null
+              }
+            ],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.299701189994812,
+        "REQ-02": 0.26852773576974864
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 78.92537499719765,
+      "failures": []
+    },
+    "P211": {
+      "assessment": {
+        "profile_id": "P211",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2608380258083343,
+        "REQ-02": 0.2535338908433914
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 107.78904100152431,
+      "failures": []
+    },
+    "P095": {
+      "assessment": {
+        "profile_id": "P095",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27499942928552623,
+        "REQ-02": 0.24543174654245375
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 111.54408399306703,
+      "failures": []
+    },
+    "P193": {
+      "assessment": {
+        "profile_id": "P193",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26255735754966736,
+        "REQ-02": 0.26433645784854887
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 125.47645800077589,
+      "failures": []
+    },
+    "P077": {
+      "assessment": {
+        "profile_id": "P077",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27774777114391325,
+        "REQ-02": 0.2527238547801971
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 2.9156249947845936,
+      "failures": []
+    },
+    "P236": {
+      "assessment": {
+        "profile_id": "P236",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.24659312367439268,
+        "REQ-02": 0.25921320766210554
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 19.28283300367184,
+      "failures": []
+    },
+    "P091": {
+      "assessment": {
+        "profile_id": "P091",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26431432366371155,
+        "REQ-02": 0.2525272026658058
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 22.400499998184387,
+      "failures": []
+    },
+    "P225": {
+      "assessment": {
+        "profile_id": "P225",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2438447296619415,
+        "REQ-02": 0.21588885262608526
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 25.117750003119,
+      "failures": []
+    },
+    "P081": {
+      "assessment": {
+        "profile_id": "P081",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26431432366371155,
+        "REQ-02": 0.2525272026658058
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 6.0821249935543165,
+      "failures": []
+    },
+    "P090": {
+      "assessment": {
+        "profile_id": "P090",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2733979761600494,
+        "REQ-02": 0.25795682668685915
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 9.943083001417108,
+      "failures": []
+    },
+    "P116": {
+      "assessment": {
+        "profile_id": "P116",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.24679280072450638,
+        "REQ-02": 0.2611211076378822
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 14.671083001303487,
+      "failures": []
+    },
+    "P099": {
+      "assessment": {
+        "profile_id": "P099",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.2677253559231758,
+        "REQ-02": 0.23303544521331787
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 34.13945799547946,
+      "failures": []
+    },
+    "P158": {
+      "assessment": {
+        "profile_id": "P158",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.24717448502779005,
+        "REQ-02": 0.2317882850766182
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 114.93466600222746,
+      "failures": []
+    },
+    "P180": {
+      "assessment": {
+        "profile_id": "P180",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.26074212491512294,
+        "REQ-02": 0.28255548924207685
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 136.13833399722353,
+      "failures": []
+    },
+    "P148": {
+      "assessment": {
+        "profile_id": "P148",
+        "assessments": [
+          {
+            "requirement_id": "REQ-01",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          },
+          {
+            "requirement_id": "REQ-02",
+            "classification": "MANDATORY",
+            "status": "UNKNOWN",
+            "evidence": [],
+            "rationale": "Available evidence is insufficient or ambiguous for this requirement."
+          }
+        ],
+        "eligibility": "PROVISIONAL"
+      },
+      "scores": {
+        "REQ-01": 0.27164242863655086,
+        "REQ-02": 0.24430520832538605
+      },
+      "flags": {
+        "REQ-01": [],
+        "REQ-02": []
+      },
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "elapsed_ms": 5.049457999120932,
+      "failures": []
+    }
+  },
+  "observation": {
+    "retrieved": 20,
+    "new": 7,
+    "duplicate_rate": 0.65,
+    "diagnostics": {
+      "strategy": "hybrid",
+      "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+      "filtered_pool": 250,
+      "lexical_candidates": 50,
+      "semantic_candidates": 50,
+      "returned": 20,
+      "expanded_query": null,
+      "filter_mode": "hnsw"
+    },
+    "failure_distribution": {},
+    "unknown_distribution": {
+      "REQ-01": 40,
+      "REQ-02": 40
+    },
+    "evidence_coverage": null
+  },
+  "qualified": [],
+  "provisional": [
+    {
+      "profile_id": "P004",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P010",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P022",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P028",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P040",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P046",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P052",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P064",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P070",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P075",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P076",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P077",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P081",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P087",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P090",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P091",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P092",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P094",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P095",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P099",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P106",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P115",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P116",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P118",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P121",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P140",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P145",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P148",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P158",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P170",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P180",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P190",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P193",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P200",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P205",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P211",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P225",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P230",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P236",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    },
+    {
+      "profile_id": "P244",
+      "eligibility": "PROVISIONAL",
+      "score": 0.0,
+      "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+      "unresolved_requirements": [
+        "REQ-01",
+        "REQ-02"
+      ]
+    }
+  ],
+  "transferable": [],
+  "excluded_count": 0,
+  "limits": {
+    "max_steps": 12,
+    "max_search_calls": 4,
+    "max_profile_reads": 4,
+    "max_assessments": 40,
+    "max_model_calls": 8,
+    "max_input_tokens": 20000,
+    "max_output_tokens": 5000,
+    "max_cost_usd": 2.0,
+    "max_seconds": 120,
+    "max_retries": 1
+  },
+  "usage": {
+    "search_calls": 4,
+    "profile_reads": 4,
+    "unique_assessments": 40,
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_input_tokens": 0,
+    "estimated_output_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "steps": 5,
+  "status": "STOPPED",
+  "stop_reason": "MAX_ASSESSMENTS",
+  "traces": [
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 0,
+      "timestamp": "2026-12-11T09:32:15.109026+00:00",
+      "action": "interpret_brief",
+      "rationale": "Structured brief interpretation validated.",
+      "observation": {
+        "unknown_distribution": {
+          "depth": 1
+        }
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "requirements": 2,
+        "questions": 0,
+        "validation_adjustments": []
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 1,
+      "timestamp": "2026-12-11T09:32:15.109676+00:00",
+      "action": "search_exact",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {
+        "unknown_distribution": {
+          "depth": 1
+        }
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "RabbitMQ production experience Azure production experience"
+      },
+      "candidate_counts": {
+        "retrieved": 0,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 0,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 1,
+      "timestamp": "2026-12-11T09:32:15.119535+00:00",
+      "action": "search_candidates",
+      "rationale": "Start with explicit mandatory wording.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "exact",
+        "query_fingerprint": "a85b2455af9ec03e03cccb9f95763c15560df87eb0900acc0ef6141d1fe113a7",
+        "new": 20
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 0,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 0,
+        "unique_assessments": 0,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 8.995165997475851,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 1,
+      "timestamp": "2026-12-11T09:32:15.745859+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 20,
+        "missing": [],
+        "assessment": {
+          "engine": "v2",
+          "mode": "deterministic",
+          "model_id": null,
+          "algorithm_version": "assessment-v2.3",
+          "prompt_version": "candidate-evidence-v2.3",
+          "evidence_policy": "evidence-policy-v2.3",
+          "config_fingerprint": "9f9602e5c462dcb8",
+          "qualification_verification": {
+            "enabled": false,
+            "config": {
+              "max_candidates": 5,
+              "max_unresolved": 3,
+              "max_model_calls": 12,
+              "max_input_tokens": 60000,
+              "max_output_tokens": 12000,
+              "max_cost_usd": 0.1,
+              "max_seconds": 90.0,
+              "max_history_chars": 7000
+            }
+          }
+        },
+        "assessment_stats": {
+          "candidates": 20,
+          "model_calls": 0,
+          "escalated_requirements": 0,
+          "model_resolved": 0,
+          "model_failures": [],
+          "cache_hits": 0,
+          "verification": {
+            "enabled": false
+          }
+        }
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 0
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 625.6817499961471,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 1,
+      "timestamp": "2026-12-11T09:32:15.747012+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 20,
+          "REQ-02": 20
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 2,
+      "timestamp": "2026-12-11T09:32:15.747529+00:00",
+      "action": "search_work_context",
+      "rationale": "Recruiter feedback prioritizes demonstrated production depth.",
+      "observation": {
+        "retrieved": 20,
+        "new": 20,
+        "duplicate_rate": 0.0,
+        "diagnostics": {
+          "strategy": "exact",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 20,
+          "REQ-02": 20
+        },
+        "evidence_coverage": null
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "RabbitMQ production experience Azure production experience"
+      },
+      "candidate_counts": {
+        "retrieved": 20,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 1,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 2,
+      "timestamp": "2026-12-11T09:32:15.750979+00:00",
+      "action": "search_candidates",
+      "rationale": "Recruiter feedback prioritizes demonstrated production depth.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "work_context",
+        "query_fingerprint": "353686c9bb9ac7dcd2fd251bd4236aa3cd34e60b2f2423f019ce657478bef544",
+        "new": 1
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 20,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 1,
+        "unique_assessments": 20,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 2.732124994508922,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 2,
+      "timestamp": "2026-12-11T09:32:15.787297+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 1,
+        "missing": [],
+        "assessment": {
+          "engine": "v2",
+          "mode": "deterministic",
+          "model_id": null,
+          "algorithm_version": "assessment-v2.3",
+          "prompt_version": "candidate-evidence-v2.3",
+          "evidence_policy": "evidence-policy-v2.3",
+          "config_fingerprint": "9f9602e5c462dcb8",
+          "qualification_verification": {
+            "enabled": false,
+            "config": {
+              "max_candidates": 5,
+              "max_unresolved": 3,
+              "max_model_calls": 12,
+              "max_input_tokens": 60000,
+              "max_output_tokens": 12000,
+              "max_cost_usd": 0.1,
+              "max_seconds": 90.0,
+              "max_history_chars": 7000
+            }
+          }
+        },
+        "assessment_stats": {
+          "candidates": 1,
+          "model_calls": 0,
+          "escalated_requirements": 0,
+          "model_resolved": 0,
+          "model_failures": [],
+          "cache_hits": 0,
+          "verification": {
+            "enabled": false
+          }
+        }
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 20
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 35.72870799689554,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 2,
+      "timestamp": "2026-12-11T09:32:15.788240+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 21,
+          "REQ-02": 21
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 3,
+      "timestamp": "2026-12-11T09:32:15.788749+00:00",
+      "action": "search_semantic",
+      "rationale": "Too few new exact hits; broaden to semantic capability search.",
+      "observation": {
+        "retrieved": 20,
+        "new": 1,
+        "duplicate_rate": 0.95,
+        "diagnostics": {
+          "strategy": "work_context",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 0,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 21,
+          "REQ-02": 21
+        },
+        "evidence_coverage": null
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "RabbitMQ production experience Azure production experience"
+      },
+      "candidate_counts": {
+        "retrieved": 21,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 2,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 3,
+      "timestamp": "2026-12-11T09:32:16.112244+00:00",
+      "action": "search_candidates",
+      "rationale": "Too few new exact hits; broaden to semantic capability search.",
+      "observation": {
+        "retrieved": 20,
+        "new": 18,
+        "duplicate_rate": 0.1,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "semantic",
+        "query_fingerprint": "77fa45b65c2cb3d9229bc1a5b2d694762d3a0ae134fcdf4974ff6be1e2bb35ab",
+        "new": 18
+      },
+      "candidate_counts": {
+        "retrieved": 39,
+        "assessed": 21,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 2,
+        "unique_assessments": 21,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 322.7656669987482,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 3,
+      "timestamp": "2026-12-11T09:32:16.571520+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 18,
+        "duplicate_rate": 0.1,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 18,
+        "missing": [],
+        "assessment": {
+          "engine": "v2",
+          "mode": "deterministic",
+          "model_id": null,
+          "algorithm_version": "assessment-v2.3",
+          "prompt_version": "candidate-evidence-v2.3",
+          "evidence_policy": "evidence-policy-v2.3",
+          "config_fingerprint": "9f9602e5c462dcb8",
+          "qualification_verification": {
+            "enabled": false,
+            "config": {
+              "max_candidates": 5,
+              "max_unresolved": 3,
+              "max_model_calls": 12,
+              "max_input_tokens": 60000,
+              "max_output_tokens": 12000,
+              "max_cost_usd": 0.1,
+              "max_seconds": 90.0,
+              "max_history_chars": 7000
+            }
+          }
+        },
+        "assessment_stats": {
+          "candidates": 18,
+          "model_calls": 0,
+          "escalated_requirements": 0,
+          "model_resolved": 0,
+          "model_failures": [],
+          "cache_hits": 0,
+          "verification": {
+            "enabled": false
+          }
+        }
+      },
+      "candidate_counts": {
+        "retrieved": 39,
+        "assessed": 39,
+        "qualified": 0,
+        "provisional": 21
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 39,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 458.4971670046798,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 3,
+      "timestamp": "2026-12-11T09:32:16.572809+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 18,
+        "duplicate_rate": 0.1,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 39,
+          "REQ-02": 39
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 39,
+        "assessed": 39,
+        "qualified": 0,
+        "provisional": 39
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 39,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 4,
+      "timestamp": "2026-12-11T09:32:16.573333+00:00",
+      "action": "search_hybrid",
+      "rationale": "Combine lexical and semantic results after observing initial coverage.",
+      "observation": {
+        "retrieved": 20,
+        "new": 18,
+        "duplicate_rate": 0.1,
+        "diagnostics": {
+          "strategy": "semantic",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 0,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 39,
+          "REQ-02": 39
+        },
+        "evidence_coverage": null
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": "RabbitMQ production experience Azure production experience"
+      },
+      "candidate_counts": {
+        "retrieved": 39,
+        "assessed": 39,
+        "qualified": 0,
+        "provisional": 39
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 3,
+        "profile_reads": 3,
+        "unique_assessments": 39,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 4,
+      "timestamp": "2026-12-11T09:32:16.588344+00:00",
+      "action": "search_candidates",
+      "rationale": "Combine lexical and semantic results after observing initial coverage.",
+      "observation": {
+        "retrieved": 20,
+        "new": 7,
+        "duplicate_rate": 0.65,
+        "diagnostics": {
+          "strategy": "hybrid",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "strategy": "hybrid",
+        "query_fingerprint": "cb23434ad816ac9961fa8ea681b7e78e0d692f9e9e9bf1fccedd9958cfce4b59",
+        "new": 7
+      },
+      "candidate_counts": {
+        "retrieved": 46,
+        "assessed": 39,
+        "qualified": 0,
+        "provisional": 39
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 4,
+        "profile_reads": 3,
+        "unique_assessments": 39,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 14.276041998527944,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 4,
+      "timestamp": "2026-12-11T09:32:16.597057+00:00",
+      "action": "assess_new_candidates",
+      "rationale": "Batch-read original profiles and assess only newly discovered IDs.",
+      "observation": {
+        "retrieved": 20,
+        "new": 7,
+        "duplicate_rate": 0.65,
+        "diagnostics": {
+          "strategy": "hybrid",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        }
+      },
+      "detail": {
+        "requested": 1,
+        "missing": [],
+        "assessment": {
+          "engine": "v2",
+          "mode": "deterministic",
+          "model_id": null,
+          "algorithm_version": "assessment-v2.3",
+          "prompt_version": "candidate-evidence-v2.3",
+          "evidence_policy": "evidence-policy-v2.3",
+          "config_fingerprint": "9f9602e5c462dcb8",
+          "qualification_verification": {
+            "enabled": false,
+            "config": {
+              "max_candidates": 5,
+              "max_unresolved": 3,
+              "max_model_calls": 12,
+              "max_input_tokens": 60000,
+              "max_output_tokens": 12000,
+              "max_cost_usd": 0.1,
+              "max_seconds": 90.0,
+              "max_history_chars": 7000
+            }
+          }
+        },
+        "assessment_stats": {
+          "candidates": 1,
+          "model_calls": 0,
+          "escalated_requirements": 0,
+          "model_resolved": 0,
+          "model_failures": [],
+          "cache_hits": 0,
+          "verification": {
+            "enabled": false
+          }
+        }
+      },
+      "candidate_counts": {
+        "retrieved": 46,
+        "assessed": 40,
+        "qualified": 0,
+        "provisional": 39
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 4,
+        "profile_reads": 4,
+        "unique_assessments": 40,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": 8.042250003200024,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 4,
+      "timestamp": "2026-12-11T09:32:16.598176+00:00",
+      "action": "observe",
+      "rationale": "Updated candidate eligibility and requirement failure distribution.",
+      "observation": {
+        "retrieved": 20,
+        "new": 7,
+        "duplicate_rate": 0.65,
+        "diagnostics": {
+          "strategy": "hybrid",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 40,
+          "REQ-02": 40
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 46,
+        "assessed": 40,
+        "qualified": 0,
+        "provisional": 40
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 4,
+        "profile_reads": 4,
+        "unique_assessments": 40,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 5,
+      "timestamp": "2026-12-11T09:32:16.598659+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Stop at execution limit: MAX_ASSESSMENTS.",
+      "observation": {
+        "retrieved": 20,
+        "new": 7,
+        "duplicate_rate": 0.65,
+        "diagnostics": {
+          "strategy": "hybrid",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 40,
+          "REQ-02": 40
+        },
+        "evidence_coverage": null
+      },
+      "detail": {
+        "source": "deterministic_fallback",
+        "query": null
+      },
+      "candidate_counts": {
+        "retrieved": 46,
+        "assessed": 40,
+        "qualified": 0,
+        "provisional": 40
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 4,
+        "profile_reads": 4,
+        "unique_assessments": 40,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": null
+    },
+    {
+      "session_id": "f92ece820ade467c955860c290ad9d9b",
+      "execution_id": "e4ec5e32e37d4160a3b810015375d278",
+      "step": 5,
+      "timestamp": "2026-12-11T09:32:16.599435+00:00",
+      "action": "produce_shortlist",
+      "rationale": "Only deterministically qualified candidates enter the proposed shortlist.",
+      "observation": {
+        "retrieved": 20,
+        "new": 7,
+        "duplicate_rate": 0.65,
+        "diagnostics": {
+          "strategy": "hybrid",
+          "index_version": "2fc98e99e54c42c4b99ab5e493276458",
+          "filtered_pool": 250,
+          "lexical_candidates": 50,
+          "semantic_candidates": 50,
+          "returned": 20,
+          "expanded_query": null,
+          "filter_mode": "hnsw"
+        },
+        "failure_distribution": {},
+        "unknown_distribution": {
+          "REQ-01": 40,
+          "REQ-02": 40
+        },
+        "evidence_coverage": null
+      },
+      "detail": {},
+      "candidate_counts": {
+        "retrieved": 46,
+        "assessed": 40,
+        "qualified": 0,
+        "provisional": 40
+      },
+      "requirement_version": 1,
+      "model_id": null,
+      "usage": {
+        "search_calls": 4,
+        "profile_reads": 4,
+        "unique_assessments": 40,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_input_tokens": 0,
+        "estimated_output_tokens": 0,
+        "estimated_cost_usd": 0.0
+      },
+      "latency_ms": null,
+      "error": null,
+      "stop_reason": "MAX_ASSESSMENTS"
+    }
+  ],
+  "proposal": {
+    "qualified": [],
+    "provisional": [
+      {
+        "profile_id": "P004",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P010",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P022",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P028",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P040",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P046",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P052",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P064",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P070",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P075",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P076",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P077",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P081",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P087",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P090",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P091",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P092",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P094",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P095",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P099",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P106",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P115",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P116",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P118",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P121",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P140",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P145",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P148",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P158",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P170",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P180",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P190",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P193",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P200",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P205",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P211",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P225",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P230",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P236",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      },
+      {
+        "profile_id": "P244",
+        "eligibility": "PROVISIONAL",
+        "score": 0.0,
+        "explanation": "0/2 mandatory requirements evidenced; 0 preferences evidenced; sources: none.",
+        "unresolved_requirements": [
+          "REQ-01",
+          "REQ-02"
+        ]
+      }
+    ],
+    "transferable_provisional": [],
+    "excluded_count": 0,
+    "requires_human_approval_to_save": true
+  },
+  "model_id": null,
+  "started_at": "2026-12-11T09:32:02.560778+00:00",
+  "profile_versions": {
+    "P076": 1,
+    "P190": 1,
+    "P205": 1,
+    "P094": 1,
+    "P200": 1,
+    "P046": 1,
+    "P075": 1,
+    "P070": 1,
+    "P022": 1,
+    "P028": 1,
+    "P040": 1,
+    "P052": 1,
+    "P010": 1,
+    "P244": 1,
+    "P064": 1,
+    "P004": 1,
+    "P140": 1,
+    "P145": 1,
+    "P115": 1,
+    "P106": 1,
+    "P118": 1,
+    "P170": 1,
+    "P121": 1,
+    "P087": 1,
+    "P092": 1,
+    "P230": 1,
+    "P211": 1,
+    "P095": 1,
+    "P193": 1,
+    "P077": 1,
+    "P236": 1,
+    "P091": 1,
+    "P225": 1,
+    "P081": 1,
+    "P090": 1,
+    "P116": 1,
+    "P099": 1,
+    "P158": 1,
+    "P180": 1,
+    "P148": 1
+  },
+  "reassess_pending": false,
+  "rerank_pending": false,
+  "graph_latency_ms": 1497.6,
+  "execution_latency_ms": 14039.1,
+  "execution_mode": "deterministic_demo"
+}

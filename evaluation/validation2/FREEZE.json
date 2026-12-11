@@ -1,0 +1,153 @@
+{
+  "label_provenance": "INDEPENDENT_AI (not human ground truth)",
+  "annotators": [
+    "adjudicator-1",
+    "ai-annot-w05-p",
+    "ai-annotator-w06-p",
+    "ai-annotator-w07-primary",
+    "claude-annotator-w02",
+    "claude-sonnet-5-5-annotator-W04",
+    "claude-sonnet-5-5-w03",
+    "indep-ai-w01",
+    "indep-ai-w08"
+  ],
+  "rows": 1444,
+  "pairs": 152,
+  "package_dataset_checksum_sha256": "9be07074d5d1b2e9fa3c20a94254d170106d982988ab6252c45770f4b8e67ac4",
+  "labels_plaintext_sha256": "7ce495179d1391763c8c727269d3cb9a72d16627f4e2fe50fb7faea722a3a58b",
+  "sealed_ciphertext_sha256": "e6afe63d273a8913e87741cee968f0e5ee1481c159e8cb2e4626e6122d739596",
+  "sealed_path": "evaluation/validation2/sealed/validation2_labels.fernet",
+  "backup_path": "~/.talentscout/backup/validation2_labels_v1.fernet",
+  "key_path": "~/.talentscout/keys/validation2_labels_v1.key",
+  "key_in_repository": false,
+  "status_counts": {
+    "MET": 1011,
+    "UNKNOWN": 377,
+    "NOT_MET": 56
+  },
+  "eligibility_counts": {
+    "QUALIFIED": 63,
+    "PROVISIONAL": 47,
+    "EXCLUDED": 42
+  },
+  "ambiguity_counts": {
+    "none": 1015,
+    "low": 372,
+    "high": 57
+  },
+  "derivation": "any MANDATORY NOT_MET -> EXCLUDED; else any MANDATORY UNKNOWN -> PROVISIONAL; else QUALIFIED; graded_relevance = 0/1/2 (no 'strongly qualified' grade)",
+  "label_sources": {
+    "primary_confirmed_by_second": 508,
+    "primary_only": 912,
+    "adjudicated": 24
+  },
+  "agreement_report": {
+    "annotator_independence": "INDEPENDENT_AI annotators (separate fresh agent contexts); isolation by instruction, not a sandbox",
+    "second_annotated_rows": 532,
+    "total_rows": 1444,
+    "raw_agreement": 0.9549,
+    "cohens_kappa_status": 0.8934,
+    "disagreements": 24,
+    "disagreement_categories_unordered": {
+      "NOT_MET vs UNKNOWN": 2,
+      "MET vs UNKNOWN": 22
+    },
+    "disagreement_categories_primary_to_second": {
+      "NOT_MET->UNKNOWN": 2,
+      "MET->UNKNOWN": 19,
+      "UNKNOWN->MET": 3
+    },
+    "disagreement_by_requirement_kind": {
+      "location": {
+        "rows": 56,
+        "agreement": 0.9821
+      },
+      "experience": {
+        "rows": 105,
+        "agreement": 0.9429
+      },
+      "skill": {
+        "rows": 280,
+        "agreement": 0.9607
+      },
+      "work_context": {
+        "rows": 91,
+        "agreement": 0.9341
+      }
+    },
+    "ambiguity_on_disagreements_primary_second": {
+      "low/high": 5,
+      "low/low": 12,
+      "none/low": 1,
+      "none/high": 5,
+      "low/none": 1
+    },
+    "label_distribution_primary_on_second_rows": {
+      "MET": 389,
+      "UNKNOWN": 125,
+      "NOT_MET": 18
+    },
+    "eligibility_pairs": 56,
+    "eligibility_agreement": 0.9107,
+    "eligibility_kappa": 0.865,
+    "per_brief": {
+      "W01": {
+        "rows": 63,
+        "raw_agreement": 1.0,
+        "kappa": 1.0,
+        "pairs": 7,
+        "eligibility_agreement": 1.0
+      },
+      "W02": {
+        "rows": 63,
+        "raw_agreement": 0.9841,
+        "kappa": 0.9669,
+        "pairs": 7,
+        "eligibility_agreement": 0.8571
+      },
+      "W03": {
+        "rows": 70,
+        "raw_agreement": 0.9286,
+        "kappa": 0.7964,
+        "pairs": 7,
+        "eligibility_agreement": 0.7143
+      },
+      "W04": {
+        "rows": 70,
+        "raw_agreement": 0.8714,
+        "kappa": 0.6335,
+        "pairs": 7,
+        "eligibility_agreement": 1.0
+      },
+      "W05": {
+        "rows": 63,
+        "raw_agreement": 1.0,
+        "kappa": 1.0,
+        "pairs": 7,
+        "eligibility_agreement": 1.0
+      },
+      "W06": {
+        "rows": 63,
+        "raw_agreement": 0.9683,
+        "kappa": 0.9344,
+        "pairs": 7,
+        "eligibility_agreement": 0.7143
+      },
+      "W07": {
+        "rows": 70,
+        "raw_agreement": 0.9286,
+        "kappa": 0.7939,
+        "pairs": 7,
+        "eligibility_agreement": 1.0
+      },
+      "W08": {
+        "rows": 70,
+        "raw_agreement": 0.9714,
+        "kappa": 0.9423,
+        "pairs": 7,
+        "eligibility_agreement": 1.0
+      }
+    }
+  },
+  "frozen_before_any_prediction": true
+}

@@ -1,0 +1,90 @@
+{
+  "development": {
+    "B001": {
+      "pairs": 20,
+      "excluded": 18,
+      "missing_evidence": 20,
+      "skill_claim_requires_work_evidence": 8,
+      "provisional": 2,
+      "contradictory_dates": 1
+    },
+    "B002": {
+      "pairs": 20,
+      "excluded": 3,
+      "missing_evidence": 20,
+      "skill_claim_requires_work_evidence": 7,
+      "provisional": 15,
+      "qualified": 2,
+      "strongly_qualified": 2,
+      "transferable_skills": 1,
+      "summary_job_contradiction": 2
+    },
+    "B003": {
+      "pairs": 20,
+      "provisional": 14,
+      "missing_evidence": 20,
+      "skill_claim_requires_work_evidence": 13,
+      "excluded": 6,
+      "contradictory_dates": 2,
+      "transferable_skills": 1
+    },
+    "B004": {
+      "pairs": 20,
+      "excluded": 17,
+      "missing_evidence": 20,
+      "provisional": 3,
+      "skill_claim_requires_work_evidence": 11,
+      "contradictory_dates": 3,
+      "transferable_skills": 1
+    },
+    "B005": {
+      "pairs": 20,
+      "provisional": 20,
+      "missing_evidence": 20,
+      "skill_claim_requires_work_evidence": 15,
+      "transferable_skills": 2,
+      "summary_job_contradiction": 1,
+      "contradictory_dates": 1
+    }
+  },
+  "held_out": {
+    "B001": {
+      "pairs": 10,
+      "excluded": 10,
+      "missing_evidence": 10,
+      "skill_claim_requires_work_evidence": 7,
+      "contradictory_dates": 1
+    },
+    "B002": {
+      "pairs": 10,
+      "excluded": 3,
+      "missing_evidence": 10,
+      "provisional": 7,
+      "contradictory_dates": 3,
+      "adversarial_content": 1
+    },
+    "B003": {
+      "pairs": 10,
+      "provisional": 6,
+      "missing_evidence": 10,
+      "transferable_skills": 1,
+      "excluded": 4,
+      "skill_claim_requires_work_evidence": 7
+    },
+    "B004": {
+      "pairs": 10,
+      "excluded": 9,
+      "missing_evidence": 10,
+      "skill_claim_requires_work_evidence": 7,
+      "provisional": 1
+    },
+    "B005": {
+      "pairs": 10,
+      "provisional": 10,
+      "missing_evidence": 10,
+      "skill_claim_requires_work_evidence": 6,
+      "transferable_skills": 1,
+      "contradictory_dates": 1
+    }
+  }
+}

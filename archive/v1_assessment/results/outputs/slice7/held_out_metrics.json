@@ -1,0 +1,498 @@
+{
+  "split": "held_out",
+  "label_provenance": "AI_ADJUDICATED (not human reviewed)",
+  "label_source": "original frozen labels recovered by replaying the original adjudication code; SHA-256 identical to the original sealed member",
+  "pairs": 50,
+  "requirement_labels": 370,
+  "approaches": {
+    "deterministic_only": {
+      "requirement_accuracy": 0.9972972972972973,
+      "macro_f1": 0.9972970955563151,
+      "per_status": {
+        "MET": {
+          "precision": 0.9876543209876543,
+          "recall": 1.0,
+          "f1": 0.9937888198757764
+        },
+        "NOT_MET": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "UNKNOWN": {
+          "precision": 1.0,
+          "recall": 0.9962121212121212,
+          "f1": 0.9981024667931689
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 80,
+          "NOT_MET": 0,
+          "UNKNOWN": 0
+        },
+        "NOT_MET": {
+          "MET": 0,
+          "NOT_MET": 26,
+          "UNKNOWN": 0
+        },
+        "UNKNOWN": {
+          "MET": 1,
+          "NOT_MET": 0,
+          "UNKNOWN": 263
+        }
+      },
+      "eligibility_accuracy": 1.0,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 7,
+          "PROVISIONAL": 0,
+          "EXCLUDED": 0
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 25,
+          "EXCLUDED": 0
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 0,
+          "EXCLUDED": 18
+        }
+      },
+      "qualified_precision": 1.0,
+      "qualified_recall": 1.0,
+      "provisional_accuracy": 1.0,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.8433179723502304,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "cache_hits": 0,
+      "latency_median_ms": 26.549645999693894,
+      "latency_p95_ms": 103.091470950676,
+      "per_brief": {
+        "B001": {
+          "judged_pairs": 10,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 0,
+          "failures": []
+        },
+        "B002": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.896534830308853,
+          "model_calls": 0,
+          "failures": []
+        },
+        "B003": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.7878483464942911,
+          "model_calls": 0,
+          "failures": []
+        },
+        "B004": {
+          "judged_pairs": 10,
+          "qualified_returned": 1,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.6576630675781056,
+          "model_calls": 0,
+          "failures": []
+        },
+        "B005": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.7878483464942911,
+          "model_calls": 0,
+          "failures": []
+        }
+      },
+      "run_stats": {
+        "candidates": 50,
+        "candidates_without_failure": 50,
+        "completion_rate": 1.0,
+        "candidates_with_model_calls": 0,
+        "failure_flags": {}
+      },
+      "provider_http_requests": 0,
+      "provider_non_200": 0,
+      "ranking_defined": {
+        "briefs_with_ai_qualified": [
+          "B002",
+          "B003",
+          "B004",
+          "B005"
+        ],
+        "briefs_undefined_not_zero": [
+          "B001"
+        ],
+        "ndcg_at_5_by_defined_brief": {
+          "B002": 0.896534830308853,
+          "B003": 0.7878483464942911,
+          "B004": 0.6576630675781056,
+          "B005": 0.7878483464942911
+        },
+        "macro_ndcg_at_5_defined_briefs": 0.7824736477188852,
+        "briefs_where_system_returned_qualified_precision_defined": {
+          "B002": 1.0,
+          "B003": 1.0,
+          "B004": 1.0,
+          "B005": 1.0
+        }
+      }
+    },
+    "improved": {
+      "requirement_accuracy": 0.9945945945945946,
+      "macro_f1": 0.994617346539611,
+      "per_status": {
+        "MET": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1": 0.9876543209876543
+        },
+        "NOT_MET": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "UNKNOWN": {
+          "precision": 1.0,
+          "recall": 0.9924242424242424,
+          "f1": 0.9961977186311787
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 80,
+          "NOT_MET": 0,
+          "UNKNOWN": 0
+        },
+        "NOT_MET": {
+          "MET": 0,
+          "NOT_MET": 26,
+          "UNKNOWN": 0
+        },
+        "UNKNOWN": {
+          "MET": 2,
+          "NOT_MET": 0,
+          "UNKNOWN": 262
+        }
+      },
+      "eligibility_accuracy": 1.0,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 7,
+          "PROVISIONAL": 0,
+          "EXCLUDED": 0
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 25,
+          "EXCLUDED": 0
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 0,
+          "EXCLUDED": 18
+        }
+      },
+      "qualified_precision": 1.0,
+      "qualified_recall": 1.0,
+      "provisional_accuracy": 1.0,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.732,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 27,
+      "input_tokens": 14873,
+      "output_tokens": 6348,
+      "estimated_cost_usd": 0.016414250000000005,
+      "cache_hits": 0,
+      "latency_median_ms": 1284.595666500536,
+      "latency_p95_ms": 7922.092382851306,
+      "per_brief": {
+        "B001": {
+          "judged_pairs": 10,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 6,
+          "failures": [
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MISSING_OWNERSHIP",
+            "MODEL_NOT_MET_WITHOUT_FAILURE"
+          ]
+        },
+        "B002": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.896534830308853,
+          "model_calls": 0,
+          "failures": []
+        },
+        "B003": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.7878483464942911,
+          "model_calls": 11,
+          "failures": [
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MISSING_OWNERSHIP",
+            "MODEL_MISSING_PRODUCTION_CONTEXT",
+            "MODEL_NOT_MET_WITHOUT_FAILURE",
+            "MODEL_UNSUPPORTED_SKILL_EQUIVALENCE"
+          ]
+        },
+        "B004": {
+          "judged_pairs": 10,
+          "qualified_returned": 1,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.6576630675781056,
+          "model_calls": 7,
+          "failures": [
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MET_INVALID_CHRONOLOGY",
+            "MODEL_UNSUPPORTED_SKILL_EQUIVALENCE"
+          ]
+        },
+        "B005": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.7878483464942911,
+          "model_calls": 3,
+          "failures": [
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MISSING_OWNERSHIP",
+            "MODEL_MISSING_PRODUCTION_CONTEXT",
+            "MODEL_NOT_MET_WITHOUT_FAILURE"
+          ]
+        }
+      },
+      "run_stats": {
+        "candidates": 50,
+        "candidates_without_failure": 31,
+        "completion_rate": 0.62,
+        "candidates_with_model_calls": 25,
+        "failure_flags": {
+          "MODEL_MET_FROM_WEAK_SOURCE": 16,
+          "MODEL_MET_INVALID_CHRONOLOGY": 1,
+          "MODEL_MISSING_OWNERSHIP": 4,
+          "MODEL_MISSING_PRODUCTION_CONTEXT": 4,
+          "MODEL_NOT_MET_WITHOUT_FAILURE": 5,
+          "MODEL_UNSUPPORTED_SKILL_EQUIVALENCE": 3
+        }
+      },
+      "provider_http_requests": 27,
+      "provider_non_200": 0,
+      "ranking_defined": {
+        "briefs_with_ai_qualified": [
+          "B002",
+          "B003",
+          "B004",
+          "B005"
+        ],
+        "briefs_undefined_not_zero": [
+          "B001"
+        ],
+        "ndcg_at_5_by_defined_brief": {
+          "B002": 0.896534830308853,
+          "B003": 0.7878483464942911,
+          "B004": 0.6576630675781056,
+          "B005": 0.7878483464942911
+        },
+        "macro_ndcg_at_5_defined_briefs": 0.7824736477188852,
+        "briefs_where_system_returned_qualified_precision_defined": {
+          "B002": 1.0,
+          "B003": 1.0,
+          "B004": 1.0,
+          "B005": 1.0
+        }
+      }
+    },
+    "baseline": {
+      "requirement_accuracy": 0.9162162162162162,
+      "macro_f1": 0.8758275960207661,
+      "per_status": {
+        "MET": {
+          "precision": 0.8607594936708861,
+          "recall": 0.85,
+          "f1": 0.8553459119496856
+        },
+        "NOT_MET": {
+          "precision": 0.75,
+          "recall": 0.9230769230769231,
+          "f1": 0.8275862068965517
+        },
+        "UNKNOWN": {
+          "precision": 0.9536679536679536,
+          "recall": 0.9356060606060606,
+          "f1": 0.9445506692160611
+        }
+      },
+      "requirement_confusion": {
+        "MET": {
+          "MET": 68,
+          "NOT_MET": 2,
+          "UNKNOWN": 10
+        },
+        "NOT_MET": {
+          "MET": 0,
+          "NOT_MET": 24,
+          "UNKNOWN": 2
+        },
+        "UNKNOWN": {
+          "MET": 11,
+          "NOT_MET": 6,
+          "UNKNOWN": 247
+        }
+      },
+      "eligibility_accuracy": 0.86,
+      "eligibility_confusion": {
+        "QUALIFIED": {
+          "QUALIFIED": 4,
+          "PROVISIONAL": 3,
+          "EXCLUDED": 0
+        },
+        "PROVISIONAL": {
+          "QUALIFIED": 2,
+          "PROVISIONAL": 21,
+          "EXCLUDED": 2
+        },
+        "EXCLUDED": {
+          "QUALIFIED": 0,
+          "PROVISIONAL": 0,
+          "EXCLUDED": 18
+        }
+      },
+      "qualified_precision": 0.6666666666666666,
+      "qualified_recall": 0.5714285714285714,
+      "provisional_accuracy": 0.84,
+      "exact_evidence_validity": 1.0,
+      "evidence_attribution_overlap": 0.4122448979591837,
+      "mandatory_met_without_evidence_rate": 0.0,
+      "model_calls": 70,
+      "input_tokens": 55674,
+      "output_tokens": 30142,
+      "estimated_cost_usd": 0.0742025,
+      "cache_hits": 0,
+      "latency_median_ms": 7482.456166500015,
+      "latency_p95_ms": 14670.957741300299,
+      "per_brief": {
+        "B001": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 0.0,
+          "ndcg_at_5_judged_pool": 1.0,
+          "model_calls": 10,
+          "failures": [
+            "INVALID_MODEL_EVIDENCE",
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MISSING_PRODUCTION_CONTEXT",
+            "MODEL_NOT_MET_WITHOUT_FAILURE"
+          ]
+        },
+        "B002": {
+          "judged_pairs": 10,
+          "qualified_returned": 2,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.896534830308853,
+          "model_calls": 10,
+          "failures": [
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_NOT_MET_WITHOUT_FAILURE"
+          ]
+        },
+        "B003": {
+          "judged_pairs": 10,
+          "qualified_returned": 1,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.48306700197788277,
+          "model_calls": 20,
+          "failures": [
+            "INVALID_MODEL_EVIDENCE",
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MISSING_OWNERSHIP",
+            "MODEL_MISSING_PRODUCTION_CONTEXT",
+            "MODEL_NOT_MET_WITHOUT_FAILURE"
+          ]
+        },
+        "B004": {
+          "judged_pairs": 10,
+          "qualified_returned": 1,
+          "qualified_precision_at_5": 1.0,
+          "ndcg_at_5_judged_pool": 0.6576630675781056,
+          "model_calls": 20,
+          "failures": [
+            "INVALID_MODEL_EVIDENCE",
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_NOT_MET_WITHOUT_FAILURE"
+          ]
+        },
+        "B005": {
+          "judged_pairs": 10,
+          "qualified_returned": 0,
+          "qualified_precision_at_5": null,
+          "ndcg_at_5_judged_pool": 0.0,
+          "model_calls": 10,
+          "failures": [
+            "INVALID_MODEL_EVIDENCE",
+            "MODEL_MET_FROM_WEAK_SOURCE",
+            "MODEL_MISSING_PRODUCTION_CONTEXT",
+            "MODEL_NOT_MET_WITHOUT_FAILURE",
+            "MODEL_UNSUPPORTED_SKILL_EQUIVALENCE"
+          ]
+        }
+      },
+      "run_stats": {
+        "candidates": 50,
+        "candidates_without_failure": 6,
+        "completion_rate": 0.12,
+        "candidates_with_model_calls": 50,
+        "failure_flags": {
+          "INVALID_MODEL_EVIDENCE": 24,
+          "MODEL_MET_FROM_WEAK_SOURCE": 39,
+          "MODEL_MISSING_OWNERSHIP": 6,
+          "MODEL_MISSING_PRODUCTION_CONTEXT": 7,
+          "MODEL_NOT_MET_WITHOUT_FAILURE": 70,
+          "MODEL_UNSUPPORTED_SKILL_EQUIVALENCE": 3
+        }
+      },
+      "provider_http_requests": 70,
+      "provider_non_200": 0,
+      "ranking_defined": {
+        "briefs_with_ai_qualified": [
+          "B002",
+          "B003",
+          "B004",
+          "B005"
+        ],
+        "briefs_undefined_not_zero": [
+          "B001"
+        ],
+        "ndcg_at_5_by_defined_brief": {
+          "B002": 0.896534830308853,
+          "B003": 0.48306700197788277,
+          "B004": 0.6576630675781056,
+          "B005": 0.0
+        },
+        "macro_ndcg_at_5_defined_briefs": 0.5093162249662103,
+        "briefs_where_system_returned_qualified_precision_defined": {
+          "B002": 1.0,
+          "B003": 1.0,
+          "B004": 1.0,
+          "B005": null
+        }
+      }
+    }
+  }
+}
